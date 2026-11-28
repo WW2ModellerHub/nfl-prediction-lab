@@ -1513,5 +1513,20 @@
     "eligibleForBetting": false,
     "evidenceLevel": "review",
     "note": "First genuinely published provisional pick, not reconstructed"
+  },
+  {
+    "gameId": "2026_12_NO_CIN",
+    "home": "CIN",
+    "away": "NO",
+    "kickoff": "2026-11-29T18:00:00+00:00",
+    "recordedAt": "2026-11-28T16:16:31.103037+00:00",
+    "modelVersion": "primary-provisional-v2+joint-xgb-v2-2026-11-09",
+    "kind": "first-versioned-primary",
+    "homeProbability": 0.810621,
+    "originalHomeProbability": 0.74137,
+    "researchOnly": true,
+    "eligibleForBetting": false,
+    "evidenceLevel": "checked",
+    "note": "First genuinely published provisional pick, not reconstructed"
   }
 ]
