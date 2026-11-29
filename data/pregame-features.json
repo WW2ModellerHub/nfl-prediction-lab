@@ -5646,7 +5646,7 @@
       "season": 2026,
       "week": 12,
       "kickoff": "2026-11-29T18:00:00+00:00",
-      "recordedAt": "2026-11-29T16:23:27.173128+00:00",
+      "recordedAt": "2026-11-29T16:33:44.991951+00:00",
       "window": "late",
       "home": "MIN",
       "away": "ATL",
@@ -5696,7 +5696,7 @@
       "season": 2026,
       "week": 12,
       "kickoff": "2026-11-29T18:00:00+00:00",
-      "recordedAt": "2026-11-29T16:23:27.173128+00:00",
+      "recordedAt": "2026-11-29T16:33:44.991951+00:00",
       "window": "late",
       "home": "HOU",
       "away": "BAL",
@@ -5713,7 +5713,7 @@
         "roof": "unknown",
         "stadiumId": "HOU00",
         "source": "Open-Meteo",
-        "sourceRetrievedAt": "2026-11-29T16:23:27.173128+00:00",
+        "sourceRetrievedAt": "2026-11-29T16:33:44.991951+00:00",
         "forecastFor": "2026-11-29T18:00:00+00:00",
         "values": {
           "temperatureC": 19.3,
@@ -5752,7 +5752,7 @@
       "season": 2026,
       "week": 12,
       "kickoff": "2026-11-29T18:00:00+00:00",
-      "recordedAt": "2026-11-29T16:23:27.173128+00:00",
+      "recordedAt": "2026-11-29T16:33:44.991951+00:00",
       "window": "late",
       "home": "CIN",
       "away": "NO",
@@ -5769,7 +5769,7 @@
         "roof": "outdoors",
         "stadiumId": "CIN00",
         "source": "Open-Meteo",
-        "sourceRetrievedAt": "2026-11-29T16:23:27.173128+00:00",
+        "sourceRetrievedAt": "2026-11-29T16:33:44.991951+00:00",
         "forecastFor": "2026-11-29T18:00:00+00:00",
         "values": {
           "temperatureC": 9.3,
@@ -5808,7 +5808,7 @@
       "season": 2026,
       "week": 12,
       "kickoff": "2026-11-29T18:00:00+00:00",
-      "recordedAt": "2026-11-29T16:23:27.173128+00:00",
+      "recordedAt": "2026-11-29T16:33:44.991951+00:00",
       "window": "late",
       "home": "IND",
       "away": "NYG",
@@ -5826,7 +5826,7 @@
         "roof": "unknown",
         "stadiumId": "IND00",
         "source": "Open-Meteo",
-        "sourceRetrievedAt": "2026-11-29T16:23:27.173128+00:00",
+        "sourceRetrievedAt": "2026-11-29T16:33:44.991951+00:00",
         "forecastFor": "2026-11-29T18:00:00+00:00",
         "values": {
           "temperatureC": 8.6,
@@ -5865,7 +5865,7 @@
       "season": 2026,
       "week": 12,
       "kickoff": "2026-11-29T18:00:00+00:00",
-      "recordedAt": "2026-11-29T16:23:27.173128+00:00",
+      "recordedAt": "2026-11-29T16:33:44.991951+00:00",
       "window": "late",
       "home": "MIA",
       "away": "NYJ",
@@ -5883,7 +5883,7 @@
         "roof": "outdoors",
         "stadiumId": "MIA00",
         "source": "Open-Meteo",
-        "sourceRetrievedAt": "2026-11-29T16:23:27.173128+00:00",
+        "sourceRetrievedAt": "2026-11-29T16:33:44.991951+00:00",
         "forecastFor": "2026-11-29T18:00:00+00:00",
         "values": {
           "temperatureC": 24.5,
@@ -5922,7 +5922,7 @@
       "season": 2026,
       "week": 12,
       "kickoff": "2026-11-29T18:00:00+00:00",
-      "recordedAt": "2026-11-29T16:23:27.173128+00:00",
+      "recordedAt": "2026-11-29T16:33:44.991951+00:00",
       "window": "late",
       "home": "JAX",
       "away": "TEN",
@@ -5939,7 +5939,7 @@
         "roof": "outdoors",
         "stadiumId": "JAX00",
         "source": "Open-Meteo",
-        "sourceRetrievedAt": "2026-11-29T16:23:27.173128+00:00",
+        "sourceRetrievedAt": "2026-11-29T16:33:44.991951+00:00",
         "forecastFor": "2026-11-29T18:00:00+00:00",
         "values": {
           "temperatureC": 18.8,
@@ -5978,7 +5978,7 @@
       "season": 2026,
       "week": 12,
       "kickoff": "2026-11-29T21:05:00+00:00",
-      "recordedAt": "2026-11-29T16:23:27.173128+00:00",
+      "recordedAt": "2026-11-29T16:33:44.991951+00:00",
       "window": "late",
       "home": "LAC",
       "away": "NE",
@@ -6016,7 +6016,7 @@
       },
       "injuries": {
         "status": "snapshot-only",
-        "asOf": "2026-11-29T16:23:08.236467+00:00",
+        "asOf": "2026-11-29T16:33:28.558041+00:00",
         "observedFlagCounts": {
           "home": 10,
           "away": 8
@@ -6032,7 +6032,7 @@
       "season": 2026,
       "week": 12,
       "kickoff": "2026-11-29T21:25:00+00:00",
-      "recordedAt": "2026-11-29T16:23:27.173128+00:00",
+      "recordedAt": "2026-11-29T16:33:44.991951+00:00",
       "window": "late",
       "home": "SF",
       "away": "SEA",
@@ -6049,7 +6049,7 @@
         "roof": "outdoors",
         "stadiumId": "SFO01",
         "source": "Open-Meteo",
-        "sourceRetrievedAt": "2026-11-29T16:23:27.173128+00:00",
+        "sourceRetrievedAt": "2026-11-29T16:33:44.991951+00:00",
         "forecastFor": "2026-11-29T21:00:00+00:00",
         "values": {
           "temperatureC": 18.7,
@@ -6075,7 +6075,7 @@
       },
       "injuries": {
         "status": "snapshot-only",
-        "asOf": "2026-11-29T16:23:08.236467+00:00",
+        "asOf": "2026-11-29T16:33:28.558041+00:00",
         "observedFlagCounts": {
           "home": 7,
           "away": 3
@@ -6091,7 +6091,7 @@
       "season": 2026,
       "week": 12,
       "kickoff": "2026-11-29T21:25:00+00:00",
-      "recordedAt": "2026-11-29T16:23:27.173128+00:00",
+      "recordedAt": "2026-11-29T16:33:44.991951+00:00",
       "window": "late",
       "home": "ARI",
       "away": "WAS",
@@ -6129,7 +6129,7 @@
       },
       "injuries": {
         "status": "snapshot-only",
-        "asOf": "2026-11-29T16:23:08.236467+00:00",
+        "asOf": "2026-11-29T16:33:28.558041+00:00",
         "observedFlagCounts": {
           "home": 6,
           "away": 1
