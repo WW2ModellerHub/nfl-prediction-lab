@@ -327121,7 +327121,7 @@
   {
     "gameId": "2026_12_ATL_MIN",
     "kickoff": "2026-11-29T18:00:00+00:00",
-    "recordedAt": "2026-11-29T17:41:31.005166+00:00",
+    "recordedAt": "2026-11-29T17:43:10.956054+00:00",
     "kind": "refresh",
     "origin": "automated-verified-source-refresh",
     "home": "MIN",
@@ -327202,7 +327202,7 @@
     "prePersonnelProbability": 0.7314,
     "provisionalPlayerApplied": true,
     "personnelSourceMode": "fresh",
-    "personnelSourceObservedAt": "2026-11-29T17:41:31.005166+00:00",
+    "personnelSourceObservedAt": "2026-11-29T17:43:10.956054+00:00",
     "playerEffectDeltas": {
       "qb-statistical": 0.0051,
       "qb-replacement": 0.0,
@@ -327211,7 +327211,7 @@
     "personnelWarnings": [
       "MIN: Harrison Smith questionable — NOT included as OUT"
     ],
-    "mediaRetrievedAt": "2026-11-29T17:41:31.005166+00:00",
+    "mediaRetrievedAt": "2026-11-29T17:43:10.956054+00:00",
     "qbNames": {
       "home": "Kirk Cousins",
       "away": "Michael Penix Jr."
@@ -327225,7 +327225,7 @@
     },
     "layerExplanationStatus": "provisional",
     "verificationLevel": "checked",
-    "verificationAt": "2026-11-29T17:41:31.005166+00:00",
+    "verificationAt": "2026-11-29T17:43:10.956054+00:00",
     "verificationIssues": [],
     "reportMirrorStatus": "snapshot-only",
     "reportTimestampBasis": {
@@ -327236,7 +327236,7 @@
   {
     "gameId": "2026_12_BAL_HOU",
     "kickoff": "2026-11-29T18:00:00+00:00",
-    "recordedAt": "2026-11-29T17:41:31.005166+00:00",
+    "recordedAt": "2026-11-29T17:43:10.956054+00:00",
     "kind": "refresh",
     "origin": "automated-verified-source-refresh",
     "home": "HOU",
@@ -327267,7 +327267,7 @@
     "prePersonnelProbability": 0.6649,
     "provisionalPlayerApplied": true,
     "personnelSourceMode": "fresh",
-    "personnelSourceObservedAt": "2026-11-29T17:41:31.005166+00:00",
+    "personnelSourceObservedAt": "2026-11-29T17:43:10.956054+00:00",
     "playerEffectDeltas": {
       "qb-statistical": 0.00927,
       "qb-replacement": 0.0,
@@ -327276,7 +327276,7 @@
     "personnelWarnings": [
       "HOU: Jacob Hummel questionable — NOT included as OUT"
     ],
-    "mediaRetrievedAt": "2026-11-29T17:41:31.005166+00:00",
+    "mediaRetrievedAt": "2026-11-29T17:43:10.956054+00:00",
     "qbNames": {
       "home": "C.J. Stroud",
       "away": "Jacoby Brissett"
@@ -327289,7 +327289,7 @@
     },
     "layerExplanationStatus": "provisional",
     "verificationLevel": "checked",
-    "verificationAt": "2026-11-29T17:41:31.005166+00:00",
+    "verificationAt": "2026-11-29T17:43:10.956054+00:00",
     "verificationIssues": [],
     "reportMirrorStatus": "snapshot-only",
     "reportTimestampBasis": {
@@ -327300,7 +327300,7 @@
   {
     "gameId": "2026_12_NO_CIN",
     "kickoff": "2026-11-29T18:00:00+00:00",
-    "recordedAt": "2026-11-29T17:41:31.005166+00:00",
+    "recordedAt": "2026-11-29T17:43:10.956054+00:00",
     "kind": "refresh",
     "origin": "automated-verified-source-refresh",
     "home": "CIN",
@@ -327341,7 +327341,7 @@
     "prePersonnelProbability": 0.7376,
     "provisionalPlayerApplied": true,
     "personnelSourceMode": "fresh",
-    "personnelSourceObservedAt": "2026-11-29T17:41:31.005166+00:00",
+    "personnelSourceObservedAt": "2026-11-29T17:43:10.956054+00:00",
     "playerEffectDeltas": {
       "qb-statistical": 0.01108,
       "qb-replacement": 0.0,
@@ -327354,7 +327354,7 @@
       "NO: Taliese Fuaga questionable — NOT included as OUT",
       "NO: Noah Fant questionable — NOT included as OUT"
     ],
-    "mediaRetrievedAt": "2026-11-29T17:41:31.005166+00:00",
+    "mediaRetrievedAt": "2026-11-29T17:43:10.956054+00:00",
     "qbNames": {
       "home": "Joe Burrow",
       "away": "Tyler Shough"
@@ -327368,7 +327368,7 @@
     },
     "layerExplanationStatus": "provisional",
     "verificationLevel": "checked",
-    "verificationAt": "2026-11-29T17:41:31.005166+00:00",
+    "verificationAt": "2026-11-29T17:43:10.956054+00:00",
     "verificationIssues": [],
     "reportMirrorStatus": "snapshot-only",
     "reportTimestampBasis": {
@@ -327379,7 +327379,7 @@
   {
     "gameId": "2026_12_NYG_IND",
     "kickoff": "2026-11-29T18:00:00+00:00",
-    "recordedAt": "2026-11-29T17:41:31.005166+00:00",
+    "recordedAt": "2026-11-29T17:43:10.956054+00:00",
     "kind": "refresh",
     "origin": "automated-verified-source-refresh",
     "home": "IND",
@@ -327420,7 +327420,7 @@
     "prePersonnelProbability": 0.4893,
     "provisionalPlayerApplied": true,
     "personnelSourceMode": "fresh",
-    "personnelSourceObservedAt": "2026-11-29T17:41:31.005166+00:00",
+    "personnelSourceObservedAt": "2026-11-29T17:43:10.956054+00:00",
     "playerEffectDeltas": {
       "qb-statistical": 0.0,
       "qb-replacement": 0.0,
@@ -327431,7 +327431,7 @@
       "IND: Andrew Ogletree questionable — NOT included as OUT",
       "NYG: Andru Phillips questionable — NOT included as OUT"
     ],
-    "mediaRetrievedAt": "2026-11-29T17:41:31.005166+00:00",
+    "mediaRetrievedAt": "2026-11-29T17:43:10.956054+00:00",
     "qbNames": {
       "home": "Anthony Richardson Sr.",
       "away": "J.J. McCarthy"
@@ -327444,7 +327444,7 @@
     },
     "layerExplanationStatus": "provisional",
     "verificationLevel": "checked",
-    "verificationAt": "2026-11-29T17:41:31.005166+00:00",
+    "verificationAt": "2026-11-29T17:43:10.956054+00:00",
     "verificationIssues": [],
     "reportMirrorStatus": "snapshot-only",
     "reportTimestampBasis": {
@@ -327455,7 +327455,7 @@
   {
     "gameId": "2026_12_NYJ_MIA",
     "kickoff": "2026-11-29T18:00:00+00:00",
-    "recordedAt": "2026-11-29T17:41:31.005166+00:00",
+    "recordedAt": "2026-11-29T17:43:10.956054+00:00",
     "kind": "refresh",
     "origin": "automated-verified-source-refresh",
     "home": "MIA",
@@ -327475,7 +327475,7 @@
     "prePersonnelProbability": null,
     "provisionalPlayerApplied": false,
     "personnelSourceMode": "fresh",
-    "personnelSourceObservedAt": "2026-11-29T17:41:31.005166+00:00",
+    "personnelSourceObservedAt": "2026-11-29T17:43:10.956054+00:00",
     "playerEffectDeltas": {
       "qb-statistical": 0.0,
       "qb-replacement": 0.0,
@@ -327486,7 +327486,7 @@
       "NYJ: Harrison Phillips questionable — NOT included as OUT",
       "NYJ: T'Vondre Sweat questionable — NOT included as OUT"
     ],
-    "mediaRetrievedAt": "2026-11-29T17:41:31.005166+00:00",
+    "mediaRetrievedAt": "2026-11-29T17:43:10.956054+00:00",
     "qbNames": {
       "home": "Kyle McCord",
       "away": "Geno Smith"
@@ -327498,7 +327498,7 @@
     },
     "layerExplanationStatus": "model-derived",
     "verificationLevel": "checked",
-    "verificationAt": "2026-11-29T17:41:31.005166+00:00",
+    "verificationAt": "2026-11-29T17:43:10.956054+00:00",
     "verificationIssues": [],
     "reportMirrorStatus": "snapshot-only",
     "reportTimestampBasis": {
@@ -327509,7 +327509,7 @@
   {
     "gameId": "2026_12_TEN_JAX",
     "kickoff": "2026-11-29T18:00:00+00:00",
-    "recordedAt": "2026-11-29T17:41:31.005166+00:00",
+    "recordedAt": "2026-11-29T17:43:10.956054+00:00",
     "kind": "refresh",
     "origin": "automated-verified-source-refresh",
     "home": "JAX",
@@ -327540,7 +327540,7 @@
     "prePersonnelProbability": 0.8441,
     "provisionalPlayerApplied": true,
     "personnelSourceMode": "fresh",
-    "personnelSourceObservedAt": "2026-11-29T17:41:31.005166+00:00",
+    "personnelSourceObservedAt": "2026-11-29T17:43:10.956054+00:00",
     "playerEffectDeltas": {
       "qb-statistical": 0.00433,
       "qb-replacement": 0.0,
@@ -327551,7 +327551,7 @@
       "TEN: Fernando Carmona questionable — NOT included as OUT",
       "TEN: Dan Moore Jr. questionable — NOT included as OUT"
     ],
-    "mediaRetrievedAt": "2026-11-29T17:41:31.005166+00:00",
+    "mediaRetrievedAt": "2026-11-29T17:43:10.956054+00:00",
     "qbNames": {
       "home": "Trevor Lawrence",
       "away": "Cam Ward"
@@ -327564,7 +327564,7 @@
     },
     "layerExplanationStatus": "provisional",
     "verificationLevel": "checked",
-    "verificationAt": "2026-11-29T17:41:31.005166+00:00",
+    "verificationAt": "2026-11-29T17:43:10.956054+00:00",
     "verificationIssues": [],
     "reportMirrorStatus": "snapshot-only",
     "reportTimestampBasis": {
@@ -327575,7 +327575,7 @@
   {
     "gameId": "2026_12_NE_LAC",
     "kickoff": "2026-11-29T21:05:00+00:00",
-    "recordedAt": "2026-11-29T17:41:31.005166+00:00",
+    "recordedAt": "2026-11-29T17:43:10.956054+00:00",
     "kind": "refresh",
     "origin": "automated-verified-source-refresh",
     "home": "LAC",
@@ -327626,7 +327626,7 @@
     "prePersonnelProbability": 0.4347,
     "provisionalPlayerApplied": true,
     "personnelSourceMode": "fresh",
-    "personnelSourceObservedAt": "2026-11-29T17:41:31.005166+00:00",
+    "personnelSourceObservedAt": "2026-11-29T17:43:10.956054+00:00",
     "playerEffectDeltas": {
       "qb-statistical": 0.0,
       "qb-replacement": 0.0,
@@ -327640,7 +327640,7 @@
       "LAC: Dalvin Tomlinson questionable — NOT included as OUT",
       "NE: Alijah Vera-Tucker questionable — NOT included as OUT"
     ],
-    "mediaRetrievedAt": "2026-11-29T17:41:31.005166+00:00",
+    "mediaRetrievedAt": "2026-11-29T17:43:10.956054+00:00",
     "qbNames": {
       "home": "Justin Herbert",
       "away": "Tommy DeVito"
@@ -327653,7 +327653,7 @@
     },
     "layerExplanationStatus": "provisional",
     "verificationLevel": "hold",
-    "verificationAt": "2026-11-29T17:41:31.005166+00:00",
+    "verificationAt": "2026-11-29T17:43:10.956054+00:00",
     "verificationIssues": [
       "LAC: projected QB Justin Herbert is listed unavailable on the weekly injury report",
       "LAC: Sleeper depth chart lists DJ Uiagalelei as QB1, other charts project Justin Herbert",
@@ -327669,7 +327669,7 @@
   {
     "gameId": "2026_12_SEA_SF",
     "kickoff": "2026-11-29T21:25:00+00:00",
-    "recordedAt": "2026-11-29T17:41:31.005166+00:00",
+    "recordedAt": "2026-11-29T17:43:10.956054+00:00",
     "kind": "refresh",
     "origin": "automated-verified-source-refresh",
     "home": "SF",
@@ -327710,7 +327710,7 @@
     "prePersonnelProbability": 0.6034,
     "provisionalPlayerApplied": true,
     "personnelSourceMode": "fresh",
-    "personnelSourceObservedAt": "2026-11-29T17:41:31.005166+00:00",
+    "personnelSourceObservedAt": "2026-11-29T17:43:10.956054+00:00",
     "playerEffectDeltas": {
       "qb-statistical": 0.0,
       "qb-replacement": 0.0,
@@ -327723,7 +327723,7 @@
       "SF: Siran Neal questionable — NOT included as OUT",
       "SF: Austen Pleasants questionable — NOT included as OUT"
     ],
-    "mediaRetrievedAt": "2026-11-29T17:41:31.005166+00:00",
+    "mediaRetrievedAt": "2026-11-29T17:43:10.956054+00:00",
     "qbNames": {
       "home": "Brock Purdy",
       "away": "Sam Darnold"
@@ -327736,7 +327736,7 @@
     },
     "layerExplanationStatus": "provisional",
     "verificationLevel": "hold",
-    "verificationAt": "2026-11-29T17:41:31.005166+00:00",
+    "verificationAt": "2026-11-29T17:43:10.956054+00:00",
     "verificationIssues": [
       "SF: projected QB Brock Purdy is listed unavailable on the weekly injury report",
       "SF: Sleeper depth chart lists Mac Jones as QB1, other charts project Brock Purdy",
@@ -327751,7 +327751,7 @@
   {
     "gameId": "2026_12_WAS_ARI",
     "kickoff": "2026-11-29T21:25:00+00:00",
-    "recordedAt": "2026-11-29T17:41:31.005166+00:00",
+    "recordedAt": "2026-11-29T17:43:10.956054+00:00",
     "kind": "refresh",
     "origin": "automated-verified-source-refresh",
     "home": "ARI",
@@ -327771,7 +327771,7 @@
     "prePersonnelProbability": null,
     "provisionalPlayerApplied": false,
     "personnelSourceMode": "fresh",
-    "personnelSourceObservedAt": "2026-11-29T17:41:31.005166+00:00",
+    "personnelSourceObservedAt": "2026-11-29T17:43:10.956054+00:00",
     "playerEffectDeltas": {
       "qb-statistical": 0.0,
       "qb-replacement": 0.0,
@@ -327784,7 +327784,7 @@
       "ARI: Cody Simon questionable — NOT included as OUT",
       "WAS: Lucas Patrick questionable — NOT included as OUT"
     ],
-    "mediaRetrievedAt": "2026-11-29T17:41:31.005166+00:00",
+    "mediaRetrievedAt": "2026-11-29T17:43:10.956054+00:00",
     "qbNames": {
       "home": "Carson Beck",
       "away": "Jayden Daniels"
@@ -327796,7 +327796,7 @@
     },
     "layerExplanationStatus": "model-derived",
     "verificationLevel": "hold",
-    "verificationAt": "2026-11-29T17:41:31.005166+00:00",
+    "verificationAt": "2026-11-29T17:43:10.956054+00:00",
     "verificationIssues": [
       "ARI: projected QB Carson Beck is listed unavailable on the weekly injury report",
       "ARI: Sleeper depth chart lists Josh Johnson as QB1, other charts project Carson Beck",
@@ -327811,7 +327811,7 @@
   {
     "gameId": "2026_12_LV_CLE",
     "kickoff": "2026-11-30T01:20:00+00:00",
-    "recordedAt": "2026-11-29T17:41:31.005166+00:00",
+    "recordedAt": "2026-11-29T17:43:10.956054+00:00",
     "kind": "refresh",
     "origin": "automated-verified-source-refresh",
     "home": "CLE",
@@ -327842,7 +327842,7 @@
     "prePersonnelProbability": 0.6576,
     "provisionalPlayerApplied": true,
     "personnelSourceMode": "fresh",
-    "personnelSourceObservedAt": "2026-11-29T17:41:31.005166+00:00",
+    "personnelSourceObservedAt": "2026-11-29T17:43:10.956054+00:00",
     "playerEffectDeltas": {
       "qb-statistical": 0.00188,
       "qb-replacement": 0.0,
@@ -327856,7 +327856,7 @@
       "LV: Patrick Johnson questionable — NOT included as OUT",
       "LV: JJ Pegues questionable — NOT included as OUT"
     ],
-    "mediaRetrievedAt": "2026-11-29T17:41:31.005166+00:00",
+    "mediaRetrievedAt": "2026-11-29T17:43:10.956054+00:00",
     "qbNames": {
       "home": "Deshaun Watson",
       "away": "Fernando Mendoza"
@@ -327869,7 +327869,7 @@
     },
     "layerExplanationStatus": "provisional",
     "verificationLevel": "checked",
-    "verificationAt": "2026-11-29T17:41:31.005166+00:00",
+    "verificationAt": "2026-11-29T17:43:10.956054+00:00",
     "verificationIssues": [],
     "reportMirrorStatus": "snapshot-only",
     "reportTimestampBasis": {
@@ -327880,7 +327880,7 @@
   {
     "gameId": "2026_12_CAR_TB",
     "kickoff": "2026-12-01T01:15:00+00:00",
-    "recordedAt": "2026-11-29T17:41:31.005166+00:00",
+    "recordedAt": "2026-11-29T17:43:10.956054+00:00",
     "kind": "refresh",
     "origin": "automated-verified-source-refresh",
     "home": "TB",
@@ -327941,7 +327941,7 @@
     "prePersonnelProbability": 0.586,
     "provisionalPlayerApplied": true,
     "personnelSourceMode": "fresh",
-    "personnelSourceObservedAt": "2026-11-29T17:41:31.005166+00:00",
+    "personnelSourceObservedAt": "2026-11-29T17:43:10.956054+00:00",
     "playerEffectDeltas": {
       "qb-statistical": -0.00292,
       "qb-replacement": 0.0,
@@ -327955,7 +327955,7 @@
       "TB: Elijah Simmons questionable — NOT included as OUT",
       "CAR: Jonathon Brooks questionable — NOT included as OUT"
     ],
-    "mediaRetrievedAt": "2026-11-29T17:41:31.005166+00:00",
+    "mediaRetrievedAt": "2026-11-29T17:43:10.956054+00:00",
     "qbNames": {
       "home": "Baker Mayfield",
       "away": "Bryce Young"
@@ -327969,7 +327969,7 @@
     },
     "layerExplanationStatus": "provisional",
     "verificationLevel": "checked",
-    "verificationAt": "2026-11-29T17:41:31.005166+00:00",
+    "verificationAt": "2026-11-29T17:43:10.956054+00:00",
     "verificationIssues": [],
     "reportMirrorStatus": "snapshot-only",
     "reportTimestampBasis": {
@@ -327980,7 +327980,7 @@
   {
     "gameId": "2026_13_KC_LA",
     "kickoff": "2026-12-04T01:15:00+00:00",
-    "recordedAt": "2026-11-29T17:41:31.005166+00:00",
+    "recordedAt": "2026-11-29T17:43:10.956054+00:00",
     "kind": "refresh",
     "origin": "automated-verified-source-refresh",
     "home": "LA",
@@ -328011,7 +328011,7 @@
     "prePersonnelProbability": 0.6065,
     "provisionalPlayerApplied": true,
     "personnelSourceMode": "fresh",
-    "personnelSourceObservedAt": "2026-11-29T17:41:31.005166+00:00",
+    "personnelSourceObservedAt": "2026-11-29T17:43:10.956054+00:00",
     "playerEffectDeltas": {
       "qb-statistical": -0.0038,
       "qb-replacement": 0.0,
@@ -328022,7 +328022,7 @@
       "KC: Trey Smith questionable — NOT included as OUT",
       "KC: Jalen Royals questionable — NOT included as OUT"
     ],
-    "mediaRetrievedAt": "2026-11-29T17:41:31.005166+00:00",
+    "mediaRetrievedAt": "2026-11-29T17:43:10.956054+00:00",
     "qbNames": {
       "home": "Matthew Stafford",
       "away": "Patrick Mahomes"
@@ -328035,7 +328035,7 @@
     },
     "layerExplanationStatus": "provisional",
     "verificationLevel": "review",
-    "verificationAt": "2026-11-29T17:41:31.005166+00:00",
+    "verificationAt": "2026-11-29T17:43:10.956054+00:00",
     "verificationIssues": [
       "LA: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
       "KC: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
@@ -328049,7 +328049,7 @@
   {
     "gameId": "2026_13_CIN_CLE",
     "kickoff": "2026-12-06T18:00:00+00:00",
-    "recordedAt": "2026-11-29T17:41:31.005166+00:00",
+    "recordedAt": "2026-11-29T17:43:10.956054+00:00",
     "kind": "refresh",
     "origin": "automated-verified-source-refresh",
     "home": "CLE",
@@ -328080,14 +328080,14 @@
     "prePersonnelProbability": 0.4549,
     "provisionalPlayerApplied": true,
     "personnelSourceMode": "fresh",
-    "personnelSourceObservedAt": "2026-11-29T17:41:31.005166+00:00",
+    "personnelSourceObservedAt": "2026-11-29T17:43:10.956054+00:00",
     "playerEffectDeltas": {
       "qb-statistical": -0.01358,
       "qb-replacement": 0.0,
       "other-injuries": 0.0
     },
     "personnelWarnings": [],
-    "mediaRetrievedAt": "2026-11-29T17:41:31.005166+00:00",
+    "mediaRetrievedAt": "2026-11-29T17:43:10.956054+00:00",
     "qbNames": {
       "home": "Deshaun Watson",
       "away": "Joe Burrow"
@@ -328100,7 +328100,7 @@
     },
     "layerExplanationStatus": "provisional",
     "verificationLevel": "review",
-    "verificationAt": "2026-11-29T17:41:31.005166+00:00",
+    "verificationAt": "2026-11-29T17:43:10.956054+00:00",
     "verificationIssues": [
       "CLE: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
       "CIN: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
@@ -328114,7 +328114,7 @@
   {
     "gameId": "2026_13_DET_ATL",
     "kickoff": "2026-12-06T18:00:00+00:00",
-    "recordedAt": "2026-11-29T17:41:31.005166+00:00",
+    "recordedAt": "2026-11-29T17:43:10.956054+00:00",
     "kind": "refresh",
     "origin": "automated-verified-source-refresh",
     "home": "ATL",
@@ -328145,14 +328145,14 @@
     "prePersonnelProbability": 0.3627,
     "provisionalPlayerApplied": true,
     "personnelSourceMode": "fresh",
-    "personnelSourceObservedAt": "2026-11-29T17:41:31.005166+00:00",
+    "personnelSourceObservedAt": "2026-11-29T17:43:10.956054+00:00",
     "playerEffectDeltas": {
       "qb-statistical": -0.01039,
       "qb-replacement": 0.0,
       "other-injuries": 0.0
     },
     "personnelWarnings": [],
-    "mediaRetrievedAt": "2026-11-29T17:41:31.005166+00:00",
+    "mediaRetrievedAt": "2026-11-29T17:43:10.956054+00:00",
     "qbNames": {
       "home": "Michael Penix Jr.",
       "away": "Jared Goff"
@@ -328165,7 +328165,7 @@
     },
     "layerExplanationStatus": "provisional",
     "verificationLevel": "review",
-    "verificationAt": "2026-11-29T17:41:31.005166+00:00",
+    "verificationAt": "2026-11-29T17:43:10.956054+00:00",
     "verificationIssues": [
       "ATL: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
       "DET: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
@@ -328179,7 +328179,7 @@
   {
     "gameId": "2026_13_GB_NO",
     "kickoff": "2026-12-06T18:00:00+00:00",
-    "recordedAt": "2026-11-29T17:41:31.005166+00:00",
+    "recordedAt": "2026-11-29T17:43:10.956054+00:00",
     "kind": "refresh",
     "origin": "automated-verified-source-refresh",
     "home": "NO",
@@ -328210,14 +328210,14 @@
     "prePersonnelProbability": 0.4307,
     "provisionalPlayerApplied": true,
     "personnelSourceMode": "fresh",
-    "personnelSourceObservedAt": "2026-11-29T17:41:31.005166+00:00",
+    "personnelSourceObservedAt": "2026-11-29T17:43:10.956054+00:00",
     "playerEffectDeltas": {
       "qb-statistical": -0.00528,
       "qb-replacement": 0.0,
       "other-injuries": 0.0
     },
     "personnelWarnings": [],
-    "mediaRetrievedAt": "2026-11-29T17:41:31.005166+00:00",
+    "mediaRetrievedAt": "2026-11-29T17:43:10.956054+00:00",
     "qbNames": {
       "home": "Tyler Shough",
       "away": "Jordan Love"
@@ -328230,7 +328230,7 @@
     },
     "layerExplanationStatus": "provisional",
     "verificationLevel": "review",
-    "verificationAt": "2026-11-29T17:41:31.005166+00:00",
+    "verificationAt": "2026-11-29T17:43:10.956054+00:00",
     "verificationIssues": [
       "NO: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
       "GB: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
@@ -328244,7 +328244,7 @@
   {
     "gameId": "2026_13_JAX_CHI",
     "kickoff": "2026-12-06T18:00:00+00:00",
-    "recordedAt": "2026-11-29T17:41:31.005166+00:00",
+    "recordedAt": "2026-11-29T17:43:10.956054+00:00",
     "kind": "refresh",
     "origin": "automated-verified-source-refresh",
     "home": "CHI",
@@ -328275,14 +328275,14 @@
     "prePersonnelProbability": 0.5885,
     "provisionalPlayerApplied": true,
     "personnelSourceMode": "fresh",
-    "personnelSourceObservedAt": "2026-11-29T17:41:31.005166+00:00",
+    "personnelSourceObservedAt": "2026-11-29T17:43:10.956054+00:00",
     "playerEffectDeltas": {
       "qb-statistical": -0.00355,
       "qb-replacement": 0.0,
       "other-injuries": 0.0
     },
     "personnelWarnings": [],
-    "mediaRetrievedAt": "2026-11-29T17:41:31.005166+00:00",
+    "mediaRetrievedAt": "2026-11-29T17:43:10.956054+00:00",
     "qbNames": {
       "home": "Caleb Williams",
       "away": "Trevor Lawrence"
@@ -328295,7 +328295,7 @@
     },
     "layerExplanationStatus": "provisional",
     "verificationLevel": "review",
-    "verificationAt": "2026-11-29T17:41:31.005166+00:00",
+    "verificationAt": "2026-11-29T17:43:10.956054+00:00",
     "verificationIssues": [
       "CHI: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
       "JAX: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
@@ -328309,7 +328309,7 @@
   {
     "gameId": "2026_13_LAC_TB",
     "kickoff": "2026-12-06T18:00:00+00:00",
-    "recordedAt": "2026-11-29T17:41:31.005166+00:00",
+    "recordedAt": "2026-11-29T17:43:10.956054+00:00",
     "kind": "refresh",
     "origin": "automated-verified-source-refresh",
     "home": "TB",
@@ -328340,14 +328340,14 @@
     "prePersonnelProbability": 0.6355,
     "provisionalPlayerApplied": true,
     "personnelSourceMode": "fresh",
-    "personnelSourceObservedAt": "2026-11-29T17:41:31.005166+00:00",
+    "personnelSourceObservedAt": "2026-11-29T17:43:10.956054+00:00",
     "playerEffectDeltas": {
       "qb-statistical": 0.00271,
       "qb-replacement": 0.0,
       "other-injuries": 0.0
     },
     "personnelWarnings": [],
-    "mediaRetrievedAt": "2026-11-29T17:41:31.005166+00:00",
+    "mediaRetrievedAt": "2026-11-29T17:43:10.956054+00:00",
     "qbNames": {
       "home": "Baker Mayfield",
       "away": "Justin Herbert"
@@ -328360,7 +328360,7 @@
     },
     "layerExplanationStatus": "provisional",
     "verificationLevel": "review",
-    "verificationAt": "2026-11-29T17:41:31.005166+00:00",
+    "verificationAt": "2026-11-29T17:43:10.956054+00:00",
     "verificationIssues": [
       "TB: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
       "LAC: Sleeper depth chart lists DJ Uiagalelei as QB1, other charts project Justin Herbert",
@@ -328376,7 +328376,7 @@
   {
     "gameId": "2026_13_SF_NYG",
     "kickoff": "2026-12-06T18:00:00+00:00",
-    "recordedAt": "2026-11-29T17:41:31.005166+00:00",
+    "recordedAt": "2026-11-29T17:43:10.956054+00:00",
     "kind": "refresh",
     "origin": "automated-verified-source-refresh",
     "home": "NYG",
@@ -328407,14 +328407,14 @@
     "prePersonnelProbability": 0.3729,
     "provisionalPlayerApplied": true,
     "personnelSourceMode": "fresh",
-    "personnelSourceObservedAt": "2026-11-29T17:41:31.005166+00:00",
+    "personnelSourceObservedAt": "2026-11-29T17:43:10.956054+00:00",
     "playerEffectDeltas": {
       "qb-statistical": -0.01052,
       "qb-replacement": 0.0,
       "other-injuries": 0.0
     },
     "personnelWarnings": [],
-    "mediaRetrievedAt": "2026-11-29T17:41:31.005166+00:00",
+    "mediaRetrievedAt": "2026-11-29T17:43:10.956054+00:00",
     "qbNames": {
       "home": "J.J. McCarthy",
       "away": "Brock Purdy"
@@ -328427,7 +328427,7 @@
     },
     "layerExplanationStatus": "provisional",
     "verificationLevel": "review",
-    "verificationAt": "2026-11-29T17:41:31.005166+00:00",
+    "verificationAt": "2026-11-29T17:43:10.956054+00:00",
     "verificationIssues": [
       "NYG: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
       "SF: Sleeper depth chart lists Mac Jones as QB1, other charts project Brock Purdy",
@@ -328443,7 +328443,7 @@
   {
     "gameId": "2026_13_WAS_TEN",
     "kickoff": "2026-12-06T18:00:00+00:00",
-    "recordedAt": "2026-11-29T17:41:31.005166+00:00",
+    "recordedAt": "2026-11-29T17:43:10.956054+00:00",
     "kind": "refresh",
     "origin": "automated-verified-source-refresh",
     "home": "TEN",
@@ -328474,14 +328474,14 @@
     "prePersonnelProbability": 0.3709,
     "provisionalPlayerApplied": true,
     "personnelSourceMode": "fresh",
-    "personnelSourceObservedAt": "2026-11-29T17:41:31.005166+00:00",
+    "personnelSourceObservedAt": "2026-11-29T17:43:10.956054+00:00",
     "playerEffectDeltas": {
       "qb-statistical": -0.00185,
       "qb-replacement": 0.0,
       "other-injuries": 0.0
     },
     "personnelWarnings": [],
-    "mediaRetrievedAt": "2026-11-29T17:41:31.005166+00:00",
+    "mediaRetrievedAt": "2026-11-29T17:43:10.956054+00:00",
     "qbNames": {
       "home": "Cam Ward",
       "away": "Jayden Daniels"
@@ -328494,7 +328494,7 @@
     },
     "layerExplanationStatus": "provisional",
     "verificationLevel": "review",
-    "verificationAt": "2026-11-29T17:41:31.005166+00:00",
+    "verificationAt": "2026-11-29T17:43:10.956054+00:00",
     "verificationIssues": [
       "TEN: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
       "WAS: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
@@ -328508,7 +328508,7 @@
   {
     "gameId": "2026_13_MIA_DEN",
     "kickoff": "2026-12-06T21:05:00+00:00",
-    "recordedAt": "2026-11-29T17:41:31.005166+00:00",
+    "recordedAt": "2026-11-29T17:43:10.956054+00:00",
     "kind": "refresh",
     "origin": "automated-verified-source-refresh",
     "home": "DEN",
@@ -328528,14 +328528,14 @@
     "prePersonnelProbability": null,
     "provisionalPlayerApplied": false,
     "personnelSourceMode": "fresh",
-    "personnelSourceObservedAt": "2026-11-29T17:41:31.005166+00:00",
+    "personnelSourceObservedAt": "2026-11-29T17:43:10.956054+00:00",
     "playerEffectDeltas": {
       "qb-statistical": 0.0,
       "qb-replacement": 0.0,
       "other-injuries": 0.0
     },
     "personnelWarnings": [],
-    "mediaRetrievedAt": "2026-11-29T17:41:31.005166+00:00",
+    "mediaRetrievedAt": "2026-11-29T17:43:10.956054+00:00",
     "qbNames": {
       "home": "Bo Nix",
       "away": "Kyle McCord"
@@ -328547,7 +328547,7 @@
     },
     "layerExplanationStatus": "model-derived",
     "verificationLevel": "review",
-    "verificationAt": "2026-11-29T17:41:31.005166+00:00",
+    "verificationAt": "2026-11-29T17:43:10.956054+00:00",
     "verificationIssues": [
       "DEN: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
       "MIA: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
@@ -328561,7 +328561,7 @@
   {
     "gameId": "2026_13_PHI_ARI",
     "kickoff": "2026-12-06T21:05:00+00:00",
-    "recordedAt": "2026-11-29T17:41:31.005166+00:00",
+    "recordedAt": "2026-11-29T17:43:10.956054+00:00",
     "kind": "refresh",
     "origin": "automated-verified-source-refresh",
     "home": "ARI",
@@ -328581,14 +328581,14 @@
     "prePersonnelProbability": null,
     "provisionalPlayerApplied": false,
     "personnelSourceMode": "fresh",
-    "personnelSourceObservedAt": "2026-11-29T17:41:31.005166+00:00",
+    "personnelSourceObservedAt": "2026-11-29T17:43:10.956054+00:00",
     "playerEffectDeltas": {
       "qb-statistical": 0.0,
       "qb-replacement": 0.0,
       "other-injuries": 0.0
     },
     "personnelWarnings": [],
-    "mediaRetrievedAt": "2026-11-29T17:41:31.005166+00:00",
+    "mediaRetrievedAt": "2026-11-29T17:43:10.956054+00:00",
     "qbNames": {
       "home": "Carson Beck",
       "away": "Joe Milton III"
@@ -328600,7 +328600,7 @@
     },
     "layerExplanationStatus": "model-derived",
     "verificationLevel": "review",
-    "verificationAt": "2026-11-29T17:41:31.005166+00:00",
+    "verificationAt": "2026-11-29T17:43:10.956054+00:00",
     "verificationIssues": [
       "ARI: Sleeper depth chart lists Josh Johnson as QB1, other charts project Carson Beck",
       "ARI: Sleeper lists projected QB Carson Beck as OUT",
@@ -328616,7 +328616,7 @@
   {
     "gameId": "2026_13_BUF_NE",
     "kickoff": "2026-12-06T21:25:00+00:00",
-    "recordedAt": "2026-11-29T17:41:31.005166+00:00",
+    "recordedAt": "2026-11-29T17:43:10.956054+00:00",
     "kind": "refresh",
     "origin": "automated-verified-source-refresh",
     "home": "NE",
@@ -328636,14 +328636,14 @@
     "prePersonnelProbability": null,
     "provisionalPlayerApplied": false,
     "personnelSourceMode": "fresh",
-    "personnelSourceObservedAt": "2026-11-29T17:41:31.005166+00:00",
+    "personnelSourceObservedAt": "2026-11-29T17:43:10.956054+00:00",
     "playerEffectDeltas": {
       "qb-statistical": 0.0,
       "qb-replacement": 0.0,
       "other-injuries": 0.0
     },
     "personnelWarnings": [],
-    "mediaRetrievedAt": "2026-11-29T17:41:31.005166+00:00",
+    "mediaRetrievedAt": "2026-11-29T17:43:10.956054+00:00",
     "qbNames": {
       "home": "Tommy DeVito",
       "away": "Josh Allen"
@@ -328655,7 +328655,7 @@
     },
     "layerExplanationStatus": "model-derived",
     "verificationLevel": "review",
-    "verificationAt": "2026-11-29T17:41:31.005166+00:00",
+    "verificationAt": "2026-11-29T17:43:10.956054+00:00",
     "verificationIssues": [
       "NE: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
       "BUF: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
@@ -328669,7 +328669,7 @@
   {
     "gameId": "2026_13_CAR_MIN",
     "kickoff": "2026-12-06T21:25:00+00:00",
-    "recordedAt": "2026-11-29T17:41:31.005166+00:00",
+    "recordedAt": "2026-11-29T17:43:10.956054+00:00",
     "kind": "refresh",
     "origin": "automated-verified-source-refresh",
     "home": "MIN",
@@ -328700,14 +328700,14 @@
     "prePersonnelProbability": 0.6987,
     "provisionalPlayerApplied": true,
     "personnelSourceMode": "fresh",
-    "personnelSourceObservedAt": "2026-11-29T17:41:31.005166+00:00",
+    "personnelSourceObservedAt": "2026-11-29T17:43:10.956054+00:00",
     "playerEffectDeltas": {
       "qb-statistical": 0.00141,
       "qb-replacement": 0.0,
       "other-injuries": 0.0
     },
     "personnelWarnings": [],
-    "mediaRetrievedAt": "2026-11-29T17:41:31.005166+00:00",
+    "mediaRetrievedAt": "2026-11-29T17:43:10.956054+00:00",
     "qbNames": {
       "home": "Kirk Cousins",
       "away": "Bryce Young"
@@ -328720,7 +328720,7 @@
     },
     "layerExplanationStatus": "provisional",
     "verificationLevel": "review",
-    "verificationAt": "2026-11-29T17:41:31.005166+00:00",
+    "verificationAt": "2026-11-29T17:43:10.956054+00:00",
     "verificationIssues": [
       "MIN: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
       "CAR: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
@@ -328734,7 +328734,7 @@
   {
     "gameId": "2026_13_HOU_PIT",
     "kickoff": "2026-12-07T01:20:00+00:00",
-    "recordedAt": "2026-11-29T17:41:31.005166+00:00",
+    "recordedAt": "2026-11-29T17:43:10.956054+00:00",
     "kind": "refresh",
     "origin": "automated-verified-source-refresh",
     "home": "PIT",
@@ -328754,14 +328754,14 @@
     "prePersonnelProbability": null,
     "provisionalPlayerApplied": false,
     "personnelSourceMode": "fresh",
-    "personnelSourceObservedAt": "2026-11-29T17:41:31.005166+00:00",
+    "personnelSourceObservedAt": "2026-11-29T17:43:10.956054+00:00",
     "playerEffectDeltas": {
       "qb-statistical": 0.0,
       "qb-replacement": 0.0,
       "other-injuries": 0.0
     },
     "personnelWarnings": [],
-    "mediaRetrievedAt": "2026-11-29T17:41:31.005166+00:00",
+    "mediaRetrievedAt": "2026-11-29T17:43:10.956054+00:00",
     "qbNames": {
       "home": "Mason Rudolph",
       "away": "C.J. Stroud"
@@ -328773,7 +328773,7 @@
     },
     "layerExplanationStatus": "model-derived",
     "verificationLevel": "review",
-    "verificationAt": "2026-11-29T17:41:31.005166+00:00",
+    "verificationAt": "2026-11-29T17:43:10.956054+00:00",
     "verificationIssues": [
       "PIT: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
       "HOU: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
@@ -328787,7 +328787,7 @@
   {
     "gameId": "2026_13_DAL_SEA",
     "kickoff": "2026-12-08T01:15:00+00:00",
-    "recordedAt": "2026-11-29T17:41:31.005166+00:00",
+    "recordedAt": "2026-11-29T17:43:10.956054+00:00",
     "kind": "refresh",
     "origin": "automated-verified-source-refresh",
     "home": "SEA",
@@ -328818,14 +328818,14 @@
     "prePersonnelProbability": 0.7292,
     "provisionalPlayerApplied": true,
     "personnelSourceMode": "fresh",
-    "personnelSourceObservedAt": "2026-11-29T17:41:31.005166+00:00",
+    "personnelSourceObservedAt": "2026-11-29T17:43:10.956054+00:00",
     "playerEffectDeltas": {
       "qb-statistical": -0.00861,
       "qb-replacement": 0.0,
       "other-injuries": 0.0
     },
     "personnelWarnings": [],
-    "mediaRetrievedAt": "2026-11-29T17:41:31.005166+00:00",
+    "mediaRetrievedAt": "2026-11-29T17:43:10.956054+00:00",
     "qbNames": {
       "home": "Sam Darnold",
       "away": "Dak Prescott"
@@ -328838,7 +328838,7 @@
     },
     "layerExplanationStatus": "provisional",
     "verificationLevel": "review",
-    "verificationAt": "2026-11-29T17:41:31.005166+00:00",
+    "verificationAt": "2026-11-29T17:43:10.956054+00:00",
     "verificationIssues": [
       "SEA: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
       "DAL: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
@@ -328852,7 +328852,7 @@
   {
     "gameId": "2026_14_MIN_NE",
     "kickoff": "2026-12-11T01:15:00+00:00",
-    "recordedAt": "2026-11-29T17:41:31.005166+00:00",
+    "recordedAt": "2026-11-29T17:43:10.956054+00:00",
     "kind": "refresh",
     "origin": "automated-verified-source-refresh",
     "home": "NE",
@@ -328872,14 +328872,14 @@
     "prePersonnelProbability": null,
     "provisionalPlayerApplied": false,
     "personnelSourceMode": "fresh",
-    "personnelSourceObservedAt": "2026-11-29T17:41:31.005166+00:00",
+    "personnelSourceObservedAt": "2026-11-29T17:43:10.956054+00:00",
     "playerEffectDeltas": {
       "qb-statistical": 0.0,
       "qb-replacement": 0.0,
       "other-injuries": 0.0
     },
     "personnelWarnings": [],
-    "mediaRetrievedAt": "2026-11-29T17:41:31.005166+00:00",
+    "mediaRetrievedAt": "2026-11-29T17:43:10.956054+00:00",
     "qbNames": {
       "home": "Tommy DeVito",
       "away": "Kirk Cousins"
@@ -328891,7 +328891,7 @@
     },
     "layerExplanationStatus": "model-derived",
     "verificationLevel": "review",
-    "verificationAt": "2026-11-29T17:41:31.005166+00:00",
+    "verificationAt": "2026-11-29T17:43:10.956054+00:00",
     "verificationIssues": [
       "NE: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
       "MIN: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
@@ -328905,7 +328905,7 @@
   {
     "gameId": "2026_14_ATL_CLE",
     "kickoff": "2026-12-13T18:00:00+00:00",
-    "recordedAt": "2026-11-29T17:41:31.005166+00:00",
+    "recordedAt": "2026-11-29T17:43:10.956054+00:00",
     "kind": "refresh",
     "origin": "automated-verified-source-refresh",
     "home": "CLE",
@@ -328936,14 +328936,14 @@
     "prePersonnelProbability": 0.6158,
     "provisionalPlayerApplied": true,
     "personnelSourceMode": "fresh",
-    "personnelSourceObservedAt": "2026-11-29T17:41:31.005166+00:00",
+    "personnelSourceObservedAt": "2026-11-29T17:43:10.956054+00:00",
     "playerEffectDeltas": {
       "qb-statistical": 0.00415,
       "qb-replacement": 0.0,
       "other-injuries": 0.0
     },
     "personnelWarnings": [],
-    "mediaRetrievedAt": "2026-11-29T17:41:31.005166+00:00",
+    "mediaRetrievedAt": "2026-11-29T17:43:10.956054+00:00",
     "qbNames": {
       "home": "Deshaun Watson",
       "away": "Michael Penix Jr."
@@ -328956,7 +328956,7 @@
     },
     "layerExplanationStatus": "provisional",
     "verificationLevel": "review",
-    "verificationAt": "2026-11-29T17:41:31.005166+00:00",
+    "verificationAt": "2026-11-29T17:43:10.956054+00:00",
     "verificationIssues": [
       "CLE: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
       "ATL: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
@@ -328970,7 +328970,7 @@
   {
     "gameId": "2026_14_CHI_MIA",
     "kickoff": "2026-12-13T18:00:00+00:00",
-    "recordedAt": "2026-11-29T17:41:31.005166+00:00",
+    "recordedAt": "2026-11-29T17:43:10.956054+00:00",
     "kind": "refresh",
     "origin": "automated-verified-source-refresh",
     "home": "MIA",
@@ -328990,14 +328990,14 @@
     "prePersonnelProbability": null,
     "provisionalPlayerApplied": false,
     "personnelSourceMode": "fresh",
-    "personnelSourceObservedAt": "2026-11-29T17:41:31.005166+00:00",
+    "personnelSourceObservedAt": "2026-11-29T17:43:10.956054+00:00",
     "playerEffectDeltas": {
       "qb-statistical": 0.0,
       "qb-replacement": 0.0,
       "other-injuries": 0.0
     },
     "personnelWarnings": [],
-    "mediaRetrievedAt": "2026-11-29T17:41:31.005166+00:00",
+    "mediaRetrievedAt": "2026-11-29T17:43:10.956054+00:00",
     "qbNames": {
       "home": "Kyle McCord",
       "away": "Caleb Williams"
@@ -329009,7 +329009,7 @@
     },
     "layerExplanationStatus": "model-derived",
     "verificationLevel": "review",
-    "verificationAt": "2026-11-29T17:41:31.005166+00:00",
+    "verificationAt": "2026-11-29T17:43:10.956054+00:00",
     "verificationIssues": [
       "MIA: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
       "CHI: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
@@ -329023,7 +329023,7 @@
   {
     "gameId": "2026_14_DEN_NYJ",
     "kickoff": "2026-12-13T18:00:00+00:00",
-    "recordedAt": "2026-11-29T17:41:31.005166+00:00",
+    "recordedAt": "2026-11-29T17:43:10.956054+00:00",
     "kind": "refresh",
     "origin": "automated-verified-source-refresh",
     "home": "NYJ",
@@ -329054,14 +329054,14 @@
     "prePersonnelProbability": 0.2975,
     "provisionalPlayerApplied": true,
     "personnelSourceMode": "fresh",
-    "personnelSourceObservedAt": "2026-11-29T17:41:31.005166+00:00",
+    "personnelSourceObservedAt": "2026-11-29T17:43:10.956054+00:00",
     "playerEffectDeltas": {
       "qb-statistical": 0.00371,
       "qb-replacement": 0.0,
       "other-injuries": 0.0
     },
     "personnelWarnings": [],
-    "mediaRetrievedAt": "2026-11-29T17:41:31.005166+00:00",
+    "mediaRetrievedAt": "2026-11-29T17:43:10.956054+00:00",
     "qbNames": {
       "home": "Geno Smith",
       "away": "Bo Nix"
@@ -329074,7 +329074,7 @@
     },
     "layerExplanationStatus": "provisional",
     "verificationLevel": "review",
-    "verificationAt": "2026-11-29T17:41:31.005166+00:00",
+    "verificationAt": "2026-11-29T17:43:10.956054+00:00",
     "verificationIssues": [
       "NYJ: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
       "DEN: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
@@ -329088,7 +329088,7 @@
   {
     "gameId": "2026_14_HOU_WAS",
     "kickoff": "2026-12-13T18:00:00+00:00",
-    "recordedAt": "2026-11-29T17:41:31.005166+00:00",
+    "recordedAt": "2026-11-29T17:43:10.956054+00:00",
     "kind": "refresh",
     "origin": "automated-verified-source-refresh",
     "home": "WAS",
@@ -329119,14 +329119,14 @@
     "prePersonnelProbability": 0.4951,
     "provisionalPlayerApplied": true,
     "personnelSourceMode": "fresh",
-    "personnelSourceObservedAt": "2026-11-29T17:41:31.005166+00:00",
+    "personnelSourceObservedAt": "2026-11-29T17:43:10.956054+00:00",
     "playerEffectDeltas": {
       "qb-statistical": -0.00784,
       "qb-replacement": 0.0,
       "other-injuries": 0.0
     },
     "personnelWarnings": [],
-    "mediaRetrievedAt": "2026-11-29T17:41:31.005166+00:00",
+    "mediaRetrievedAt": "2026-11-29T17:43:10.956054+00:00",
     "qbNames": {
       "home": "Jayden Daniels",
       "away": "C.J. Stroud"
@@ -329139,7 +329139,7 @@
     },
     "layerExplanationStatus": "provisional",
     "verificationLevel": "review",
-    "verificationAt": "2026-11-29T17:41:31.005166+00:00",
+    "verificationAt": "2026-11-29T17:43:10.956054+00:00",
     "verificationIssues": [
       "WAS: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
       "HOU: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
@@ -329153,7 +329153,7 @@
   {
     "gameId": "2026_14_IND_PHI",
     "kickoff": "2026-12-13T18:00:00+00:00",
-    "recordedAt": "2026-11-29T17:41:31.005166+00:00",
+    "recordedAt": "2026-11-29T17:43:10.956054+00:00",
     "kind": "refresh",
     "origin": "automated-verified-source-refresh",
     "home": "PHI",
@@ -329173,14 +329173,14 @@
     "prePersonnelProbability": null,
     "provisionalPlayerApplied": false,
     "personnelSourceMode": "fresh",
-    "personnelSourceObservedAt": "2026-11-29T17:41:31.005166+00:00",
+    "personnelSourceObservedAt": "2026-11-29T17:43:10.956054+00:00",
     "playerEffectDeltas": {
       "qb-statistical": 0.0,
       "qb-replacement": 0.0,
       "other-injuries": 0.0
     },
     "personnelWarnings": [],
-    "mediaRetrievedAt": "2026-11-29T17:41:31.005166+00:00",
+    "mediaRetrievedAt": "2026-11-29T17:43:10.956054+00:00",
     "qbNames": {
       "home": "Joe Milton III",
       "away": "Anthony Richardson Sr."
@@ -329192,7 +329192,7 @@
     },
     "layerExplanationStatus": "model-derived",
     "verificationLevel": "review",
-    "verificationAt": "2026-11-29T17:41:31.005166+00:00",
+    "verificationAt": "2026-11-29T17:43:10.956054+00:00",
     "verificationIssues": [
       "PHI: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
       "IND: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
@@ -329206,7 +329206,7 @@
   {
     "gameId": "2026_14_NO_CAR",
     "kickoff": "2026-12-13T18:00:00+00:00",
-    "recordedAt": "2026-11-29T17:41:31.005166+00:00",
+    "recordedAt": "2026-11-29T17:43:10.956054+00:00",
     "kind": "refresh",
     "origin": "automated-verified-source-refresh",
     "home": "CAR",
@@ -329237,14 +329237,14 @@
     "prePersonnelProbability": 0.6317,
     "provisionalPlayerApplied": true,
     "personnelSourceMode": "fresh",
-    "personnelSourceObservedAt": "2026-11-29T17:41:31.005166+00:00",
+    "personnelSourceObservedAt": "2026-11-29T17:43:10.956054+00:00",
     "playerEffectDeltas": {
       "qb-statistical": 0.00116,
       "qb-replacement": 0.0,
       "other-injuries": 0.0
     },
     "personnelWarnings": [],
-    "mediaRetrievedAt": "2026-11-29T17:41:31.005166+00:00",
+    "mediaRetrievedAt": "2026-11-29T17:43:10.956054+00:00",
     "qbNames": {
       "home": "Bryce Young",
       "away": "Tyler Shough"
@@ -329257,7 +329257,7 @@
     },
     "layerExplanationStatus": "provisional",
     "verificationLevel": "review",
-    "verificationAt": "2026-11-29T17:41:31.005166+00:00",
+    "verificationAt": "2026-11-29T17:43:10.956054+00:00",
     "verificationIssues": [
       "CAR: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
       "NO: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
@@ -329271,7 +329271,7 @@
   {
     "gameId": "2026_14_TB_BAL",
     "kickoff": "2026-12-13T18:00:00+00:00",
-    "recordedAt": "2026-11-29T17:41:31.005166+00:00",
+    "recordedAt": "2026-11-29T17:43:10.956054+00:00",
     "kind": "refresh",
     "origin": "automated-verified-source-refresh",
     "home": "BAL",
@@ -329302,14 +329302,14 @@
     "prePersonnelProbability": 0.5628,
     "provisionalPlayerApplied": true,
     "personnelSourceMode": "fresh",
-    "personnelSourceObservedAt": "2026-11-29T17:41:31.005166+00:00",
+    "personnelSourceObservedAt": "2026-11-29T17:43:10.956054+00:00",
     "playerEffectDeltas": {
       "qb-statistical": 0.00119,
       "qb-replacement": 0.0,
       "other-injuries": 0.0
     },
     "personnelWarnings": [],
-    "mediaRetrievedAt": "2026-11-29T17:41:31.005166+00:00",
+    "mediaRetrievedAt": "2026-11-29T17:43:10.956054+00:00",
     "qbNames": {
       "home": "Jacoby Brissett",
       "away": "Baker Mayfield"
@@ -329322,7 +329322,7 @@
     },
     "layerExplanationStatus": "provisional",
     "verificationLevel": "review",
-    "verificationAt": "2026-11-29T17:41:31.005166+00:00",
+    "verificationAt": "2026-11-29T17:43:10.956054+00:00",
     "verificationIssues": [
       "BAL: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
       "TB: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
@@ -329336,7 +329336,7 @@
   {
     "gameId": "2026_14_TEN_DET",
     "kickoff": "2026-12-13T18:00:00+00:00",
-    "recordedAt": "2026-11-29T17:41:31.005166+00:00",
+    "recordedAt": "2026-11-29T17:43:10.956054+00:00",
     "kind": "refresh",
     "origin": "automated-verified-source-refresh",
     "home": "DET",
@@ -329367,14 +329367,14 @@
     "prePersonnelProbability": 0.8459,
     "provisionalPlayerApplied": true,
     "personnelSourceMode": "fresh",
-    "personnelSourceObservedAt": "2026-11-29T17:41:31.005166+00:00",
+    "personnelSourceObservedAt": "2026-11-29T17:43:10.956054+00:00",
     "playerEffectDeltas": {
       "qb-statistical": 0.00393,
       "qb-replacement": 0.0,
       "other-injuries": 0.0
     },
     "personnelWarnings": [],
-    "mediaRetrievedAt": "2026-11-29T17:41:31.005166+00:00",
+    "mediaRetrievedAt": "2026-11-29T17:43:10.956054+00:00",
     "qbNames": {
       "home": "Jared Goff",
       "away": "Cam Ward"
@@ -329387,7 +329387,7 @@
     },
     "layerExplanationStatus": "provisional",
     "verificationLevel": "review",
-    "verificationAt": "2026-11-29T17:41:31.005166+00:00",
+    "verificationAt": "2026-11-29T17:43:10.956054+00:00",
     "verificationIssues": [
       "DET: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
       "TEN: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
@@ -329401,7 +329401,7 @@
   {
     "gameId": "2026_14_LAC_LV",
     "kickoff": "2026-12-13T21:05:00+00:00",
-    "recordedAt": "2026-11-29T17:41:31.005166+00:00",
+    "recordedAt": "2026-11-29T17:43:10.956054+00:00",
     "kind": "refresh",
     "origin": "automated-verified-source-refresh",
     "home": "LV",
@@ -329432,14 +329432,14 @@
     "prePersonnelProbability": 0.5404,
     "provisionalPlayerApplied": true,
     "personnelSourceMode": "fresh",
-    "personnelSourceObservedAt": "2026-11-29T17:41:31.005166+00:00",
+    "personnelSourceObservedAt": "2026-11-29T17:43:10.956054+00:00",
     "playerEffectDeltas": {
       "qb-statistical": 0.00335,
       "qb-replacement": 0.0,
       "other-injuries": 0.0
     },
     "personnelWarnings": [],
-    "mediaRetrievedAt": "2026-11-29T17:41:31.005166+00:00",
+    "mediaRetrievedAt": "2026-11-29T17:43:10.956054+00:00",
     "qbNames": {
       "home": "Fernando Mendoza",
       "away": "Justin Herbert"
@@ -329452,7 +329452,7 @@
     },
     "layerExplanationStatus": "provisional",
     "verificationLevel": "review",
-    "verificationAt": "2026-11-29T17:41:31.005166+00:00",
+    "verificationAt": "2026-11-29T17:43:10.956054+00:00",
     "verificationIssues": [
       "LV: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
       "LAC: Sleeper depth chart lists DJ Uiagalelei as QB1, other charts project Justin Herbert",
@@ -329468,7 +329468,7 @@
   {
     "gameId": "2026_14_KC_CIN",
     "kickoff": "2026-12-13T21:25:00+00:00",
-    "recordedAt": "2026-11-29T17:41:31.005166+00:00",
+    "recordedAt": "2026-11-29T17:43:10.956054+00:00",
     "kind": "refresh",
     "origin": "automated-verified-source-refresh",
     "home": "CIN",
@@ -329499,14 +329499,14 @@
     "prePersonnelProbability": 0.5432,
     "provisionalPlayerApplied": true,
     "personnelSourceMode": "fresh",
-    "personnelSourceObservedAt": "2026-11-29T17:41:31.005166+00:00",
+    "personnelSourceObservedAt": "2026-11-29T17:43:10.956054+00:00",
     "playerEffectDeltas": {
       "qb-statistical": 0.00448,
       "qb-replacement": 0.0,
       "other-injuries": 0.0
     },
     "personnelWarnings": [],
-    "mediaRetrievedAt": "2026-11-29T17:41:31.005166+00:00",
+    "mediaRetrievedAt": "2026-11-29T17:43:10.956054+00:00",
     "qbNames": {
       "home": "Joe Burrow",
       "away": "Patrick Mahomes"
@@ -329519,7 +329519,7 @@
     },
     "layerExplanationStatus": "provisional",
     "verificationLevel": "review",
-    "verificationAt": "2026-11-29T17:41:31.005166+00:00",
+    "verificationAt": "2026-11-29T17:43:10.956054+00:00",
     "verificationIssues": [
       "CIN: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
       "KC: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
@@ -329533,7 +329533,7 @@
   {
     "gameId": "2026_14_LA_SF",
     "kickoff": "2026-12-13T21:25:00+00:00",
-    "recordedAt": "2026-11-29T17:41:31.005166+00:00",
+    "recordedAt": "2026-11-29T17:43:10.956054+00:00",
     "kind": "refresh",
     "origin": "automated-verified-source-refresh",
     "home": "SF",
@@ -329564,14 +329564,14 @@
     "prePersonnelProbability": 0.607,
     "provisionalPlayerApplied": true,
     "personnelSourceMode": "fresh",
-    "personnelSourceObservedAt": "2026-11-29T17:41:31.005166+00:00",
+    "personnelSourceObservedAt": "2026-11-29T17:43:10.956054+00:00",
     "playerEffectDeltas": {
       "qb-statistical": 0.00799,
       "qb-replacement": 0.0,
       "other-injuries": 0.0
     },
     "personnelWarnings": [],
-    "mediaRetrievedAt": "2026-11-29T17:41:31.005166+00:00",
+    "mediaRetrievedAt": "2026-11-29T17:43:10.956054+00:00",
     "qbNames": {
       "home": "Brock Purdy",
       "away": "Matthew Stafford"
@@ -329584,7 +329584,7 @@
     },
     "layerExplanationStatus": "provisional",
     "verificationLevel": "review",
-    "verificationAt": "2026-11-29T17:41:31.005166+00:00",
+    "verificationAt": "2026-11-29T17:43:10.956054+00:00",
     "verificationIssues": [
       "SF: Sleeper depth chart lists Mac Jones as QB1, other charts project Brock Purdy",
       "SF: Sleeper lists projected QB Brock Purdy as OUT",
@@ -329600,7 +329600,7 @@
   {
     "gameId": "2026_14_NYG_SEA",
     "kickoff": "2026-12-13T21:25:00+00:00",
-    "recordedAt": "2026-11-29T17:41:31.005166+00:00",
+    "recordedAt": "2026-11-29T17:43:10.956054+00:00",
     "kind": "refresh",
     "origin": "automated-verified-source-refresh",
     "home": "SEA",
@@ -329631,14 +329631,14 @@
     "prePersonnelProbability": 0.7253,
     "provisionalPlayerApplied": true,
     "personnelSourceMode": "fresh",
-    "personnelSourceObservedAt": "2026-11-29T17:41:31.005166+00:00",
+    "personnelSourceObservedAt": "2026-11-29T17:43:10.956054+00:00",
     "playerEffectDeltas": {
       "qb-statistical": -0.00243,
       "qb-replacement": 0.0,
       "other-injuries": 0.0
     },
     "personnelWarnings": [],
-    "mediaRetrievedAt": "2026-11-29T17:41:31.005166+00:00",
+    "mediaRetrievedAt": "2026-11-29T17:43:10.956054+00:00",
     "qbNames": {
       "home": "Sam Darnold",
       "away": "J.J. McCarthy"
@@ -329651,7 +329651,7 @@
     },
     "layerExplanationStatus": "provisional",
     "verificationLevel": "review",
-    "verificationAt": "2026-11-29T17:41:31.005166+00:00",
+    "verificationAt": "2026-11-29T17:43:10.956054+00:00",
     "verificationIssues": [
       "SEA: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
       "NYG: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
@@ -329665,7 +329665,7 @@
   {
     "gameId": "2026_14_BUF_GB",
     "kickoff": "2026-12-14T01:20:00+00:00",
-    "recordedAt": "2026-11-29T17:41:31.005166+00:00",
+    "recordedAt": "2026-11-29T17:43:10.956054+00:00",
     "kind": "refresh",
     "origin": "automated-verified-source-refresh",
     "home": "GB",
@@ -329696,14 +329696,14 @@
     "prePersonnelProbability": 0.3852,
     "provisionalPlayerApplied": true,
     "personnelSourceMode": "fresh",
-    "personnelSourceObservedAt": "2026-11-29T17:41:31.005166+00:00",
+    "personnelSourceObservedAt": "2026-11-29T17:43:10.956054+00:00",
     "playerEffectDeltas": {
       "qb-statistical": 0.00396,
       "qb-replacement": 0.0,
       "other-injuries": 0.0
     },
     "personnelWarnings": [],
-    "mediaRetrievedAt": "2026-11-29T17:41:31.005166+00:00",
+    "mediaRetrievedAt": "2026-11-29T17:43:10.956054+00:00",
     "qbNames": {
       "home": "Jordan Love",
       "away": "Josh Allen"
@@ -329716,7 +329716,7 @@
     },
     "layerExplanationStatus": "provisional",
     "verificationLevel": "review",
-    "verificationAt": "2026-11-29T17:41:31.005166+00:00",
+    "verificationAt": "2026-11-29T17:43:10.956054+00:00",
     "verificationIssues": [
       "GB: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
       "BUF: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
@@ -329730,7 +329730,7 @@
   {
     "gameId": "2026_14_PIT_JAX",
     "kickoff": "2026-12-15T01:15:00+00:00",
-    "recordedAt": "2026-11-29T17:41:31.005166+00:00",
+    "recordedAt": "2026-11-29T17:43:10.956054+00:00",
     "kind": "refresh",
     "origin": "automated-verified-source-refresh",
     "home": "JAX",
@@ -329750,14 +329750,14 @@
     "prePersonnelProbability": null,
     "provisionalPlayerApplied": false,
     "personnelSourceMode": "fresh",
-    "personnelSourceObservedAt": "2026-11-29T17:41:31.005166+00:00",
+    "personnelSourceObservedAt": "2026-11-29T17:43:10.956054+00:00",
     "playerEffectDeltas": {
       "qb-statistical": 0.0,
       "qb-replacement": 0.0,
       "other-injuries": 0.0
     },
     "personnelWarnings": [],
-    "mediaRetrievedAt": "2026-11-29T17:41:31.005166+00:00",
+    "mediaRetrievedAt": "2026-11-29T17:43:10.956054+00:00",
     "qbNames": {
       "home": "Trevor Lawrence",
       "away": "Mason Rudolph"
@@ -329769,7 +329769,7 @@
     },
     "layerExplanationStatus": "model-derived",
     "verificationLevel": "review",
-    "verificationAt": "2026-11-29T17:41:31.005166+00:00",
+    "verificationAt": "2026-11-29T17:43:10.956054+00:00",
     "verificationIssues": [
       "JAX: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
       "PIT: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
