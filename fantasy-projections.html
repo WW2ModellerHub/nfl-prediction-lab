@@ -8,8 +8,9 @@ function upside(hist,mean,line){if(hist.length<5||mean===null)return null;const 
 function parseImport(str){let out={};for(const row of str.trim().split(/\r?\n/)){if(!row.trim()||/^player_id\s*,/i.test(row))continue;const [id,p,...rest]=row.split(",").map(x=>x.trim());if(!/^[A-Za-z0-9_]+$/.test(id)||!p||rest.length||!Number.isFinite(Number(p))||Object.hasOwn(out,id))throw Error("Invalid or duplicate row: "+row);out[id]=Number(p);}return out;}
 (function run(){
 const $=id=>document.getElementById(id), api="https://api.sleeper.app/v1/", leagueId="1388984626868912128", rosterId=9, sources=["FantasyPros","FFA","Sleeper"], storeKey="nfl-lab-fantasy-v1-"+leagueId;
-let state=null,busy=false, cache={};try{cache=JSON.parse(localStorage.getItem(storeKey)||"{}")||{};}catch{}
+let state=null,busy=false, cache={}, playerIndex=null, playerIndexAt=0;try{cache=JSON.parse(localStorage.getItem(storeKey)||"{}")||{};}catch{}
 function save(){try{localStorage.setItem(storeKey,JSON.stringify(cache));}catch(e){$("storage").textContent="Browser storage unavailable; snapshots will not persist.";}}
+async function getPlayers(){if(playerIndex&&Date.now()-playerIndexAt<86400000)return playerIndex;playerIndex=await get(api+"players/nfl");playerIndexAt=Date.now();return playerIndex;}
 async function get(url){const r=await fetch(url,{cache:"no-store",signal:AbortSignal.timeout(20000)});if(!r.ok)throw Error("HTTP "+r.status);return r.json();}
 const number=x=>x!==null&&x!==undefined&&x!==""&&Number.isFinite(Number(x))?Number(x):null;
 const fmt=x=>x===null||x===undefined?"—":Number(x).toFixed(1);
@@ -22,10 +23,10 @@ function team(t){return ({JAC:"JAX",WSH:"WAS",LAR:"LA",LAC:"LAC"})[t]||t;}
 function gamesMap(data){const m={};for(const ev of data?.events||[]){const c=ev.competitions?.[0];for(const x of c?.competitors||[]){m[team(x.team?.abbreviation)]={start:Date.parse(ev.date),pre:ev.status?.type?.state==="pre"};}}return m;}
 function cell(row,txt){const td=document.createElement("td");td.textContent=txt;row.append(td);}
 function render(){if(!state)return;const {year,week,own,owners,players,raw,history,gameMap,scoring,actualWeeks}=state, key=year+"-"+week, imports=cache.imports?.[key]||{};const snapshots=(cache.snapshots??={});const snap=(snapshots[key]??={});let rows=[];
-for(const id of Object.keys(players)){const p=players[id]||{},owner=owners[id],position=p.position||(/^[A-Z]{2,3}$/.test(id)?"DEF":""),tm=team(p.team||(/^[A-Z]{2,3}$/.test(id)?id:""));if(!["QB","RB","WR","TE","K","DEF"].includes(position))continue;
+for(const id of new Set([...Object.keys(owners),...Object.keys(raw),...Object.keys(imports.FantasyPros||{}),...Object.keys(imports.FFA||{})])){const p=players[id]||{},owner=owners[id],position=p.position||(/^[A-Z]{2,3}$/.test(id)?"DEF":""),tm=team(p.team||(/^[A-Z]{2,3}$/.test(id)?id:""));if(!["QB","RB","WR","TE","K","DEF"].includes(position))continue;
 const game=gameMap[tm],pregame=!!(game?.pre&&game.start>Date.now()),locked=!!(game&&game.start<=Date.now())||!!(game&&!game.pre);
 const vals={Sleeper:scores(raw[id],scoring),FantasyPros:number(imports.FantasyPros?.[id]),FFA:number(imports.FFA?.[id])};
-const current=blend(vals), prior=snap[id];if(pregame&&current!==null&&owner===rosterId){const initial=prior||{values:{},sourceAt:{},position};for(const [source,value] of Object.entries(vals)){if(typeof value==="number"&&typeof initial.values[source]!=="number"){initial.values[source]=value;(initial.sourceAt??={})[source]=new Date().toISOString();}}initial.mean=blend(initial.values);snap[id]=initial;}
+const current=blend(vals), prior=snap[id];if(!owner&&current===null&&!prior)continue;if(pregame&&current!==null&&owner===rosterId){const initial=prior||{values:{},sourceAt:{},position};for(const [source,value] of Object.entries(vals)){if(typeof value==="number"&&typeof initial.values[source]!=="number"){initial.values[source]=value;(initial.sourceAt??={})[source]=new Date().toISOString();}}initial.mean=blend(initial.values);snap[id]=initial;}
 const use=locked?snap[id]?.values||null:vals,mean=use?blend(use):null, hist=history[id]||[], label=owner===rosterId?(own.starters||[]).includes(id)?"Starter":"Bench":owner?"Rostered":"Free agent";
 const n=use?Object.values(use).filter(x=>typeof x==="number").length:0;
 rows.push({id,name:p.full_name||[p.first_name,p.last_name].filter(Boolean).join(" ")||id,position,tm,label,vals:use||{},mean,n,hist,locked,status:p.injury_status||"",p15:upside(hist,mean,15),p20:upside(hist,mean,20),p25:upside(hist,mean,25)});
@@ -47,7 +48,7 @@ const proj=get(p1).then(x=>{if(!Object.keys(normalize(x)).length)throw Error("Em
 const schedule=get("https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?seasontype=2&week="+week+"&dates="+year).catch(()=>null);
 const current=get(api+"league/"+leagueId+"/matchups/"+week).catch(()=>null);
 const histWeeks=Array.from({length:week-1},(_,i)=>i+1);
-const [players,p,s,matchups,...past]=await Promise.all([get(api+"players/nfl"),proj,schedule,current,...histWeeks.map(w=>get(api+"league/"+leagueId+"/matchups/"+w).catch(()=>null))]);
+const [players,p,s,matchups,...past]=await Promise.all([getPlayers(),proj,schedule,current,...histWeeks.map(w=>get(api+"league/"+leagueId+"/matchups/"+w).catch(()=>null))]);
 const matchup=matchups?.find(r=>Number(r.roster_id)===rosterId);if(matchup?.starters)own.starters=matchup.starters;
 const history={},actualWeeks={};past.forEach((rs,i)=>{if(!Array.isArray(rs))return;const actual={};for(const r of rs)for(const [id,v] of Object.entries(r.players_points||{})){const n=number(v);if(n!==null)actual[id]=n;}actualWeeks[histWeeks[i]]=actual;for(const [id,n] of Object.entries(actual))(history[id]??=[]).push(n);});
 state={year,week,own,owners,players,raw:normalize(p),history,gameMap:gamesMap(s),scoring:league.scoring_settings||{},actualWeeks};
