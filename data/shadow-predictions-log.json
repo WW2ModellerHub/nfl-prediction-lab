@@ -1141,5 +1141,68 @@
     "baselineHomeProbability": 0.648072,
     "model": "joint-xgb-v2-2026-11-09",
     "researchOnly": true
+  },
+  {
+    "gameId": "2026_15_SF_LAC",
+    "kickoff": "2026-12-18T01:15:00+00:00",
+    "recordedAt": "2026-11-29T21:20:54.288504+00:00",
+    "homeProbability": 0.275236,
+    "baselineHomeProbability": 0.309148,
+    "model": "joint-xgb-v2-2026-11-09",
+    "researchOnly": true
+  },
+  {
+    "gameId": "2026_15_SEA_PHI",
+    "kickoff": "2026-12-19T22:00:00+00:00",
+    "recordedAt": "2026-11-29T21:20:54.288504+00:00",
+    "homeProbability": 0.347491,
+    "baselineHomeProbability": 0.411506,
+    "model": "joint-xgb-v2-2026-11-09",
+    "researchOnly": true
+  },
+  {
+    "gameId": "2026_15_CHI_BUF",
+    "kickoff": "2026-12-20T01:20:00+00:00",
+    "recordedAt": "2026-11-29T21:20:54.288504+00:00",
+    "homeProbability": 0.63049,
+    "baselineHomeProbability": 0.6587,
+    "model": "joint-xgb-v2-2026-11-09",
+    "researchOnly": true
+  },
+  {
+    "gameId": "2026_15_ATL_WAS",
+    "kickoff": "2026-12-20T18:00:00+00:00",
+    "recordedAt": "2026-11-29T21:20:54.288504+00:00",
+    "homeProbability": 0.71357,
+    "baselineHomeProbability": 0.642356,
+    "model": "joint-xgb-v2-2026-11-09",
+    "researchOnly": true
+  },
+  {
+    "gameId": "2026_15_BAL_PIT",
+    "kickoff": "2026-12-20T18:00:00+00:00",
+    "recordedAt": "2026-11-29T21:20:54.288504+00:00",
+    "homeProbability": 0.6792,
+    "baselineHomeProbability": 0.681097,
+    "model": "joint-xgb-v2-2026-11-09",
+    "researchOnly": true
+  },
+  {
+    "gameId": "2026_15_CIN_CAR",
+    "kickoff": "2026-12-20T18:00:00+00:00",
+    "recordedAt": "2026-11-29T21:20:54.288504+00:00",
+    "homeProbability": 0.378755,
+    "baselineHomeProbability": 0.442811,
+    "model": "joint-xgb-v2-2026-11-09",
+    "researchOnly": true
+  },
+  {
+    "gameId": "2026_15_CLE_NYG",
+    "kickoff": "2026-12-20T18:00:00+00:00",
+    "recordedAt": "2026-11-29T21:20:54.288504+00:00",
+    "homeProbability": 0.670928,
+    "baselineHomeProbability": 0.600099,
+    "model": "joint-xgb-v2-2026-11-09",
+    "researchOnly": true
   }
 ]
