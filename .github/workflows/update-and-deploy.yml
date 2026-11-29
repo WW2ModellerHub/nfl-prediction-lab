@@ -112,5 +112,10 @@ jobs:
       - uses: actions/upload-pages-artifact@v4
         with:
           path: '.'
+      # GitHub's artifact listing is sometimes eventually consistent. Deploying
+      # within a fraction of a second after upload can report zero artifacts.
+      # Do not retry the whole run: repeated uploads create duplicate artifacts.
+      - name: Allow Pages artifact to become available
+        run: sleep 20
       - id: deployment
         uses: actions/deploy-pages@v4
