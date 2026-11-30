@@ -3712,5 +3712,142 @@
     "baselineHomeProbability": 0.57653,
     "adjustmentActive": false,
     "situationalProbabilityDelta": 0
+  },
+  {
+    "gameId": "2026_15_DAL_LA",
+    "recordedAt": "2026-11-30T04:19:21.339605+00:00",
+    "kickoff": "2026-12-20T21:25:00+00:00",
+    "home": "LA",
+    "away": "DAL",
+    "homeProbability": 0.72842,
+    "predMargin": 6.17,
+    "predTotal": 51.61,
+    "situationalSignals": [],
+    "model": "elo-form-v1-overlays-validated-v1.5",
+    "overlayType": "none",
+    "tacticalProbabilityDelta": 0,
+    "playerProbabilityDelta": 0,
+    "qbProbabilityDelta": 0,
+    "qbResearch": {
+      "eligible": true,
+      "features": [
+        -0.128,
+        0.003999999999999997,
+        0
+      ],
+      "status": "eligible",
+      "reason": "Prior-game QB observations available",
+      "source": "Recorded prior starter or dated pregame depth chart, not game-day confirmation"
+    },
+    "qbObserved": {
+      "home": "00-0026498",
+      "away": "00-0033077"
+    },
+    "injuryReportAsOf": null,
+    "qbInjuryProbabilityWeight": 0,
+    "playerFeatures": null,
+    "playerImpactStatus": "informational",
+    "tacticalFeatures": [
+      -1.1084613317788339,
+      -0.5672342363882157,
+      -0.05176728835511995,
+      -0.11812259743215592
+    ],
+    "baselineHomeProbability": 0.72842,
+    "adjustmentActive": false,
+    "situationalProbabilityDelta": 0
+  },
+  {
+    "gameId": "2026_15_DEN_LV",
+    "recordedAt": "2026-11-30T04:19:21.339605+00:00",
+    "kickoff": "2026-12-20T21:25:00+00:00",
+    "home": "LV",
+    "away": "DEN",
+    "homeProbability": 0.32135,
+    "predMargin": -3.21,
+    "predTotal": 47.86,
+    "situationalSignals": [
+      "rest_edge",
+      "repeat_road"
+    ],
+    "model": "elo-form-v1-overlays-validated-v1.5",
+    "overlayType": "none",
+    "tacticalProbabilityDelta": 0,
+    "playerProbabilityDelta": 0,
+    "qbProbabilityDelta": 0,
+    "qbResearch": {
+      "eligible": true,
+      "features": [
+        -0.025999999999999995,
+        -0.09,
+        0
+      ],
+      "status": "eligible",
+      "reason": "Prior-game QB observations available",
+      "source": "Recorded prior starter or dated pregame depth chart, not game-day confirmation"
+    },
+    "qbObserved": {
+      "home": "00-0041562",
+      "away": "00-0039732"
+    },
+    "injuryReportAsOf": null,
+    "qbInjuryProbabilityWeight": 0,
+    "playerFeatures": null,
+    "playerImpactStatus": "informational",
+    "tacticalFeatures": [
+      0.36079792335002037,
+      0.32513074987568685,
+      -1.0970736308271545,
+      -0.1503227551785391
+    ],
+    "baselineHomeProbability": 0.32135,
+    "adjustmentActive": false,
+    "situationalProbabilityDelta": 0
+  },
+  {
+    "gameId": "2026_15_DET_MIN",
+    "recordedAt": "2026-11-30T04:19:21.339605+00:00",
+    "kickoff": "2026-12-21T01:20:00+00:00",
+    "home": "MIN",
+    "away": "DET",
+    "homeProbability": 0.55127,
+    "predMargin": 1.06,
+    "predTotal": 43.98,
+    "situationalSignals": [
+      "rest_edge"
+    ],
+    "model": "elo-form-v1-overlays-validated-v1.5",
+    "overlayType": "none",
+    "tacticalProbabilityDelta": 0,
+    "playerProbabilityDelta": 0,
+    "qbProbabilityDelta": 0,
+    "qbResearch": {
+      "eligible": true,
+      "features": [
+        -0.14400000000000002,
+        0.018000000000000002,
+        0
+      ],
+      "status": "eligible",
+      "reason": "Prior-game QB observations available",
+      "source": "Recorded prior starter or dated pregame depth chart, not game-day confirmation"
+    },
+    "qbObserved": {
+      "home": "00-0029604",
+      "away": "00-0033106"
+    },
+    "injuryReportAsOf": null,
+    "qbInjuryProbabilityWeight": 0,
+    "playerFeatures": null,
+    "playerImpactStatus": "informational",
+    "tacticalFeatures": [
+      -1.2192011620559795,
+      -0.462654248147895,
+      0.43491708539933543,
+      -0.19071293923152804
+    ],
+    "baselineHomeProbability": 0.55127,
+    "adjustmentActive": false,
+    "situationalProbabilityDelta": 0
   }
 ]

@@ -1633,5 +1633,35 @@
     "eligibleForBetting": false,
     "evidenceLevel": "review",
     "note": "First genuinely published provisional pick, not reconstructed"
+  },
+  {
+    "gameId": "2026_15_IND_TEN",
+    "home": "TEN",
+    "away": "IND",
+    "kickoff": "2026-12-20T18:00:00+00:00",
+    "recordedAt": "2026-11-30T04:19:21.339605+00:00",
+    "modelVersion": "primary-provisional-v2+joint-xgb-v2-2026-11-09",
+    "kind": "first-versioned-primary",
+    "homeProbability": 0.45071,
+    "originalHomeProbability": 0.4598,
+    "researchOnly": true,
+    "eligibleForBetting": false,
+    "evidenceLevel": "review",
+    "note": "First genuinely published provisional pick, not reconstructed"
+  },
+  {
+    "gameId": "2026_15_JAX_HOU",
+    "home": "HOU",
+    "away": "JAX",
+    "kickoff": "2026-12-20T18:00:00+00:00",
+    "recordedAt": "2026-11-30T04:19:21.339605+00:00",
+    "modelVersion": "primary-provisional-v2+joint-xgb-v2-2026-11-09",
+    "kind": "first-versioned-primary",
+    "homeProbability": 0.432142,
+    "originalHomeProbability": 0.50915,
+    "researchOnly": true,
+    "eligibleForBetting": false,
+    "evidenceLevel": "review",
+    "note": "First genuinely published provisional pick, not reconstructed"
   }
 ]

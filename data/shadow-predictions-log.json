@@ -1204,5 +1204,32 @@
     "baselineHomeProbability": 0.600099,
     "model": "joint-xgb-v2-2026-11-09",
     "researchOnly": true
+  },
+  {
+    "gameId": "2026_15_IND_TEN",
+    "kickoff": "2026-12-20T18:00:00+00:00",
+    "recordedAt": "2026-11-30T04:19:21.339605+00:00",
+    "homeProbability": 0.45071,
+    "baselineHomeProbability": 0.459833,
+    "model": "joint-xgb-v2-2026-11-09",
+    "researchOnly": true
+  },
+  {
+    "gameId": "2026_15_JAX_HOU",
+    "kickoff": "2026-12-20T18:00:00+00:00",
+    "recordedAt": "2026-11-30T04:19:21.339605+00:00",
+    "homeProbability": 0.432142,
+    "baselineHomeProbability": 0.508784,
+    "model": "joint-xgb-v2-2026-11-09",
+    "researchOnly": true
+  },
+  {
+    "gameId": "2026_15_MIA_GB",
+    "kickoff": "2026-12-20T18:00:00+00:00",
+    "recordedAt": "2026-11-30T04:19:21.339605+00:00",
+    "homeProbability": 0.797773,
+    "baselineHomeProbability": 0.742618,
+    "model": "joint-xgb-v2-2026-11-09",
+    "researchOnly": true
   }
 ]
