@@ -3849,5 +3849,43 @@
     "baselineHomeProbability": 0.55127,
     "adjustmentActive": false,
     "situationalProbabilityDelta": 0
+  },
+  {
+    "gameId": "2026_15_NE_KC",
+    "recordedAt": "2026-12-01T03:56:50.125245+00:00",
+    "kickoff": "2026-12-22T01:15:00+00:00",
+    "home": "KC",
+    "away": "NE",
+    "homeProbability": 0.60965,
+    "predMargin": 4.55,
+    "predTotal": 43.98,
+    "situationalSignals": [
+      "rest_edge",
+      "repeat_road"
+    ],
+    "model": "elo-form-v1-overlays-validated-v1.5",
+    "overlayType": "none",
+    "tacticalProbabilityDelta": 0,
+    "playerProbabilityDelta": 0,
+    "qbProbabilityDelta": 0,
+    "qbResearch": {
+      "eligible": false,
+      "features": null,
+      "status": "missing-observations",
+      "reason": "KC: recent pregame QB and sufficient prior dropbacks unavailable; NE: recent pregame QB and sufficient prior dropbacks unavailable",
+      "source": "Recorded prior starter or dated pregame depth chart, not game-day confirmation"
+    },
+    "qbObserved": {
+      "home": "00-0033873",
+      "away": "00-0039851"
+    },
+    "injuryReportAsOf": null,
+    "qbInjuryProbabilityWeight": 0,
+    "playerFeatures": null,
+    "playerImpactStatus": "informational",
+    "tacticalFeatures": null,
+    "baselineHomeProbability": 0.60965,
+    "adjustmentActive": false,
+    "situationalProbabilityDelta": 0
   }
 ]

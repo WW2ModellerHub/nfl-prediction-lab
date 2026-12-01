@@ -1663,5 +1663,20 @@
     "eligibleForBetting": false,
     "evidenceLevel": "review",
     "note": "First genuinely published provisional pick, not reconstructed"
+  },
+  {
+    "gameId": "2026_15_NO_TB",
+    "home": "TB",
+    "away": "NO",
+    "kickoff": "2026-12-20T18:00:00+00:00",
+    "recordedAt": "2026-12-01T03:56:50.125245+00:00",
+    "modelVersion": "primary-provisional-v2+joint-xgb-v2-2026-11-09",
+    "kind": "first-versioned-primary",
+    "homeProbability": 0.726111,
+    "originalHomeProbability": 0.6545,
+    "researchOnly": true,
+    "eligibleForBetting": false,
+    "evidenceLevel": "review",
+    "note": "First genuinely published provisional pick, not reconstructed"
   }
 ]
