@@ -3887,5 +3887,42 @@
     "baselineHomeProbability": 0.60965,
     "adjustmentActive": false,
     "situationalProbabilityDelta": 0
+  },
+  {
+    "gameId": "2026_16_HOU_PHI",
+    "recordedAt": "2026-12-04T09:57:45.206596+00:00",
+    "kickoff": "2026-12-25T01:15:00+00:00",
+    "home": "PHI",
+    "away": "HOU",
+    "homeProbability": 0.49604,
+    "predMargin": -0.91,
+    "predTotal": 46.17,
+    "situationalSignals": [
+      "rest_edge"
+    ],
+    "model": "elo-form-v1-overlays-validated-v1.5",
+    "overlayType": "none",
+    "tacticalProbabilityDelta": 0,
+    "playerProbabilityDelta": 0,
+    "qbProbabilityDelta": 0,
+    "qbResearch": {
+      "eligible": false,
+      "features": null,
+      "status": "missing-observations",
+      "reason": "PHI: recent pregame QB and sufficient prior dropbacks unavailable; HOU: recent pregame QB and sufficient prior dropbacks unavailable",
+      "source": "Recorded prior starter or dated pregame depth chart, not game-day confirmation"
+    },
+    "qbObserved": {
+      "home": "00-0039398",
+      "away": "00-0039163"
+    },
+    "injuryReportAsOf": null,
+    "qbInjuryProbabilityWeight": 0,
+    "playerFeatures": null,
+    "playerImpactStatus": "informational",
+    "tacticalFeatures": null,
+    "baselineHomeProbability": 0.49604,
+    "adjustmentActive": false,
+    "situationalProbabilityDelta": 0
   }
 ]
