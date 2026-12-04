@@ -3924,5 +3924,77 @@
     "baselineHomeProbability": 0.49604,
     "adjustmentActive": false,
     "situationalProbabilityDelta": 0
+  },
+  {
+    "gameId": "2026_16_GB_CHI",
+    "recordedAt": "2026-12-04T21:30:58.227834+00:00",
+    "kickoff": "2026-12-25T18:00:00+00:00",
+    "home": "CHI",
+    "away": "GB",
+    "homeProbability": 0.66682,
+    "predMargin": 5.02,
+    "predTotal": 46.65,
+    "situationalSignals": [
+      "repeat_road"
+    ],
+    "model": "elo-form-v1-overlays-validated-v1.5",
+    "overlayType": "none",
+    "tacticalProbabilityDelta": 0,
+    "playerProbabilityDelta": 0,
+    "qbProbabilityDelta": 0,
+    "qbResearch": {
+      "eligible": false,
+      "features": null,
+      "status": "missing-observations",
+      "reason": "CHI: recent pregame QB and sufficient prior dropbacks unavailable; GB: recent pregame QB and sufficient prior dropbacks unavailable",
+      "source": "Recorded prior starter or dated pregame depth chart, not game-day confirmation"
+    },
+    "qbObserved": {
+      "home": "00-0039918",
+      "away": "00-0036264"
+    },
+    "injuryReportAsOf": null,
+    "qbInjuryProbabilityWeight": 0,
+    "playerFeatures": null,
+    "playerImpactStatus": "informational",
+    "tacticalFeatures": null,
+    "baselineHomeProbability": 0.66682,
+    "adjustmentActive": false,
+    "situationalProbabilityDelta": 0
+  },
+  {
+    "gameId": "2026_16_BUF_DEN",
+    "recordedAt": "2026-12-04T21:30:58.227834+00:00",
+    "kickoff": "2026-12-25T21:30:00+00:00",
+    "home": "DEN",
+    "away": "BUF",
+    "homeProbability": 0.48023,
+    "predMargin": -0.98,
+    "predTotal": 43.57,
+    "situationalSignals": [],
+    "model": "elo-form-v1-overlays-validated-v1.5",
+    "overlayType": "none",
+    "tacticalProbabilityDelta": 0,
+    "playerProbabilityDelta": 0,
+    "qbProbabilityDelta": 0,
+    "qbResearch": {
+      "eligible": false,
+      "features": null,
+      "status": "missing-observations",
+      "reason": "DEN: recent pregame QB and sufficient prior dropbacks unavailable; BUF: recent pregame QB and sufficient prior dropbacks unavailable",
+      "source": "Recorded prior starter or dated pregame depth chart, not game-day confirmation"
+    },
+    "qbObserved": {
+      "home": "00-0039732",
+      "away": "00-0034857"
+    },
+    "injuryReportAsOf": null,
+    "qbInjuryProbabilityWeight": 0,
+    "playerFeatures": null,
+    "playerImpactStatus": "informational",
+    "tacticalFeatures": null,
+    "baselineHomeProbability": 0.48023,
+    "adjustmentActive": false,
+    "situationalProbabilityDelta": 0
   }
 ]
