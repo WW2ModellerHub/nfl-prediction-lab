@@ -6422,6 +6422,574 @@
       },
       "trainingEligible": false,
       "source": "Live pre-kickoff pipeline capture, never a postgame reconstruction"
+    },
+    {
+      "captureVersion": 2,
+      "gameId": "2026_14_ATL_CLE",
+      "season": 2026,
+      "week": 14,
+      "kickoff": "2026-12-13T18:00:00+00:00",
+      "recordedAt": "2026-12-05T21:19:50.045643+00:00",
+      "window": "early",
+      "home": "CLE",
+      "away": "ATL",
+      "baselineHomeProbability": 0.608,
+      "publishedHomeProbability": 0.60373,
+      "jointVersion": "joint-xgb-v2-2026-11-09",
+      "jointHomeProbability": 0.587838,
+      "jointMissingEvidence": [
+        "Timestamped historical injury archive",
+        "As-of projected QB with prior statistics",
+        "Historical play-by-play tactical observations",
+        "Archived pregame weather (no trained coefficient)"
+      ],
+      "weather": {
+        "status": "forecast",
+        "roof": "outdoors",
+        "stadiumId": "CLE00",
+        "source": "Open-Meteo",
+        "sourceRetrievedAt": "2026-12-05T21:19:50.045643+00:00",
+        "forecastFor": "2026-12-13T18:00:00+00:00",
+        "values": {
+          "temperatureC": 6.1,
+          "precipitationChancePct": 19.0,
+          "windMph": 14.0,
+          "gustMph": 20.6,
+          "snowfallCm": 0.0
+        }
+      },
+      "quarterbacks": {
+        "home": {
+          "id": "00-0040668",
+          "status": "Depth-chart QB (not a confirmed starter)",
+          "priorDropbacks": 164.0,
+          "priorEPA": -0.175
+        },
+        "away": {
+          "id": "00-0039917",
+          "status": "Depth-chart QB (not a confirmed starter)",
+          "priorDropbacks": 254.0,
+          "priorEPA": -0.207
+        }
+      },
+      "injuries": {
+        "status": "unavailable",
+        "asOf": null,
+        "observedFlagCounts": null,
+        "verifiedActiveRoster": false
+      },
+      "trainingEligible": false,
+      "source": "Live pre-kickoff pipeline capture, never a postgame reconstruction"
+    },
+    {
+      "captureVersion": 2,
+      "gameId": "2026_14_CHI_MIA",
+      "season": 2026,
+      "week": 14,
+      "kickoff": "2026-12-13T18:00:00+00:00",
+      "recordedAt": "2026-12-05T21:19:50.045643+00:00",
+      "window": "early",
+      "home": "MIA",
+      "away": "CHI",
+      "baselineHomeProbability": 0.2954,
+      "publishedHomeProbability": 0.28359,
+      "jointVersion": "joint-xgb-v2-2026-11-09",
+      "jointHomeProbability": 0.263361,
+      "jointMissingEvidence": [
+        "Timestamped historical injury archive",
+        "As-of projected QB with prior statistics",
+        "Historical play-by-play tactical observations",
+        "Archived pregame weather (no trained coefficient)"
+      ],
+      "weather": {
+        "status": "forecast",
+        "roof": "outdoors",
+        "stadiumId": "MIA00",
+        "source": "Open-Meteo",
+        "sourceRetrievedAt": "2026-12-05T21:19:50.045643+00:00",
+        "forecastFor": "2026-12-13T18:00:00+00:00",
+        "values": {
+          "temperatureC": 27.6,
+          "precipitationChancePct": 30.0,
+          "windMph": 17.6,
+          "gustMph": 23.0,
+          "snowfallCm": 0.0
+        }
+      },
+      "quarterbacks": {
+        "home": {
+          "id": "00-0040014",
+          "status": "Depth-chart QB (not a confirmed starter)",
+          "priorDropbacks": 117.0,
+          "priorEPA": -0.312
+        },
+        "away": {
+          "id": "00-0039918",
+          "status": "Depth-chart QB (not a confirmed starter)",
+          "priorDropbacks": 282.0,
+          "priorEPA": 0.064
+        }
+      },
+      "injuries": {
+        "status": "unavailable",
+        "asOf": null,
+        "observedFlagCounts": null,
+        "verifiedActiveRoster": false
+      },
+      "trainingEligible": false,
+      "source": "Live pre-kickoff pipeline capture, never a postgame reconstruction"
+    },
+    {
+      "captureVersion": 2,
+      "gameId": "2026_14_DEN_NYJ",
+      "season": 2026,
+      "week": 14,
+      "kickoff": "2026-12-13T18:00:00+00:00",
+      "recordedAt": "2026-12-05T21:19:50.045643+00:00",
+      "window": "early",
+      "home": "NYJ",
+      "away": "DEN",
+      "baselineHomeProbability": 0.3227,
+      "publishedHomeProbability": 0.32699,
+      "jointVersion": "joint-xgb-v2-2026-11-09",
+      "jointHomeProbability": 0.290211,
+      "jointMissingEvidence": [
+        "Timestamped historical injury archive",
+        "As-of projected QB with prior statistics",
+        "Historical play-by-play tactical observations",
+        "Archived pregame weather (no trained coefficient)"
+      ],
+      "weather": {
+        "status": "forecast",
+        "roof": "outdoors",
+        "stadiumId": "NYC01",
+        "source": "Open-Meteo",
+        "sourceRetrievedAt": "2026-12-05T21:19:50.045643+00:00",
+        "forecastFor": "2026-12-13T18:00:00+00:00",
+        "values": {
+          "temperatureC": 12.4,
+          "precipitationChancePct": 5.0,
+          "windMph": 12.1,
+          "gustMph": 31.3,
+          "snowfallCm": 0.0
+        }
+      },
+      "quarterbacks": {
+        "home": {
+          "id": "00-0030565",
+          "status": "Depth-chart QB (not a confirmed starter)",
+          "priorDropbacks": 239.0,
+          "priorEPA": 0.07
+        },
+        "away": {
+          "id": "00-0039732",
+          "status": "Depth-chart QB (not a confirmed starter)",
+          "priorDropbacks": 281.0,
+          "priorEPA": -0.063
+        }
+      },
+      "injuries": {
+        "status": "unavailable",
+        "asOf": null,
+        "observedFlagCounts": null,
+        "verifiedActiveRoster": false
+      },
+      "trainingEligible": false,
+      "source": "Live pre-kickoff pipeline capture, never a postgame reconstruction"
+    },
+    {
+      "captureVersion": 2,
+      "gameId": "2026_14_HOU_WAS",
+      "season": 2026,
+      "week": 14,
+      "kickoff": "2026-12-13T18:00:00+00:00",
+      "recordedAt": "2026-12-05T21:19:50.045643+00:00",
+      "window": "early",
+      "home": "WAS",
+      "away": "HOU",
+      "baselineHomeProbability": 0.5082,
+      "publishedHomeProbability": 0.50037,
+      "jointVersion": "joint-xgb-v2-2026-11-09",
+      "jointHomeProbability": 0.432785,
+      "jointMissingEvidence": [
+        "Timestamped historical injury archive",
+        "As-of projected QB with prior statistics",
+        "Historical play-by-play tactical observations",
+        "Archived pregame weather (no trained coefficient)"
+      ],
+      "weather": {
+        "status": "forecast",
+        "roof": "outdoors",
+        "stadiumId": "WAS00",
+        "source": "Open-Meteo",
+        "sourceRetrievedAt": "2026-12-05T21:19:50.045643+00:00",
+        "forecastFor": "2026-12-13T18:00:00+00:00",
+        "values": {
+          "temperatureC": 13.4,
+          "precipitationChancePct": 10.0,
+          "windMph": 13.0,
+          "gustMph": 36.5,
+          "snowfallCm": 0.0
+        }
+      },
+      "quarterbacks": {
+        "home": {
+          "id": "00-0039910",
+          "status": "Depth-chart QB (not a confirmed starter)",
+          "priorDropbacks": 260.0,
+          "priorEPA": -0.033
+        },
+        "away": {
+          "id": "00-0039163",
+          "status": "Depth-chart QB (not a confirmed starter)",
+          "priorDropbacks": 283.0,
+          "priorEPA": 0.173
+        }
+      },
+      "injuries": {
+        "status": "unavailable",
+        "asOf": null,
+        "observedFlagCounts": null,
+        "verifiedActiveRoster": false
+      },
+      "trainingEligible": false,
+      "source": "Live pre-kickoff pipeline capture, never a postgame reconstruction"
+    },
+    {
+      "captureVersion": 2,
+      "gameId": "2026_14_IND_PHI",
+      "season": 2026,
+      "week": 14,
+      "kickoff": "2026-12-13T18:00:00+00:00",
+      "recordedAt": "2026-12-05T21:19:50.045643+00:00",
+      "window": "early",
+      "home": "PHI",
+      "away": "IND",
+      "baselineHomeProbability": 0.6726,
+      "publishedHomeProbability": 0.6726,
+      "jointVersion": "joint-xgb-v2-2026-11-09",
+      "jointHomeProbability": 0.660763,
+      "jointMissingEvidence": [
+        "Timestamped historical injury archive",
+        "As-of projected QB with prior statistics",
+        "Historical play-by-play tactical observations",
+        "Archived pregame weather (no trained coefficient)"
+      ],
+      "weather": {
+        "status": "forecast",
+        "roof": "outdoors",
+        "stadiumId": "PHI00",
+        "source": "Open-Meteo",
+        "sourceRetrievedAt": "2026-12-05T21:19:50.045643+00:00",
+        "forecastFor": "2026-12-13T18:00:00+00:00",
+        "values": {
+          "temperatureC": 13.6,
+          "precipitationChancePct": 5.0,
+          "windMph": 13.9,
+          "gustMph": 35.3,
+          "snowfallCm": 0.0
+        }
+      },
+      "quarterbacks": {
+        "home": {
+          "id": "00-0039398",
+          "status": "Depth-chart QB (not a confirmed starter)",
+          "priorDropbacks": 126.0,
+          "priorEPA": -0.06
+        },
+        "away": {
+          "id": "00-0039164",
+          "status": "Depth-chart QB (not a confirmed starter)",
+          "priorDropbacks": 32.0,
+          "priorEPA": -0.112
+        }
+      },
+      "injuries": {
+        "status": "unavailable",
+        "asOf": null,
+        "observedFlagCounts": null,
+        "verifiedActiveRoster": false
+      },
+      "trainingEligible": false,
+      "source": "Live pre-kickoff pipeline capture, never a postgame reconstruction"
+    },
+    {
+      "captureVersion": 2,
+      "gameId": "2026_14_KC_CIN",
+      "season": 2026,
+      "week": 14,
+      "kickoff": "2026-12-13T18:00:00+00:00",
+      "recordedAt": "2026-12-05T21:19:50.045643+00:00",
+      "window": "early",
+      "home": "CIN",
+      "away": "KC",
+      "baselineHomeProbability": 0.5317,
+      "publishedHomeProbability": 0.53458,
+      "jointVersion": "joint-xgb-v2-2026-11-09",
+      "jointHomeProbability": 0.52374,
+      "jointMissingEvidence": [
+        "Timestamped historical injury archive",
+        "As-of projected QB with prior statistics",
+        "Historical play-by-play tactical observations",
+        "Archived pregame weather (no trained coefficient)"
+      ],
+      "weather": {
+        "status": "forecast",
+        "roof": "outdoors",
+        "stadiumId": "CIN00",
+        "source": "Open-Meteo",
+        "sourceRetrievedAt": "2026-12-05T21:19:50.045643+00:00",
+        "forecastFor": "2026-12-13T18:00:00+00:00",
+        "values": {
+          "temperatureC": 8.3,
+          "precipitationChancePct": 25.0,
+          "windMph": 5.5,
+          "gustMph": 8.1,
+          "snowfallCm": 0.0
+        }
+      },
+      "quarterbacks": {
+        "home": {
+          "id": "00-0036442",
+          "status": "Depth-chart QB (not a confirmed starter)",
+          "priorDropbacks": 309.0,
+          "priorEPA": 0.286
+        },
+        "away": {
+          "id": "00-0033873",
+          "status": "Depth-chart QB (not a confirmed starter)",
+          "priorDropbacks": 288.0,
+          "priorEPA": 0.207
+        }
+      },
+      "injuries": {
+        "status": "unavailable",
+        "asOf": null,
+        "observedFlagCounts": null,
+        "verifiedActiveRoster": false
+      },
+      "trainingEligible": false,
+      "source": "Live pre-kickoff pipeline capture, never a postgame reconstruction"
+    },
+    {
+      "captureVersion": 2,
+      "gameId": "2026_14_NO_CAR",
+      "season": 2026,
+      "week": 14,
+      "kickoff": "2026-12-13T18:00:00+00:00",
+      "recordedAt": "2026-12-05T21:19:50.045643+00:00",
+      "window": "early",
+      "home": "CAR",
+      "away": "NO",
+      "baselineHomeProbability": 0.6694,
+      "publishedHomeProbability": 0.67241,
+      "jointVersion": "joint-xgb-v2-2026-11-09",
+      "jointHomeProbability": 0.684213,
+      "jointMissingEvidence": [
+        "Timestamped historical injury archive",
+        "As-of projected QB with prior statistics",
+        "Historical play-by-play tactical observations",
+        "Archived pregame weather (no trained coefficient)"
+      ],
+      "weather": {
+        "status": "forecast",
+        "roof": "outdoors",
+        "stadiumId": "CAR00",
+        "source": "Open-Meteo",
+        "sourceRetrievedAt": "2026-12-05T21:19:50.045643+00:00",
+        "forecastFor": "2026-12-13T18:00:00+00:00",
+        "values": {
+          "temperatureC": 13.6,
+          "precipitationChancePct": 14.0,
+          "windMph": 7.6,
+          "gustMph": 16.1,
+          "snowfallCm": 0.0
+        }
+      },
+      "quarterbacks": {
+        "home": {
+          "id": "00-0039150",
+          "status": "Depth-chart QB (not a confirmed starter)",
+          "priorDropbacks": 304.0,
+          "priorEPA": 0.036
+        },
+        "away": {
+          "id": "00-0040743",
+          "status": "Depth-chart QB (not a confirmed starter)",
+          "priorDropbacks": 312.0,
+          "priorEPA": -0.055
+        }
+      },
+      "injuries": {
+        "status": "unavailable",
+        "asOf": null,
+        "observedFlagCounts": null,
+        "verifiedActiveRoster": false
+      },
+      "trainingEligible": false,
+      "source": "Live pre-kickoff pipeline capture, never a postgame reconstruction"
+    },
+    {
+      "captureVersion": 2,
+      "gameId": "2026_14_TB_BAL",
+      "season": 2026,
+      "week": 14,
+      "kickoff": "2026-12-13T18:00:00+00:00",
+      "recordedAt": "2026-12-05T21:19:50.045643+00:00",
+      "window": "early",
+      "home": "BAL",
+      "away": "TB",
+      "baselineHomeProbability": 0.5844,
+      "publishedHomeProbability": 0.58642,
+      "jointVersion": "joint-xgb-v2-2026-11-09",
+      "jointHomeProbability": 0.531449,
+      "jointMissingEvidence": [
+        "Timestamped historical injury archive",
+        "As-of projected QB with prior statistics",
+        "Historical play-by-play tactical observations",
+        "Archived pregame weather (no trained coefficient)"
+      ],
+      "weather": {
+        "status": "forecast",
+        "roof": "outdoors",
+        "stadiumId": "BAL00",
+        "source": "Open-Meteo",
+        "sourceRetrievedAt": "2026-12-05T21:19:50.045643+00:00",
+        "forecastFor": "2026-12-13T18:00:00+00:00",
+        "values": {
+          "temperatureC": 13.5,
+          "precipitationChancePct": 10.0,
+          "windMph": 11.9,
+          "gustMph": 28.4,
+          "snowfallCm": 0.0
+        }
+      },
+      "quarterbacks": {
+        "home": {
+          "id": "00-0033119",
+          "status": "Depth-chart QB (not a confirmed starter)",
+          "priorDropbacks": 317.0,
+          "priorEPA": -0.067
+        },
+        "away": {
+          "id": "00-0034855",
+          "status": "Depth-chart QB (not a confirmed starter)",
+          "priorDropbacks": 249.0,
+          "priorEPA": -0.115
+        }
+      },
+      "injuries": {
+        "status": "unavailable",
+        "asOf": null,
+        "observedFlagCounts": null,
+        "verifiedActiveRoster": false
+      },
+      "trainingEligible": false,
+      "source": "Live pre-kickoff pipeline capture, never a postgame reconstruction"
+    },
+    {
+      "captureVersion": 2,
+      "gameId": "2026_14_TEN_DET",
+      "season": 2026,
+      "week": 14,
+      "kickoff": "2026-12-13T18:00:00+00:00",
+      "recordedAt": "2026-12-05T21:19:50.045643+00:00",
+      "window": "early",
+      "home": "DET",
+      "away": "TEN",
+      "baselineHomeProbability": 0.8499,
+      "publishedHomeProbability": 0.85361,
+      "jointVersion": "joint-xgb-v2-2026-11-09",
+      "jointHomeProbability": 0.884755,
+      "jointMissingEvidence": [
+        "Timestamped historical injury archive",
+        "As-of projected QB with prior statistics",
+        "Historical play-by-play tactical observations",
+        "Archived pregame weather (no trained coefficient)"
+      ],
+      "weather": {
+        "status": "indoor",
+        "roof": "dome",
+        "stadiumId": "DET00",
+        "source": null,
+        "sourceRetrievedAt": null,
+        "forecastFor": null,
+        "values": {}
+      },
+      "quarterbacks": {
+        "home": {
+          "id": "00-0033106",
+          "status": "Depth-chart QB (not a confirmed starter)",
+          "priorDropbacks": 275.0,
+          "priorEPA": 0.14
+        },
+        "away": {
+          "id": "00-0040676",
+          "status": "Depth-chart QB (not a confirmed starter)",
+          "priorDropbacks": 282.0,
+          "priorEPA": -0.053
+        }
+      },
+      "injuries": {
+        "status": "unavailable",
+        "asOf": null,
+        "observedFlagCounts": null,
+        "verifiedActiveRoster": false
+      },
+      "trainingEligible": false,
+      "source": "Live pre-kickoff pipeline capture, never a postgame reconstruction"
+    },
+    {
+      "captureVersion": 2,
+      "gameId": "2026_14_LAC_LV",
+      "season": 2026,
+      "week": 14,
+      "kickoff": "2026-12-13T21:05:00+00:00",
+      "recordedAt": "2026-12-05T21:19:50.045643+00:00",
+      "window": "early",
+      "home": "LV",
+      "away": "LAC",
+      "baselineHomeProbability": 0.5845,
+      "publishedHomeProbability": 0.59442,
+      "jointVersion": "joint-xgb-v2-2026-11-09",
+      "jointHomeProbability": 0.65923,
+      "jointMissingEvidence": [
+        "Timestamped historical injury archive",
+        "As-of projected QB with prior statistics",
+        "Historical play-by-play tactical observations",
+        "Archived pregame weather (no trained coefficient)"
+      ],
+      "weather": {
+        "status": "indoor",
+        "roof": "dome",
+        "stadiumId": "VEG00",
+        "source": null,
+        "sourceRetrievedAt": null,
+        "forecastFor": null,
+        "values": {}
+      },
+      "quarterbacks": {
+        "home": {
+          "id": "00-0041562",
+          "status": "Depth-chart QB (not a confirmed starter)",
+          "priorDropbacks": 106.0,
+          "priorEPA": -0.046
+        },
+        "away": {
+          "id": "00-0036355",
+          "status": "Depth-chart QB (not a confirmed starter)",
+          "priorDropbacks": 252.0,
+          "priorEPA": -0.176
+        }
+      },
+      "injuries": {
+        "status": "unavailable",
+        "asOf": null,
+        "observedFlagCounts": null,
+        "verifiedActiveRoster": false
+      },
+      "trainingEligible": false,
+      "source": "Live pre-kickoff pipeline capture, never a postgame reconstruction"
     }
   ]
 }
