@@ -3996,5 +3996,51 @@
     "baselineHomeProbability": 0.48023,
     "adjustmentActive": false,
     "situationalProbabilityDelta": 0
+  },
+  {
+    "gameId": "2026_16_LA_SEA",
+    "recordedAt": "2026-12-05T04:30:39.046917+00:00",
+    "kickoff": "2026-12-26T01:15:00+00:00",
+    "home": "SEA",
+    "away": "LA",
+    "homeProbability": 0.58861,
+    "predMargin": 1.84,
+    "predTotal": 39.68,
+    "situationalSignals": [
+      "rest_edge"
+    ],
+    "model": "elo-form-v1-overlays-validated-v1.5",
+    "overlayType": "none",
+    "tacticalProbabilityDelta": 0,
+    "playerProbabilityDelta": 0,
+    "qbProbabilityDelta": 0,
+    "qbResearch": {
+      "eligible": true,
+      "features": [
+        -0.101,
+        -0.058,
+        0
+      ],
+      "status": "eligible",
+      "reason": "Prior-game QB observations available",
+      "source": "Recorded prior starter or dated pregame depth chart, not game-day confirmation"
+    },
+    "qbObserved": {
+      "home": "00-0034869",
+      "away": "00-0026498"
+    },
+    "injuryReportAsOf": null,
+    "qbInjuryProbabilityWeight": 0,
+    "playerFeatures": null,
+    "playerImpactStatus": "informational",
+    "tacticalFeatures": [
+      -0.4200261210398845,
+      -0.09997541751960937,
+      0.35236297598536975,
+      0.21231002533427792
+    ],
+    "baselineHomeProbability": 0.58861,
+    "adjustmentActive": false,
+    "situationalProbabilityDelta": 0
   }
 ]
