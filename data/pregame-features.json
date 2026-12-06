@@ -7770,6 +7770,64 @@
       },
       "trainingEligible": false,
       "source": "Live pre-kickoff pipeline capture, never a postgame reconstruction"
+    },
+    {
+      "captureVersion": 2,
+      "gameId": "2026_13_HOU_PIT",
+      "season": 2026,
+      "week": 13,
+      "kickoff": "2026-12-07T01:20:00+00:00",
+      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+      "window": "late",
+      "home": "PIT",
+      "away": "HOU",
+      "baselineHomeProbability": 0.5844,
+      "publishedHomeProbability": 0.5844,
+      "jointVersion": "joint-xgb-v2-2026-11-09",
+      "jointHomeProbability": 0.531869,
+      "jointMissingEvidence": [
+        "Timestamped historical injury archive",
+        "As-of projected QB with prior statistics",
+        "Historical play-by-play tactical observations",
+        "Archived pregame weather (no trained coefficient)"
+      ],
+      "weather": {
+        "status": "forecast",
+        "roof": "outdoors",
+        "stadiumId": "PIT00",
+        "source": "Open-Meteo",
+        "sourceRetrievedAt": "2026-12-06T21:20:55.430332+00:00",
+        "forecastFor": "2026-12-07T01:00:00+00:00",
+        "values": {
+          "temperatureC": 13.8,
+          "precipitationChancePct": 93.0,
+          "windMph": 14.1,
+          "gustMph": 32.7,
+          "snowfallCm": 0.0
+        }
+      },
+      "quarterbacks": {
+        "home": {
+          "id": "00-0034771",
+          "status": "Depth-chart QB (not a confirmed starter)",
+          "priorDropbacks": 75.0,
+          "priorEPA": -0.001
+        },
+        "away": {
+          "id": "00-0039163",
+          "status": "Depth-chart QB (not a confirmed starter)",
+          "priorDropbacks": 283.0,
+          "priorEPA": 0.173
+        }
+      },
+      "injuries": {
+        "status": "snapshot-cached",
+        "asOf": "2026-12-06T16:28:14.489555+00:00",
+        "observedFlagCounts": null,
+        "verifiedActiveRoster": false
+      },
+      "trainingEligible": false,
+      "source": "Live pre-kickoff pipeline capture, never a postgame reconstruction"
     }
   ]
 }

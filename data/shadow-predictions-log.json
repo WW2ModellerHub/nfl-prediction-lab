@@ -1249,5 +1249,86 @@
     "baselineHomeProbability": 0.534754,
     "model": "joint-xgb-v2-2026-11-09",
     "researchOnly": true
+  },
+  {
+    "gameId": "2026_15_DAL_LA",
+    "kickoff": "2026-12-20T21:25:00+00:00",
+    "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+    "homeProbability": 0.687005,
+    "baselineHomeProbability": 0.707065,
+    "model": "joint-xgb-v2-2026-11-09",
+    "researchOnly": true
+  },
+  {
+    "gameId": "2026_15_DEN_LV",
+    "kickoff": "2026-12-20T21:25:00+00:00",
+    "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+    "homeProbability": 0.306562,
+    "baselineHomeProbability": 0.340984,
+    "model": "joint-xgb-v2-2026-11-09",
+    "researchOnly": true
+  },
+  {
+    "gameId": "2026_15_DET_MIN",
+    "kickoff": "2026-12-21T01:20:00+00:00",
+    "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+    "homeProbability": 0.48182,
+    "baselineHomeProbability": 0.540088,
+    "model": "joint-xgb-v2-2026-11-09",
+    "researchOnly": true
+  },
+  {
+    "gameId": "2026_15_NE_KC",
+    "kickoff": "2026-12-22T01:15:00+00:00",
+    "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+    "homeProbability": 0.607317,
+    "baselineHomeProbability": 0.62781,
+    "model": "joint-xgb-v2-2026-11-09",
+    "researchOnly": true
+  },
+  {
+    "gameId": "2026_16_HOU_PHI",
+    "kickoff": "2026-12-25T01:15:00+00:00",
+    "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+    "homeProbability": 0.42478,
+    "baselineHomeProbability": 0.496042,
+    "model": "joint-xgb-v2-2026-11-09",
+    "researchOnly": true
+  },
+  {
+    "gameId": "2026_16_GB_CHI",
+    "kickoff": "2026-12-25T18:00:00+00:00",
+    "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+    "homeProbability": 0.731612,
+    "baselineHomeProbability": 0.667022,
+    "model": "joint-xgb-v2-2026-11-09",
+    "researchOnly": true
+  },
+  {
+    "gameId": "2026_16_BUF_DEN",
+    "kickoff": "2026-12-25T21:30:00+00:00",
+    "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+    "homeProbability": 0.406976,
+    "baselineHomeProbability": 0.480234,
+    "model": "joint-xgb-v2-2026-11-09",
+    "researchOnly": true
+  },
+  {
+    "gameId": "2026_16_LA_SEA",
+    "kickoff": "2026-12-26T01:15:00+00:00",
+    "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+    "homeProbability": 0.548211,
+    "baselineHomeProbability": 0.588613,
+    "model": "joint-xgb-v2-2026-11-09",
+    "researchOnly": true
+  },
+  {
+    "gameId": "2026_16_ARI_NO",
+    "kickoff": "2026-12-27T18:00:00+00:00",
+    "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+    "homeProbability": 0.670628,
+    "baselineHomeProbability": 0.60664,
+    "model": "joint-xgb-v2-2026-11-09",
+    "researchOnly": true
   }
 ]

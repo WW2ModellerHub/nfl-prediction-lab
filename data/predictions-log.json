@@ -4042,5 +4042,346 @@
     "baselineHomeProbability": 0.58861,
     "adjustmentActive": false,
     "situationalProbabilityDelta": 0
+  },
+  {
+    "gameId": "2026_16_ARI_NO",
+    "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+    "kickoff": "2026-12-27T18:00:00+00:00",
+    "home": "NO",
+    "away": "ARI",
+    "homeProbability": 0.6066,
+    "predMargin": 4.1,
+    "predTotal": 43.55,
+    "situationalSignals": [
+      "rest_edge"
+    ],
+    "model": "elo-form-v1-overlays-validated-v1.5",
+    "overlayType": "none",
+    "tacticalProbabilityDelta": 0,
+    "playerProbabilityDelta": 0,
+    "qbProbabilityDelta": 0,
+    "qbResearch": {
+      "eligible": false,
+      "features": null,
+      "status": "missing-observations",
+      "reason": "NO: recent pregame QB and sufficient prior dropbacks unavailable; ARI: recent pregame QB and sufficient prior dropbacks unavailable",
+      "source": "Recorded prior starter or dated pregame depth chart, not game-day confirmation"
+    },
+    "qbObserved": {
+      "home": "00-0039376",
+      "away": "00-0026300"
+    },
+    "injuryReportAsOf": null,
+    "qbInjuryProbabilityWeight": 0,
+    "playerFeatures": null,
+    "playerImpactStatus": "informational",
+    "tacticalFeatures": null,
+    "baselineHomeProbability": 0.6066,
+    "adjustmentActive": false,
+    "situationalProbabilityDelta": 0,
+    "personnelStatus": "future-week-monitor-only",
+    "personnelHomeDelta": 0.0,
+    "verificationLevel": "review",
+    "verificationReasons": [
+      "NO: Sleeper depth chart lists Spencer Rattler as QB1, other charts project Tyler Shough",
+      "NO: Sleeper lists projected QB Tyler Shough as OUT",
+      "NO: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
+      "ARI: no agreement between two current dated QB depth-chart observations",
+      "ARI: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
+      "ARI: starting QB is not projected by a current dated chart"
+    ]
+  },
+  {
+    "gameId": "2026_16_CAR_PIT",
+    "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+    "kickoff": "2026-12-27T18:00:00+00:00",
+    "home": "PIT",
+    "away": "CAR",
+    "homeProbability": 0.65611,
+    "predMargin": 4.01,
+    "predTotal": 45.7,
+    "situationalSignals": [
+      "rest_edge",
+      "repeat_road"
+    ],
+    "model": "elo-form-v1-overlays-validated-v1.5",
+    "overlayType": "none",
+    "tacticalProbabilityDelta": 0,
+    "playerProbabilityDelta": 0,
+    "qbProbabilityDelta": 0,
+    "qbResearch": {
+      "eligible": false,
+      "features": null,
+      "status": "missing-observations",
+      "reason": "PIT: recent pregame QB and sufficient prior dropbacks unavailable; CAR: recent pregame QB and sufficient prior dropbacks unavailable",
+      "source": "Recorded prior starter or dated pregame depth chart, not game-day confirmation"
+    },
+    "qbObserved": {
+      "home": "00-0034771",
+      "away": "00-0039150"
+    },
+    "injuryReportAsOf": null,
+    "qbInjuryProbabilityWeight": 0,
+    "playerFeatures": null,
+    "playerImpactStatus": "informational",
+    "tacticalFeatures": null,
+    "baselineHomeProbability": 0.65611,
+    "adjustmentActive": false,
+    "situationalProbabilityDelta": 0
+  },
+  {
+    "gameId": "2026_16_CIN_IND",
+    "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+    "kickoff": "2026-12-27T18:00:00+00:00",
+    "home": "IND",
+    "away": "CIN",
+    "homeProbability": 0.36767,
+    "predMargin": -3.97,
+    "predTotal": 46.31,
+    "situationalSignals": [],
+    "model": "elo-form-v1-overlays-validated-v1.5",
+    "overlayType": "none",
+    "tacticalProbabilityDelta": 0,
+    "playerProbabilityDelta": 0,
+    "qbProbabilityDelta": 0,
+    "qbResearch": {
+      "eligible": false,
+      "features": null,
+      "status": "missing-observations",
+      "reason": "IND: recent pregame QB and sufficient prior dropbacks unavailable; CIN: recent pregame QB and sufficient prior dropbacks unavailable",
+      "source": "Recorded prior starter or dated pregame depth chart, not game-day confirmation"
+    },
+    "qbObserved": {
+      "home": "00-0039164",
+      "away": "00-0036442"
+    },
+    "injuryReportAsOf": null,
+    "qbInjuryProbabilityWeight": 0,
+    "playerFeatures": null,
+    "playerImpactStatus": "informational",
+    "tacticalFeatures": null,
+    "baselineHomeProbability": 0.36767,
+    "adjustmentActive": false,
+    "situationalProbabilityDelta": 0
+  },
+  {
+    "gameId": "2026_16_CLE_BAL",
+    "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+    "kickoff": "2026-12-27T18:00:00+00:00",
+    "home": "BAL",
+    "away": "CLE",
+    "homeProbability": 0.58279,
+    "predMargin": 1.67,
+    "predTotal": 44.15,
+    "situationalSignals": [],
+    "model": "elo-form-v1-overlays-validated-v1.5",
+    "overlayType": "none",
+    "tacticalProbabilityDelta": 0,
+    "playerProbabilityDelta": 0,
+    "qbProbabilityDelta": 0,
+    "qbResearch": {
+      "eligible": false,
+      "features": null,
+      "status": "missing-observations",
+      "reason": "BAL: recent pregame QB and sufficient prior dropbacks unavailable; CLE: recent pregame QB and sufficient prior dropbacks unavailable",
+      "source": "Recorded prior starter or dated pregame depth chart, not game-day confirmation"
+    },
+    "qbObserved": {
+      "home": "00-0033119",
+      "away": "00-0033537"
+    },
+    "injuryReportAsOf": null,
+    "qbInjuryProbabilityWeight": 0,
+    "playerFeatures": null,
+    "playerImpactStatus": "informational",
+    "tacticalFeatures": null,
+    "baselineHomeProbability": 0.58279,
+    "adjustmentActive": false,
+    "situationalProbabilityDelta": 0
+  },
+  {
+    "gameId": "2026_16_LAC_MIA",
+    "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+    "kickoff": "2026-12-27T18:00:00+00:00",
+    "home": "MIA",
+    "away": "LAC",
+    "homeProbability": 0.54584,
+    "predMargin": 2.11,
+    "predTotal": 41.8,
+    "situationalSignals": [
+      "rest_edge",
+      "repeat_road"
+    ],
+    "model": "elo-form-v1-overlays-validated-v1.5",
+    "overlayType": "none",
+    "tacticalProbabilityDelta": 0,
+    "playerProbabilityDelta": 0,
+    "qbProbabilityDelta": 0,
+    "qbResearch": {
+      "eligible": false,
+      "features": null,
+      "status": "missing-observations",
+      "reason": "MIA: recent pregame QB and sufficient prior dropbacks unavailable; LAC: recent pregame QB and sufficient prior dropbacks unavailable",
+      "source": "Recorded prior starter or dated pregame depth chart, not game-day confirmation"
+    },
+    "qbObserved": {
+      "home": "00-0040014",
+      "away": "00-0036355"
+    },
+    "injuryReportAsOf": null,
+    "qbInjuryProbabilityWeight": 0,
+    "playerFeatures": null,
+    "playerImpactStatus": "informational",
+    "tacticalFeatures": null,
+    "baselineHomeProbability": 0.54584,
+    "adjustmentActive": false,
+    "situationalProbabilityDelta": 0
+  },
+  {
+    "gameId": "2026_16_NE_NYJ",
+    "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+    "kickoff": "2026-12-27T18:00:00+00:00",
+    "home": "NYJ",
+    "away": "NE",
+    "homeProbability": 0.37697,
+    "predMargin": -1.43,
+    "predTotal": 46.41,
+    "situationalSignals": [
+      "repeat_road"
+    ],
+    "model": "elo-form-v1-overlays-validated-v1.5",
+    "overlayType": "none",
+    "tacticalProbabilityDelta": 0,
+    "playerProbabilityDelta": 0,
+    "qbProbabilityDelta": 0,
+    "qbResearch": {
+      "eligible": false,
+      "features": null,
+      "status": "missing-observations",
+      "reason": "NYJ: recent pregame QB and sufficient prior dropbacks unavailable; NE: recent pregame QB and sufficient prior dropbacks unavailable",
+      "source": "Recorded prior starter or dated pregame depth chart, not game-day confirmation"
+    },
+    "qbObserved": {
+      "home": "00-0030565",
+      "away": "00-0039851"
+    },
+    "injuryReportAsOf": null,
+    "qbInjuryProbabilityWeight": 0,
+    "playerFeatures": null,
+    "playerImpactStatus": "informational",
+    "tacticalFeatures": null,
+    "baselineHomeProbability": 0.37697,
+    "adjustmentActive": false,
+    "situationalProbabilityDelta": 0
+  },
+  {
+    "gameId": "2026_16_TB_ATL",
+    "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+    "kickoff": "2026-12-27T18:00:00+00:00",
+    "home": "ATL",
+    "away": "TB",
+    "homeProbability": 0.51252,
+    "predMargin": -0.29,
+    "predTotal": 43.28,
+    "situationalSignals": [],
+    "model": "elo-form-v1-overlays-validated-v1.5",
+    "overlayType": "none",
+    "tacticalProbabilityDelta": 0,
+    "playerProbabilityDelta": 0,
+    "qbProbabilityDelta": 0,
+    "qbResearch": {
+      "eligible": false,
+      "features": null,
+      "status": "missing-observations",
+      "reason": "ATL: recent pregame QB and sufficient prior dropbacks unavailable; TB: recent pregame QB and sufficient prior dropbacks unavailable",
+      "source": "Recorded prior starter or dated pregame depth chart, not game-day confirmation"
+    },
+    "qbObserved": {
+      "home": "00-0039917",
+      "away": "00-0034855"
+    },
+    "injuryReportAsOf": null,
+    "qbInjuryProbabilityWeight": 0,
+    "playerFeatures": null,
+    "playerImpactStatus": "informational",
+    "tacticalFeatures": null,
+    "baselineHomeProbability": 0.51252,
+    "adjustmentActive": false,
+    "situationalProbabilityDelta": 0
+  },
+  {
+    "gameId": "2026_16_WAS_MIN",
+    "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+    "kickoff": "2026-12-27T18:00:00+00:00",
+    "home": "MIN",
+    "away": "WAS",
+    "homeProbability": 0.69729,
+    "predMargin": 4.72,
+    "predTotal": 41.22,
+    "situationalSignals": [
+      "rest_edge",
+      "repeat_road"
+    ],
+    "model": "elo-form-v1-overlays-validated-v1.5",
+    "overlayType": "none",
+    "tacticalProbabilityDelta": 0,
+    "playerProbabilityDelta": 0,
+    "qbProbabilityDelta": 0,
+    "qbResearch": {
+      "eligible": false,
+      "features": null,
+      "status": "missing-observations",
+      "reason": "MIN: recent pregame QB and sufficient prior dropbacks unavailable; WAS: recent pregame QB and sufficient prior dropbacks unavailable",
+      "source": "Recorded prior starter or dated pregame depth chart, not game-day confirmation"
+    },
+    "qbObserved": {
+      "home": "00-0029604",
+      "away": "00-0039910"
+    },
+    "injuryReportAsOf": null,
+    "qbInjuryProbabilityWeight": 0,
+    "playerFeatures": null,
+    "playerImpactStatus": "informational",
+    "tacticalFeatures": null,
+    "baselineHomeProbability": 0.69729,
+    "adjustmentActive": false,
+    "situationalProbabilityDelta": 0
+  },
+  {
+    "gameId": "2026_16_TEN_LV",
+    "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+    "kickoff": "2026-12-27T21:05:00+00:00",
+    "home": "LV",
+    "away": "TEN",
+    "homeProbability": 0.66492,
+    "predMargin": 4.15,
+    "predTotal": 50.6,
+    "situationalSignals": [
+      "rest_edge"
+    ],
+    "model": "elo-form-v1-overlays-validated-v1.5",
+    "overlayType": "none",
+    "tacticalProbabilityDelta": 0,
+    "playerProbabilityDelta": 0,
+    "qbProbabilityDelta": 0,
+    "qbResearch": {
+      "eligible": false,
+      "features": null,
+      "status": "missing-observations",
+      "reason": "LV: recent pregame QB and sufficient prior dropbacks unavailable; TEN: recent pregame QB and sufficient prior dropbacks unavailable",
+      "source": "Recorded prior starter or dated pregame depth chart, not game-day confirmation"
+    },
+    "qbObserved": {
+      "home": "00-0041562",
+      "away": "00-0040676"
+    },
+    "injuryReportAsOf": null,
+    "qbInjuryProbabilityWeight": 0,
+    "playerFeatures": null,
+    "playerImpactStatus": "informational",
+    "tacticalFeatures": null,
+    "baselineHomeProbability": 0.66492,
+    "adjustmentActive": false,
+    "situationalProbabilityDelta": 0
   }
 ]
