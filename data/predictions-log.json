@@ -4383,5 +4383,99 @@
     "baselineHomeProbability": 0.66492,
     "adjustmentActive": false,
     "situationalProbabilityDelta": 0
+  },
+  {
+    "gameId": "2026_16_SF_KC",
+    "recordedAt": "2026-12-07T04:21:43.444293+00:00",
+    "kickoff": "2026-12-27T21:25:00+00:00",
+    "home": "KC",
+    "away": "SF",
+    "homeProbability": 0.50039,
+    "predMargin": 1.09,
+    "predTotal": 44.52,
+    "situationalSignals": [
+      "rest_edge",
+      "repeat_road"
+    ],
+    "model": "elo-form-v1-overlays-validated-v1.5",
+    "overlayType": "none",
+    "tacticalProbabilityDelta": 0,
+    "playerProbabilityDelta": 0,
+    "qbProbabilityDelta": 0,
+    "qbResearch": {
+      "eligible": true,
+      "features": [
+        -0.12800000000000003,
+        0.04599999999999999,
+        0
+      ],
+      "status": "eligible",
+      "reason": "Prior-game QB observations available",
+      "source": "Recorded prior starter or dated pregame depth chart, not game-day confirmation"
+    },
+    "qbObserved": {
+      "home": "00-0033873",
+      "away": "00-0037834"
+    },
+    "injuryReportAsOf": null,
+    "qbInjuryProbabilityWeight": 0,
+    "playerFeatures": null,
+    "playerImpactStatus": "informational",
+    "tacticalFeatures": [
+      -0.6456289905605154,
+      -0.2610329570963088,
+      -0.3172761408211808,
+      0.08737817052308638
+    ],
+    "baselineHomeProbability": 0.50039,
+    "adjustmentActive": false,
+    "situationalProbabilityDelta": 0
+  },
+  {
+    "gameId": "2026_16_JAX_DAL",
+    "recordedAt": "2026-12-07T04:21:43.444293+00:00",
+    "kickoff": "2026-12-28T01:20:00+00:00",
+    "home": "DAL",
+    "away": "JAX",
+    "homeProbability": 0.44207,
+    "predMargin": -0.43,
+    "predTotal": 53.33,
+    "situationalSignals": [
+      "rest_edge",
+      "repeat_road"
+    ],
+    "model": "elo-form-v1-overlays-validated-v1.5",
+    "overlayType": "none",
+    "tacticalProbabilityDelta": 0,
+    "playerProbabilityDelta": 0,
+    "qbProbabilityDelta": 0,
+    "qbResearch": {
+      "eligible": true,
+      "features": [
+        0.217,
+        0.0,
+        0
+      ],
+      "status": "eligible",
+      "reason": "Prior-game QB observations available",
+      "source": "Recorded prior starter or dated pregame depth chart, not game-day confirmation"
+    },
+    "qbObserved": {
+      "home": "00-0033077",
+      "away": "00-0036971"
+    },
+    "injuryReportAsOf": null,
+    "qbInjuryProbabilityWeight": 0,
+    "playerFeatures": null,
+    "playerImpactStatus": "informational",
+    "tacticalFeatures": [
+      0.9167130147996366,
+      0.7742070890824257,
+      0.22800883769474503,
+      -0.23727020215256597
+    ],
+    "baselineHomeProbability": 0.44207,
+    "adjustmentActive": false,
+    "situationalProbabilityDelta": 0
   }
 ]

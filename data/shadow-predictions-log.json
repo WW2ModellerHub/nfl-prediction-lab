@@ -1330,5 +1330,32 @@
     "baselineHomeProbability": 0.60664,
     "model": "joint-xgb-v2-2026-11-09",
     "researchOnly": true
+  },
+  {
+    "gameId": "2026_16_CAR_PIT",
+    "kickoff": "2026-12-27T18:00:00+00:00",
+    "recordedAt": "2026-12-07T04:21:43.444293+00:00",
+    "homeProbability": 0.623514,
+    "baselineHomeProbability": 0.680675,
+    "model": "joint-xgb-v2-2026-11-09",
+    "researchOnly": true
+  },
+  {
+    "gameId": "2026_16_CIN_IND",
+    "kickoff": "2026-12-27T18:00:00+00:00",
+    "recordedAt": "2026-12-07T04:21:43.444293+00:00",
+    "homeProbability": 0.325113,
+    "baselineHomeProbability": 0.397911,
+    "model": "joint-xgb-v2-2026-11-09",
+    "researchOnly": true
+  },
+  {
+    "gameId": "2026_16_CLE_BAL",
+    "kickoff": "2026-12-27T18:00:00+00:00",
+    "recordedAt": "2026-12-07T04:21:43.444293+00:00",
+    "homeProbability": 0.537602,
+    "baselineHomeProbability": 0.55399,
+    "model": "joint-xgb-v2-2026-11-09",
+    "researchOnly": true
   }
 ]

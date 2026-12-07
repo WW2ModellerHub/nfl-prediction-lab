@@ -1828,5 +1828,50 @@
     "eligibleForBetting": false,
     "evidenceLevel": "review",
     "note": "First genuinely published provisional pick, not reconstructed"
+  },
+  {
+    "gameId": "2026_16_CAR_PIT",
+    "home": "PIT",
+    "away": "CAR",
+    "kickoff": "2026-12-27T18:00:00+00:00",
+    "recordedAt": "2026-12-07T04:21:43.444293+00:00",
+    "modelVersion": "primary-provisional-v2+joint-xgb-v2-2026-11-09",
+    "kind": "first-versioned-primary",
+    "homeProbability": 0.623514,
+    "originalHomeProbability": 0.6807,
+    "researchOnly": true,
+    "eligibleForBetting": false,
+    "evidenceLevel": "review",
+    "note": "First genuinely published provisional pick, not reconstructed"
+  },
+  {
+    "gameId": "2026_16_CIN_IND",
+    "home": "IND",
+    "away": "CIN",
+    "kickoff": "2026-12-27T18:00:00+00:00",
+    "recordedAt": "2026-12-07T04:21:43.444293+00:00",
+    "modelVersion": "primary-provisional-v2+joint-xgb-v2-2026-11-09",
+    "kind": "first-versioned-primary",
+    "homeProbability": 0.325113,
+    "originalHomeProbability": 0.3979,
+    "researchOnly": true,
+    "eligibleForBetting": false,
+    "evidenceLevel": "review",
+    "note": "First genuinely published provisional pick, not reconstructed"
+  },
+  {
+    "gameId": "2026_16_CLE_BAL",
+    "home": "BAL",
+    "away": "CLE",
+    "kickoff": "2026-12-27T18:00:00+00:00",
+    "recordedAt": "2026-12-07T04:21:43.444293+00:00",
+    "modelVersion": "primary-provisional-v2+joint-xgb-v2-2026-11-09",
+    "kind": "first-versioned-primary",
+    "homeProbability": 0.537602,
+    "originalHomeProbability": 0.55288,
+    "researchOnly": true,
+    "eligibleForBetting": false,
+    "evidenceLevel": "review",
+    "note": "First genuinely published provisional pick, not reconstructed"
   }
 ]

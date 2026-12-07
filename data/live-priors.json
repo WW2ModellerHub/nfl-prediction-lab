@@ -1,7 +1,34 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T21:20:55.430332+00:00",
+  "generatedAt": "2026-12-07T04:21:43.444293+00:00",
   "games": [
+    {
+      "id": "2026_13_HOU_PIT",
+      "home": "PIT",
+      "away": "HOU",
+      "kickoff": "2026-12-07T01:20:00+00:00",
+      "homeProbability": 0.5844,
+      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+      "archivedPregame": true
+    },
+    {
+      "id": "2026_13_CAR_MIN",
+      "home": "MIN",
+      "away": "CAR",
+      "kickoff": "2026-12-06T21:25:00+00:00",
+      "homeProbability": 0.68397,
+      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+      "archivedPregame": true
+    },
+    {
+      "id": "2026_13_BUF_NE",
+      "home": "NE",
+      "away": "BUF",
+      "kickoff": "2026-12-06T21:25:00+00:00",
+      "homeProbability": 0.4173,
+      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+      "archivedPregame": true
+    },
     {
       "id": "2026_13_PHI_ARI",
       "home": "ARI",
@@ -84,39 +111,12 @@
       "archivedPregame": true
     },
     {
-      "id": "2026_13_BUF_NE",
-      "home": "NE",
-      "away": "BUF",
-      "kickoff": "2026-12-06T21:25:00+00:00",
-      "homeProbability": 0.4173,
-      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
-      "archivedPregame": true
-    },
-    {
-      "id": "2026_13_CAR_MIN",
-      "home": "MIN",
-      "away": "CAR",
-      "kickoff": "2026-12-06T21:25:00+00:00",
-      "homeProbability": 0.68397,
-      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
-      "archivedPregame": true
-    },
-    {
-      "id": "2026_13_HOU_PIT",
-      "home": "PIT",
-      "away": "HOU",
-      "kickoff": "2026-12-07T01:20:00+00:00",
-      "homeProbability": 0.5844,
-      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
-      "archivedPregame": true
-    },
-    {
       "id": "2026_13_DAL_SEA",
       "home": "SEA",
       "away": "DAL",
       "kickoff": "2026-12-08T01:15:00+00:00",
-      "homeProbability": 0.7089,
-      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+      "homeProbability": 0.70089,
+      "recordedAt": "2026-12-07T04:21:43.444293+00:00",
       "archivedPregame": true
     },
     {
@@ -124,8 +124,8 @@
       "home": "NE",
       "away": "MIN",
       "kickoff": "2026-12-11T01:15:00+00:00",
-      "homeProbability": 0.5363,
-      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+      "homeProbability": 0.53576,
+      "recordedAt": "2026-12-07T04:21:43.444293+00:00",
       "archivedPregame": true
     },
     {
@@ -133,8 +133,8 @@
       "home": "CLE",
       "away": "ATL",
       "kickoff": "2026-12-13T18:00:00+00:00",
-      "homeProbability": 0.61397,
-      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+      "homeProbability": 0.65285,
+      "recordedAt": "2026-12-07T04:21:43.444293+00:00",
       "archivedPregame": true
     },
     {
@@ -142,8 +142,8 @@
       "home": "MIA",
       "away": "CHI",
       "kickoff": "2026-12-13T18:00:00+00:00",
-      "homeProbability": 0.26759,
-      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+      "homeProbability": 0.25735,
+      "recordedAt": "2026-12-07T04:21:43.444293+00:00",
       "archivedPregame": true
     },
     {
@@ -151,8 +151,8 @@
       "home": "NYJ",
       "away": "DEN",
       "kickoff": "2026-12-13T18:00:00+00:00",
-      "homeProbability": 0.32699,
-      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+      "homeProbability": 0.3059,
+      "recordedAt": "2026-12-07T04:21:43.444293+00:00",
       "archivedPregame": true
     },
     {
@@ -160,8 +160,8 @@
       "home": "WAS",
       "away": "HOU",
       "kickoff": "2026-12-13T18:00:00+00:00",
-      "homeProbability": 0.47469,
-      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+      "homeProbability": 0.48722,
+      "recordedAt": "2026-12-07T04:21:43.444293+00:00",
       "archivedPregame": true
     },
     {
@@ -169,8 +169,8 @@
       "home": "PHI",
       "away": "IND",
       "kickoff": "2026-12-13T18:00:00+00:00",
-      "homeProbability": 0.6726,
-      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+      "homeProbability": 0.6622,
+      "recordedAt": "2026-12-07T04:21:43.444293+00:00",
       "archivedPregame": true
     },
     {
@@ -178,8 +178,8 @@
       "home": "CIN",
       "away": "KC",
       "kickoff": "2026-12-13T18:00:00+00:00",
-      "homeProbability": 0.53458,
-      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+      "homeProbability": 0.49877,
+      "recordedAt": "2026-12-07T04:21:43.444293+00:00",
       "archivedPregame": true
     },
     {
@@ -187,8 +187,8 @@
       "home": "CAR",
       "away": "NO",
       "kickoff": "2026-12-13T18:00:00+00:00",
-      "homeProbability": 0.68703,
-      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+      "homeProbability": 0.67729,
+      "recordedAt": "2026-12-07T04:21:43.444293+00:00",
       "archivedPregame": true
     },
     {
@@ -196,8 +196,8 @@
       "home": "BAL",
       "away": "TB",
       "kickoff": "2026-12-13T18:00:00+00:00",
-      "homeProbability": 0.57074,
-      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+      "homeProbability": 0.56797,
+      "recordedAt": "2026-12-07T04:21:43.444293+00:00",
       "archivedPregame": true
     },
     {
@@ -205,8 +205,8 @@
       "home": "DET",
       "away": "TEN",
       "kickoff": "2026-12-13T18:00:00+00:00",
-      "homeProbability": 0.84205,
-      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+      "homeProbability": 0.84066,
+      "recordedAt": "2026-12-07T04:21:43.444293+00:00",
       "archivedPregame": true
     },
     {
@@ -214,8 +214,8 @@
       "home": "LV",
       "away": "LAC",
       "kickoff": "2026-12-13T21:05:00+00:00",
-      "homeProbability": 0.60444,
-      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+      "homeProbability": 0.59765,
+      "recordedAt": "2026-12-07T04:21:43.444293+00:00",
       "archivedPregame": true
     },
     {
@@ -223,8 +223,8 @@
       "home": "SF",
       "away": "LA",
       "kickoff": "2026-12-13T21:25:00+00:00",
-      "homeProbability": 0.6569,
-      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+      "homeProbability": 0.66231,
+      "recordedAt": "2026-12-07T04:21:43.444293+00:00",
       "archivedPregame": true
     },
     {
@@ -232,8 +232,8 @@
       "home": "SEA",
       "away": "NYG",
       "kickoff": "2026-12-13T21:25:00+00:00",
-      "homeProbability": 0.71468,
-      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+      "homeProbability": 0.71345,
+      "recordedAt": "2026-12-07T04:21:43.444293+00:00",
       "archivedPregame": true
     },
     {
@@ -241,8 +241,8 @@
       "home": "GB",
       "away": "BUF",
       "kickoff": "2026-12-14T01:20:00+00:00",
-      "homeProbability": 0.40813,
-      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+      "homeProbability": 0.42832,
+      "recordedAt": "2026-12-07T04:21:43.444293+00:00",
       "archivedPregame": true
     },
     {
@@ -250,8 +250,8 @@
       "home": "JAX",
       "away": "PIT",
       "kickoff": "2026-12-15T01:15:00+00:00",
-      "homeProbability": 0.599,
-      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+      "homeProbability": 0.5873,
+      "recordedAt": "2026-12-07T04:21:43.444293+00:00",
       "archivedPregame": true
     },
     {
@@ -259,8 +259,8 @@
       "home": "LAC",
       "away": "SF",
       "kickoff": "2026-12-18T01:15:00+00:00",
-      "homeProbability": 0.25105,
-      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+      "homeProbability": 0.25185,
+      "recordedAt": "2026-12-07T04:21:43.444293+00:00",
       "archivedPregame": true
     },
     {
@@ -268,8 +268,8 @@
       "home": "PHI",
       "away": "SEA",
       "kickoff": "2026-12-19T22:00:00+00:00",
-      "homeProbability": 0.4254,
-      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+      "homeProbability": 0.4137,
+      "recordedAt": "2026-12-07T04:21:43.444293+00:00",
       "archivedPregame": true
     },
     {
@@ -277,8 +277,8 @@
       "home": "BUF",
       "away": "CHI",
       "kickoff": "2026-12-20T01:20:00+00:00",
-      "homeProbability": 0.63712,
-      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+      "homeProbability": 0.61871,
+      "recordedAt": "2026-12-07T04:21:43.444293+00:00",
       "archivedPregame": true
     },
     {
@@ -287,7 +287,7 @@
       "away": "ATL",
       "kickoff": "2026-12-20T18:00:00+00:00",
       "homeProbability": 0.65278,
-      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+      "recordedAt": "2026-12-07T04:21:43.444293+00:00",
       "archivedPregame": true
     },
     {
@@ -295,8 +295,8 @@
       "home": "PIT",
       "away": "BAL",
       "kickoff": "2026-12-20T18:00:00+00:00",
-      "homeProbability": 0.6876,
-      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+      "homeProbability": 0.6979,
+      "recordedAt": "2026-12-07T04:21:43.444293+00:00",
       "archivedPregame": true
     },
     {
@@ -304,8 +304,8 @@
       "home": "CAR",
       "away": "CIN",
       "kickoff": "2026-12-20T18:00:00+00:00",
-      "homeProbability": 0.46309,
-      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+      "homeProbability": 0.48241,
+      "recordedAt": "2026-12-07T04:21:43.444293+00:00",
       "archivedPregame": true
     },
     {
@@ -313,8 +313,8 @@
       "home": "NYG",
       "away": "CLE",
       "kickoff": "2026-12-20T18:00:00+00:00",
-      "homeProbability": 0.61502,
-      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+      "homeProbability": 0.57762,
+      "recordedAt": "2026-12-07T04:21:43.444293+00:00",
       "archivedPregame": true
     },
     {
@@ -323,7 +323,7 @@
       "away": "IND",
       "kickoff": "2026-12-20T18:00:00+00:00",
       "homeProbability": 0.491,
-      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+      "recordedAt": "2026-12-07T04:21:43.444293+00:00",
       "archivedPregame": true
     },
     {
@@ -331,8 +331,8 @@
       "home": "HOU",
       "away": "JAX",
       "kickoff": "2026-12-20T18:00:00+00:00",
-      "homeProbability": 0.53555,
-      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+      "homeProbability": 0.52756,
+      "recordedAt": "2026-12-07T04:21:43.444293+00:00",
       "archivedPregame": true
     },
     {
@@ -340,8 +340,8 @@
       "home": "GB",
       "away": "MIA",
       "kickoff": "2026-12-20T18:00:00+00:00",
-      "homeProbability": 0.76853,
-      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+      "homeProbability": 0.77884,
+      "recordedAt": "2026-12-07T04:21:43.444293+00:00",
       "archivedPregame": true
     },
     {
@@ -349,8 +349,8 @@
       "home": "TB",
       "away": "NO",
       "kickoff": "2026-12-20T18:00:00+00:00",
-      "homeProbability": 0.6551,
-      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+      "homeProbability": 0.6625,
+      "recordedAt": "2026-12-07T04:21:43.444293+00:00",
       "archivedPregame": true
     },
     {
@@ -358,8 +358,8 @@
       "home": "ARI",
       "away": "NYJ",
       "kickoff": "2026-12-20T21:05:00+00:00",
-      "homeProbability": 0.5348,
-      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+      "homeProbability": 0.554,
+      "recordedAt": "2026-12-07T04:21:43.444293+00:00",
       "archivedPregame": true
     },
     {
@@ -367,8 +367,8 @@
       "home": "LA",
       "away": "DAL",
       "kickoff": "2026-12-20T21:25:00+00:00",
-      "homeProbability": 0.7071,
-      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+      "homeProbability": 0.70123,
+      "recordedAt": "2026-12-07T04:21:43.444293+00:00",
       "archivedPregame": true
     },
     {
@@ -376,8 +376,8 @@
       "home": "LV",
       "away": "DEN",
       "kickoff": "2026-12-20T21:25:00+00:00",
-      "homeProbability": 0.341,
-      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+      "homeProbability": 0.31975,
+      "recordedAt": "2026-12-07T04:21:43.444293+00:00",
       "archivedPregame": true
     },
     {
@@ -385,8 +385,8 @@
       "home": "MIN",
       "away": "DET",
       "kickoff": "2026-12-21T01:20:00+00:00",
-      "homeProbability": 0.5401,
-      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+      "homeProbability": 0.55064,
+      "recordedAt": "2026-12-07T04:21:43.444293+00:00",
       "archivedPregame": true
     },
     {
@@ -394,8 +394,8 @@
       "home": "KC",
       "away": "NE",
       "kickoff": "2026-12-22T01:15:00+00:00",
-      "homeProbability": 0.6278,
-      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+      "homeProbability": 0.62053,
+      "recordedAt": "2026-12-07T04:21:43.444293+00:00",
       "archivedPregame": true
     },
     {
@@ -403,8 +403,8 @@
       "home": "PHI",
       "away": "HOU",
       "kickoff": "2026-12-25T01:15:00+00:00",
-      "homeProbability": 0.496,
-      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+      "homeProbability": 0.48889,
+      "recordedAt": "2026-12-07T04:21:43.444293+00:00",
       "archivedPregame": true
     },
     {
@@ -412,8 +412,8 @@
       "home": "CHI",
       "away": "GB",
       "kickoff": "2026-12-25T18:00:00+00:00",
-      "homeProbability": 0.667,
-      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+      "homeProbability": 0.66543,
+      "recordedAt": "2026-12-07T04:21:43.444293+00:00",
       "archivedPregame": true
     },
     {
@@ -421,8 +421,8 @@
       "home": "DEN",
       "away": "BUF",
       "kickoff": "2026-12-25T21:30:00+00:00",
-      "homeProbability": 0.4802,
-      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+      "homeProbability": 0.52183,
+      "recordedAt": "2026-12-07T04:21:43.444293+00:00",
       "archivedPregame": true
     },
     {
@@ -430,8 +430,8 @@
       "home": "SEA",
       "away": "LA",
       "kickoff": "2026-12-26T01:15:00+00:00",
-      "homeProbability": 0.5886,
-      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+      "homeProbability": 0.58464,
+      "recordedAt": "2026-12-07T04:21:43.444293+00:00",
       "archivedPregame": true
     },
     {
@@ -439,8 +439,35 @@
       "home": "NO",
       "away": "ARI",
       "kickoff": "2026-12-27T18:00:00+00:00",
-      "homeProbability": 0.6066,
-      "recordedAt": "2026-12-06T21:20:55.430332+00:00",
+      "homeProbability": 0.5878,
+      "recordedAt": "2026-12-07T04:21:43.444293+00:00",
+      "archivedPregame": true
+    },
+    {
+      "id": "2026_16_CAR_PIT",
+      "home": "PIT",
+      "away": "CAR",
+      "kickoff": "2026-12-27T18:00:00+00:00",
+      "homeProbability": 0.6807,
+      "recordedAt": "2026-12-07T04:21:43.444293+00:00",
+      "archivedPregame": true
+    },
+    {
+      "id": "2026_16_CIN_IND",
+      "home": "IND",
+      "away": "CIN",
+      "kickoff": "2026-12-27T18:00:00+00:00",
+      "homeProbability": 0.3979,
+      "recordedAt": "2026-12-07T04:21:43.444293+00:00",
+      "archivedPregame": true
+    },
+    {
+      "id": "2026_16_CLE_BAL",
+      "home": "BAL",
+      "away": "CLE",
+      "kickoff": "2026-12-27T18:00:00+00:00",
+      "homeProbability": 0.55288,
+      "recordedAt": "2026-12-07T04:21:43.444293+00:00",
       "archivedPregame": true
     }
   ],
