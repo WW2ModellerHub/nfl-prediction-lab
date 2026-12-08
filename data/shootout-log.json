@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T03:00:55.242527+00:00",
+  "updatedAt": "2026-12-08T08:19:39.846366+00:00",
   "entries": {
     "2026_11_CIN_WAS": {
       "season": 2026,
@@ -419,7 +419,8 @@
         "explosivePlays": 0.23,
         "weather": -1.16
       },
-      "firstRecordedAt": "2026-11-23T20:30:38.249499+00:00"
+      "firstRecordedAt": "2026-11-23T20:30:38.249499+00:00",
+      "actualTotal": 46
     },
     "2026_13_DET_ATL": {
       "season": 2026,
@@ -627,16 +628,16 @@
       "home": "CLE",
       "away": "ATL",
       "kickoff": "2026-12-13T18:00:00+00:00",
-      "recordedAt": "2026-12-08T03:00:55.242527+00:00",
-      "rating": 16,
+      "recordedAt": "2026-12-08T08:19:39.846366+00:00",
+      "rating": 15,
       "tier": "Low",
-      "shootoutTotal": 39.3,
+      "shootoutTotal": 39.0,
       "projectedTotal": 41.5,
       "components": {
         "projectedTotal": 41.5,
-        "passingMatchup": -1.63,
+        "passingMatchup": -1.65,
         "explosivePlays": 0.27,
-        "weather": -0.84
+        "weather": -1.16
       },
       "firstRecordedAt": "2026-11-23T20:30:38.249499+00:00"
     },
@@ -646,15 +647,15 @@
       "home": "GB",
       "away": "BUF",
       "kickoff": "2026-12-14T01:20:00+00:00",
-      "recordedAt": "2026-12-08T03:00:55.242527+00:00",
+      "recordedAt": "2026-12-08T08:19:39.846366+00:00",
       "rating": 41,
       "tier": "Average",
       "shootoutTotal": 44.1,
       "projectedTotal": 44.7,
       "components": {
         "projectedTotal": 44.7,
-        "passingMatchup": -0.75,
-        "explosivePlays": 0.19,
+        "passingMatchup": -0.77,
+        "explosivePlays": 0.2,
         "weather": 0.0
       },
       "firstRecordedAt": "2026-11-27T05:09:31.166013+00:00"
@@ -665,16 +666,16 @@
       "home": "MIA",
       "away": "CHI",
       "kickoff": "2026-12-13T18:00:00+00:00",
-      "recordedAt": "2026-12-08T03:00:55.242527+00:00",
-      "rating": 18,
+      "recordedAt": "2026-12-08T08:19:39.846366+00:00",
+      "rating": 16,
       "tier": "Low",
-      "shootoutTotal": 39.5,
+      "shootoutTotal": 39.1,
       "projectedTotal": 44.5,
       "components": {
         "projectedTotal": 44.5,
-        "passingMatchup": -1.49,
+        "passingMatchup": -1.51,
         "explosivePlays": -0.12,
-        "weather": -3.44
+        "weather": -3.8
       },
       "firstRecordedAt": "2026-11-23T20:30:38.249499+00:00"
     },
@@ -684,14 +685,14 @@
       "home": "NYJ",
       "away": "DEN",
       "kickoff": "2026-12-13T18:00:00+00:00",
-      "recordedAt": "2026-12-08T03:00:55.242527+00:00",
+      "recordedAt": "2026-12-08T08:19:39.846366+00:00",
       "rating": 47,
       "tier": "Average",
       "shootoutTotal": 45.4,
       "projectedTotal": 45.2,
       "components": {
         "projectedTotal": 45.2,
-        "passingMatchup": 0.5,
+        "passingMatchup": 0.48,
         "explosivePlays": -0.27,
         "weather": 0.0
       },
@@ -703,14 +704,14 @@
       "home": "WAS",
       "away": "HOU",
       "kickoff": "2026-12-13T18:00:00+00:00",
-      "recordedAt": "2026-12-08T03:00:55.242527+00:00",
+      "recordedAt": "2026-12-08T08:19:39.846366+00:00",
       "rating": 47,
       "tier": "Average",
       "shootoutTotal": 45.4,
       "projectedTotal": 43.8,
       "components": {
         "projectedTotal": 43.8,
-        "passingMatchup": 1.04,
+        "passingMatchup": 1.03,
         "explosivePlays": 0.52,
         "weather": 0.0
       },
@@ -722,15 +723,15 @@
       "home": "PHI",
       "away": "IND",
       "kickoff": "2026-12-13T18:00:00+00:00",
-      "recordedAt": "2026-12-08T03:00:55.242527+00:00",
+      "recordedAt": "2026-12-08T08:19:39.846366+00:00",
       "rating": 54,
       "tier": "Average",
       "shootoutTotal": 46.9,
       "projectedTotal": 48.0,
       "components": {
         "projectedTotal": 48.0,
-        "passingMatchup": -1.57,
-        "explosivePlays": 0.47,
+        "passingMatchup": -1.58,
+        "explosivePlays": 0.48,
         "weather": 0.0
       },
       "firstRecordedAt": "2026-11-23T20:30:38.249499+00:00"
@@ -741,14 +742,14 @@
       "home": "CIN",
       "away": "KC",
       "kickoff": "2026-12-13T18:00:00+00:00",
-      "recordedAt": "2026-12-08T03:00:55.242527+00:00",
+      "recordedAt": "2026-12-08T08:19:39.846366+00:00",
       "rating": 26,
       "tier": "Low",
       "shootoutTotal": 41.1,
       "projectedTotal": 42.0,
       "components": {
         "projectedTotal": 42.0,
-        "passingMatchup": 0.9,
+        "passingMatchup": 0.89,
         "explosivePlays": -0.27,
         "weather": -1.5
       },
@@ -760,15 +761,15 @@
       "home": "LV",
       "away": "LAC",
       "kickoff": "2026-12-13T21:05:00+00:00",
-      "recordedAt": "2026-12-08T03:00:55.242527+00:00",
+      "recordedAt": "2026-12-08T08:19:39.846366+00:00",
       "rating": 54,
       "tier": "Average",
       "shootoutTotal": 46.7,
       "projectedTotal": 46.0,
       "components": {
         "projectedTotal": 46.0,
-        "passingMatchup": 0.83,
-        "explosivePlays": -0.14,
+        "passingMatchup": 0.81,
+        "explosivePlays": -0.13,
         "weather": 0.0
       },
       "firstRecordedAt": "2026-11-24T07:00:04.178105+00:00"
@@ -779,15 +780,15 @@
       "home": "SF",
       "away": "LA",
       "kickoff": "2026-12-13T21:25:00+00:00",
-      "recordedAt": "2026-12-08T03:00:55.242527+00:00",
+      "recordedAt": "2026-12-08T08:19:39.846366+00:00",
       "rating": 52,
       "tier": "Average",
       "shootoutTotal": 46.4,
       "projectedTotal": 45.2,
       "components": {
         "projectedTotal": 45.2,
-        "passingMatchup": 1.49,
-        "explosivePlays": -0.32,
+        "passingMatchup": 1.47,
+        "explosivePlays": -0.31,
         "weather": 0.0
       },
       "firstRecordedAt": "2026-11-26T22:24:10.411872+00:00"
@@ -798,15 +799,15 @@
       "home": "NE",
       "away": "MIN",
       "kickoff": "2026-12-11T01:15:00+00:00",
-      "recordedAt": "2026-12-08T03:00:55.242527+00:00",
+      "recordedAt": "2026-12-08T08:19:39.846366+00:00",
       "rating": 44,
       "tier": "Average",
       "shootoutTotal": 44.8,
       "projectedTotal": 44.0,
       "components": {
         "projectedTotal": 44.0,
-        "passingMatchup": 0.49,
-        "explosivePlays": 0.28,
+        "passingMatchup": 0.48,
+        "explosivePlays": 0.29,
         "weather": 0.0
       },
       "firstRecordedAt": "2026-11-23T20:30:38.249499+00:00"
@@ -817,15 +818,15 @@
       "home": "CAR",
       "away": "NO",
       "kickoff": "2026-12-13T18:00:00+00:00",
-      "recordedAt": "2026-12-08T03:00:55.242527+00:00",
+      "recordedAt": "2026-12-08T08:19:39.846366+00:00",
       "rating": 54,
       "tier": "Average",
       "shootoutTotal": 46.7,
       "projectedTotal": 46.4,
       "components": {
         "projectedTotal": 46.4,
-        "passingMatchup": 0.52,
-        "explosivePlays": -0.23,
+        "passingMatchup": 0.5,
+        "explosivePlays": -0.22,
         "weather": 0.0
       },
       "firstRecordedAt": "2026-11-23T20:30:38.249499+00:00"
@@ -836,15 +837,15 @@
       "home": "SEA",
       "away": "NYG",
       "kickoff": "2026-12-13T21:25:00+00:00",
-      "recordedAt": "2026-12-08T03:00:55.242527+00:00",
-      "rating": 37,
-      "tier": "Low",
-      "shootoutTotal": 43.4,
-      "projectedTotal": 43.5,
+      "recordedAt": "2026-12-08T08:19:39.846366+00:00",
+      "rating": 42,
+      "tier": "Average",
+      "shootoutTotal": 44.5,
+      "projectedTotal": 44.1,
       "components": {
-        "projectedTotal": 43.5,
-        "passingMatchup": -0.05,
-        "explosivePlays": -0.02,
+        "projectedTotal": 44.1,
+        "passingMatchup": 0.35,
+        "explosivePlays": 0.03,
         "weather": 0.0
       },
       "firstRecordedAt": "2026-11-26T22:24:10.411872+00:00"
@@ -855,15 +856,15 @@
       "home": "JAX",
       "away": "PIT",
       "kickoff": "2026-12-15T01:15:00+00:00",
-      "recordedAt": "2026-12-08T03:00:55.242527+00:00",
+      "recordedAt": "2026-12-08T08:19:39.846366+00:00",
       "rating": 24,
       "tier": "Low",
       "shootoutTotal": 40.9,
       "projectedTotal": 42.3,
       "components": {
         "projectedTotal": 42.3,
-        "passingMatchup": -1.1,
-        "explosivePlays": -0.26,
+        "passingMatchup": -1.11,
+        "explosivePlays": -0.25,
         "weather": 0.0
       },
       "firstRecordedAt": "2026-11-27T22:02:08.063338+00:00"
@@ -874,14 +875,14 @@
       "home": "BAL",
       "away": "TB",
       "kickoff": "2026-12-13T18:00:00+00:00",
-      "recordedAt": "2026-12-08T03:00:55.242527+00:00",
+      "recordedAt": "2026-12-08T08:19:39.846366+00:00",
       "rating": 42,
       "tier": "Average",
       "shootoutTotal": 44.4,
       "projectedTotal": 45.8,
       "components": {
         "projectedTotal": 45.8,
-        "passingMatchup": -0.88,
+        "passingMatchup": -0.89,
         "explosivePlays": -0.49,
         "weather": 0.0
       },
@@ -893,14 +894,14 @@
       "home": "DET",
       "away": "TEN",
       "kickoff": "2026-12-13T18:00:00+00:00",
-      "recordedAt": "2026-12-08T03:00:55.242527+00:00",
+      "recordedAt": "2026-12-08T08:19:39.846366+00:00",
       "rating": 83,
       "tier": "Shootout",
       "shootoutTotal": 52.6,
       "projectedTotal": 49.8,
       "components": {
         "projectedTotal": 49.8,
-        "passingMatchup": 2.43,
+        "passingMatchup": 2.42,
         "explosivePlays": 0.36,
         "weather": 0.0
       },
@@ -912,16 +913,16 @@
       "home": "WAS",
       "away": "ATL",
       "kickoff": "2026-12-20T18:00:00+00:00",
-      "recordedAt": "2026-12-08T03:00:55.242527+00:00",
-      "rating": 32,
+      "recordedAt": "2026-12-08T08:19:39.846366+00:00",
+      "rating": 36,
       "tier": "Low",
-      "shootoutTotal": 42.4,
+      "shootoutTotal": 43.2,
       "projectedTotal": 43.6,
       "components": {
         "projectedTotal": 43.6,
-        "passingMatchup": -0.75,
+        "passingMatchup": -0.77,
         "explosivePlays": 0.37,
-        "weather": -0.8
+        "weather": 0.0
       },
       "firstRecordedAt": "2026-11-29T21:20:54.288504+00:00"
     },
@@ -931,16 +932,16 @@
       "home": "PIT",
       "away": "BAL",
       "kickoff": "2026-12-20T18:00:00+00:00",
-      "recordedAt": "2026-12-08T03:00:55.242527+00:00",
-      "rating": 26,
+      "recordedAt": "2026-12-08T08:19:39.846366+00:00",
+      "rating": 31,
       "tier": "Low",
-      "shootoutTotal": 41.2,
+      "shootoutTotal": 42.2,
       "projectedTotal": 43.2,
       "components": {
         "projectedTotal": 43.2,
-        "passingMatchup": -0.83,
-        "explosivePlays": -0.13,
-        "weather": -1.0
+        "passingMatchup": -0.84,
+        "explosivePlays": -0.12,
+        "weather": 0.0
       },
       "firstRecordedAt": "2026-11-29T21:20:54.288504+00:00"
     },
@@ -950,15 +951,15 @@
       "home": "BUF",
       "away": "CHI",
       "kickoff": "2026-12-20T01:20:00+00:00",
-      "recordedAt": "2026-12-08T03:00:55.242527+00:00",
+      "recordedAt": "2026-12-08T08:19:39.846366+00:00",
       "rating": 36,
       "tier": "Low",
       "shootoutTotal": 43.2,
       "projectedTotal": 45.4,
       "components": {
         "projectedTotal": 45.4,
-        "passingMatchup": -1.92,
-        "explosivePlays": -0.29,
+        "passingMatchup": -1.94,
+        "explosivePlays": -0.28,
         "weather": 0.0
       },
       "firstRecordedAt": "2026-11-29T21:20:54.288504+00:00"
@@ -969,16 +970,16 @@
       "home": "CAR",
       "away": "CIN",
       "kickoff": "2026-12-20T18:00:00+00:00",
-      "recordedAt": "2026-12-08T03:00:55.242527+00:00",
-      "rating": 51,
-      "tier": "Average",
-      "shootoutTotal": 46.3,
+      "recordedAt": "2026-12-08T08:19:39.846366+00:00",
+      "rating": 66,
+      "tier": "High",
+      "shootoutTotal": 49.1,
       "projectedTotal": 47.4,
       "components": {
         "projectedTotal": 47.4,
-        "passingMatchup": 1.69,
+        "passingMatchup": 1.67,
         "explosivePlays": 0.06,
-        "weather": -2.88
+        "weather": 0.0
       },
       "firstRecordedAt": "2026-11-29T21:20:54.288504+00:00"
     },
@@ -988,15 +989,15 @@
       "home": "NYG",
       "away": "CLE",
       "kickoff": "2026-12-20T18:00:00+00:00",
-      "recordedAt": "2026-12-08T03:00:55.242527+00:00",
+      "recordedAt": "2026-12-08T08:19:39.846366+00:00",
       "rating": 42,
       "tier": "Average",
       "shootoutTotal": 44.5,
       "projectedTotal": 44.0,
       "components": {
         "projectedTotal": 44.0,
-        "passingMatchup": 0.2,
-        "explosivePlays": 0.31,
+        "passingMatchup": 0.18,
+        "explosivePlays": 0.32,
         "weather": 0.0
       },
       "firstRecordedAt": "2026-11-29T21:20:54.288504+00:00"
@@ -1007,15 +1008,15 @@
       "home": "LA",
       "away": "DAL",
       "kickoff": "2026-12-20T21:25:00+00:00",
-      "recordedAt": "2026-12-08T03:00:55.242527+00:00",
-      "rating": 82,
-      "tier": "Shootout",
-      "shootoutTotal": 52.5,
-      "projectedTotal": 50.4,
+      "recordedAt": "2026-12-08T08:19:39.846366+00:00",
+      "rating": 76,
+      "tier": "High",
+      "shootoutTotal": 51.1,
+      "projectedTotal": 49.2,
       "components": {
-        "projectedTotal": 50.4,
-        "passingMatchup": 2.06,
-        "explosivePlays": 0.0,
+        "projectedTotal": 49.2,
+        "passingMatchup": 1.92,
+        "explosivePlays": 0.01,
         "weather": 0.0
       },
       "firstRecordedAt": "2026-12-06T21:20:55.430332+00:00"
@@ -1026,14 +1027,14 @@
       "home": "LV",
       "away": "DEN",
       "kickoff": "2026-12-20T21:25:00+00:00",
-      "recordedAt": "2026-12-08T03:00:55.242527+00:00",
+      "recordedAt": "2026-12-08T08:19:39.846366+00:00",
       "rating": 61,
       "tier": "High",
       "shootoutTotal": 48.2,
       "projectedTotal": 47.1,
       "components": {
         "projectedTotal": 47.1,
-        "passingMatchup": 1.06,
+        "passingMatchup": 1.04,
         "explosivePlays": 0.03,
         "weather": 0.0
       },
@@ -1045,14 +1046,14 @@
       "home": "MIN",
       "away": "DET",
       "kickoff": "2026-12-21T01:20:00+00:00",
-      "recordedAt": "2026-12-08T03:00:55.242527+00:00",
+      "recordedAt": "2026-12-08T08:19:39.846366+00:00",
       "rating": 36,
       "tier": "Low",
       "shootoutTotal": 43.2,
       "projectedTotal": 43.7,
       "components": {
         "projectedTotal": 43.7,
-        "passingMatchup": -0.4,
+        "passingMatchup": -0.42,
         "explosivePlays": -0.1,
         "weather": 0.0
       },
@@ -1064,16 +1065,16 @@
       "home": "TEN",
       "away": "IND",
       "kickoff": "2026-12-20T18:00:00+00:00",
-      "recordedAt": "2026-12-08T03:00:55.242527+00:00",
-      "rating": 67,
+      "recordedAt": "2026-12-08T08:19:39.846366+00:00",
+      "rating": 62,
       "tier": "High",
-      "shootoutTotal": 49.4,
+      "shootoutTotal": 48.5,
       "projectedTotal": 49.2,
       "components": {
         "projectedTotal": 49.2,
-        "passingMatchup": 0.52,
+        "passingMatchup": 0.51,
         "explosivePlays": 0.7,
-        "weather": -1.04
+        "weather": -1.96
       },
       "firstRecordedAt": "2026-11-30T04:19:21.339605+00:00"
     },
@@ -1083,14 +1084,14 @@
       "home": "HOU",
       "away": "JAX",
       "kickoff": "2026-12-20T18:00:00+00:00",
-      "recordedAt": "2026-12-08T03:00:55.242527+00:00",
+      "recordedAt": "2026-12-08T08:19:39.846366+00:00",
       "rating": 46,
       "tier": "Average",
       "shootoutTotal": 45.2,
       "projectedTotal": 44.7,
       "components": {
         "projectedTotal": 44.7,
-        "passingMatchup": 0.36,
+        "passingMatchup": 0.35,
         "explosivePlays": 0.1,
         "weather": 0.0
       },
@@ -1102,14 +1103,14 @@
       "home": "GB",
       "away": "MIA",
       "kickoff": "2026-12-20T18:00:00+00:00",
-      "recordedAt": "2026-12-08T03:00:55.242527+00:00",
+      "recordedAt": "2026-12-08T08:19:39.846366+00:00",
       "rating": 39,
       "tier": "Low",
       "shootoutTotal": 43.8,
       "projectedTotal": 43.8,
       "components": {
         "projectedTotal": 43.8,
-        "passingMatchup": -0.33,
+        "passingMatchup": -0.34,
         "explosivePlays": 0.36,
         "weather": 0.0
       },
@@ -1121,14 +1122,14 @@
       "home": "KC",
       "away": "NE",
       "kickoff": "2026-12-22T01:15:00+00:00",
-      "recordedAt": "2026-12-08T03:00:55.242527+00:00",
+      "recordedAt": "2026-12-08T08:19:39.846366+00:00",
       "rating": 41,
       "tier": "Average",
       "shootoutTotal": 44.2,
       "projectedTotal": 43.4,
       "components": {
         "projectedTotal": 43.4,
-        "passingMatchup": 0.9,
+        "passingMatchup": 0.88,
         "explosivePlays": -0.07,
         "weather": 0.0
       },
@@ -1140,16 +1141,16 @@
       "home": "TB",
       "away": "NO",
       "kickoff": "2026-12-20T18:00:00+00:00",
-      "recordedAt": "2026-12-08T03:00:55.242527+00:00",
-      "rating": 18,
+      "recordedAt": "2026-12-08T08:19:39.846366+00:00",
+      "rating": 31,
       "tier": "Low",
-      "shootoutTotal": 39.6,
+      "shootoutTotal": 42.3,
       "projectedTotal": 43.3,
       "components": {
         "projectedTotal": 43.3,
-        "passingMatchup": -0.46,
+        "passingMatchup": -0.48,
         "explosivePlays": -0.55,
-        "weather": -2.64
+        "weather": 0.0
       },
       "firstRecordedAt": "2026-12-01T03:56:50.125245+00:00"
     },
@@ -1159,14 +1160,14 @@
       "home": "ARI",
       "away": "NYJ",
       "kickoff": "2026-12-20T21:05:00+00:00",
-      "recordedAt": "2026-12-08T03:00:55.242527+00:00",
+      "recordedAt": "2026-12-08T08:19:39.846366+00:00",
       "rating": 53,
       "tier": "Average",
       "shootoutTotal": 46.6,
       "projectedTotal": 46.9,
       "components": {
         "projectedTotal": 46.9,
-        "passingMatchup": -0.04,
+        "passingMatchup": -0.06,
         "explosivePlays": -0.26,
         "weather": 0.0
       },
@@ -1178,15 +1179,15 @@
       "home": "PHI",
       "away": "SEA",
       "kickoff": "2026-12-19T22:00:00+00:00",
-      "recordedAt": "2026-12-08T03:00:55.242527+00:00",
-      "rating": 37,
-      "tier": "Low",
-      "shootoutTotal": 43.4,
-      "projectedTotal": 44.5,
+      "recordedAt": "2026-12-08T08:19:39.846366+00:00",
+      "rating": 42,
+      "tier": "Average",
+      "shootoutTotal": 44.4,
+      "projectedTotal": 45.0,
       "components": {
-        "projectedTotal": 44.5,
-        "passingMatchup": -1.05,
-        "explosivePlays": -0.03,
+        "projectedTotal": 45.0,
+        "passingMatchup": -0.65,
+        "explosivePlays": 0.01,
         "weather": 0.0
       },
       "firstRecordedAt": "2026-11-29T21:20:54.288504+00:00"
@@ -1197,15 +1198,15 @@
       "home": "LAC",
       "away": "SF",
       "kickoff": "2026-12-18T01:15:00+00:00",
-      "recordedAt": "2026-12-08T03:00:55.242527+00:00",
+      "recordedAt": "2026-12-08T08:19:39.846366+00:00",
       "rating": 61,
       "tier": "High",
       "shootoutTotal": 48.1,
       "projectedTotal": 46.6,
       "components": {
         "projectedTotal": 46.6,
-        "passingMatchup": 1.79,
-        "explosivePlays": -0.27,
+        "passingMatchup": 1.77,
+        "explosivePlays": -0.26,
         "weather": 0.0
       },
       "firstRecordedAt": "2026-11-29T21:20:54.288504+00:00"
@@ -1216,14 +1217,14 @@
       "home": "NO",
       "away": "ARI",
       "kickoff": "2026-12-27T18:00:00+00:00",
-      "recordedAt": "2026-12-08T03:00:55.242527+00:00",
+      "recordedAt": "2026-12-08T08:19:39.846366+00:00",
       "rating": 47,
       "tier": "Average",
       "shootoutTotal": 45.4,
       "projectedTotal": 45.8,
       "components": {
         "projectedTotal": 45.8,
-        "passingMatchup": -0.14,
+        "passingMatchup": -0.16,
         "explosivePlays": -0.27,
         "weather": 0.0
       },
@@ -1235,14 +1236,14 @@
       "home": "DEN",
       "away": "BUF",
       "kickoff": "2026-12-25T21:30:00+00:00",
-      "recordedAt": "2026-12-08T03:00:55.242527+00:00",
+      "recordedAt": "2026-12-08T08:19:39.846366+00:00",
       "rating": 39,
       "tier": "Low",
       "shootoutTotal": 43.7,
       "projectedTotal": 44.6,
       "components": {
         "projectedTotal": 44.6,
-        "passingMatchup": -0.64,
+        "passingMatchup": -0.65,
         "explosivePlays": -0.29,
         "weather": 0.0
       },
@@ -1254,14 +1255,14 @@
       "home": "PIT",
       "away": "CAR",
       "kickoff": "2026-12-27T18:00:00+00:00",
-      "recordedAt": "2026-12-08T03:00:55.242527+00:00",
+      "recordedAt": "2026-12-08T08:19:39.846366+00:00",
       "rating": 38,
       "tier": "Low",
       "shootoutTotal": 43.6,
       "projectedTotal": 44.1,
       "components": {
         "projectedTotal": 44.1,
-        "passingMatchup": -0.27,
+        "passingMatchup": -0.28,
         "explosivePlays": -0.22,
         "weather": 0.0
       },
@@ -1273,14 +1274,14 @@
       "home": "IND",
       "away": "CIN",
       "kickoff": "2026-12-27T18:00:00+00:00",
-      "recordedAt": "2026-12-08T03:00:55.242527+00:00",
+      "recordedAt": "2026-12-08T08:19:39.846366+00:00",
       "rating": 51,
       "tier": "Average",
       "shootoutTotal": 46.1,
       "projectedTotal": 45.7,
       "components": {
         "projectedTotal": 45.7,
-        "passingMatchup": -0.11,
+        "passingMatchup": -0.13,
         "explosivePlays": 0.52,
         "weather": 0.0
       },
@@ -1292,14 +1293,14 @@
       "home": "BAL",
       "away": "CLE",
       "kickoff": "2026-12-27T18:00:00+00:00",
-      "recordedAt": "2026-12-08T03:00:55.242527+00:00",
+      "recordedAt": "2026-12-08T08:19:39.846366+00:00",
       "rating": 36,
       "tier": "Low",
       "shootoutTotal": 43.2,
       "projectedTotal": 44.0,
       "components": {
         "projectedTotal": 44.0,
-        "passingMatchup": -0.92,
+        "passingMatchup": -0.94,
         "explosivePlays": 0.13,
         "weather": 0.0
       },
@@ -1311,14 +1312,14 @@
       "home": "CHI",
       "away": "GB",
       "kickoff": "2026-12-25T18:00:00+00:00",
-      "recordedAt": "2026-12-08T03:00:55.242527+00:00",
+      "recordedAt": "2026-12-08T08:19:39.846366+00:00",
       "rating": 46,
       "tier": "Average",
       "shootoutTotal": 45.3,
       "projectedTotal": 46.2,
       "components": {
         "projectedTotal": 46.2,
-        "passingMatchup": -0.97,
+        "passingMatchup": -0.99,
         "explosivePlays": 0.11,
         "weather": 0.0
       },
@@ -1330,15 +1331,15 @@
       "home": "PHI",
       "away": "HOU",
       "kickoff": "2026-12-25T01:15:00+00:00",
-      "recordedAt": "2026-12-08T03:00:55.242527+00:00",
+      "recordedAt": "2026-12-08T08:19:39.846366+00:00",
       "rating": 60,
       "tier": "High",
       "shootoutTotal": 47.9,
       "projectedTotal": 46.7,
       "components": {
         "projectedTotal": 46.7,
-        "passingMatchup": 0.75,
-        "explosivePlays": 0.4,
+        "passingMatchup": 0.74,
+        "explosivePlays": 0.41,
         "weather": 0.0
       },
       "firstRecordedAt": "2026-12-06T21:20:55.430332+00:00"
@@ -1349,15 +1350,15 @@
       "home": "MIA",
       "away": "LAC",
       "kickoff": "2026-12-27T18:00:00+00:00",
-      "recordedAt": "2026-12-08T03:00:55.242527+00:00",
-      "rating": 32,
+      "recordedAt": "2026-12-08T08:19:39.846366+00:00",
+      "rating": 29,
       "tier": "Low",
-      "shootoutTotal": 42.5,
+      "shootoutTotal": 41.8,
       "projectedTotal": 42.5,
       "components": {
         "projectedTotal": 42.5,
-        "passingMatchup": 0.0,
-        "explosivePlays": 0.0,
+        "passingMatchup": -0.46,
+        "explosivePlays": -0.29,
         "weather": 0.0
       },
       "firstRecordedAt": "2026-12-08T03:00:55.242527+00:00"
@@ -1368,15 +1369,15 @@
       "home": "SEA",
       "away": "LA",
       "kickoff": "2026-12-26T01:15:00+00:00",
-      "recordedAt": "2026-12-08T03:00:55.242527+00:00",
-      "rating": 9,
+      "recordedAt": "2026-12-08T08:19:39.846366+00:00",
+      "rating": 14,
       "tier": "Low",
-      "shootoutTotal": 37.9,
-      "projectedTotal": 39.7,
+      "shootoutTotal": 38.8,
+      "projectedTotal": 40.2,
       "components": {
-        "projectedTotal": 39.7,
-        "passingMatchup": -1.26,
-        "explosivePlays": -0.58,
+        "projectedTotal": 40.2,
+        "passingMatchup": -0.86,
+        "explosivePlays": -0.53,
         "weather": 0.0
       },
       "firstRecordedAt": "2026-12-06T21:20:55.430332+00:00"
