@@ -1873,5 +1873,20 @@
     "eligibleForBetting": false,
     "evidenceLevel": "review",
     "note": "First genuinely published provisional pick, not reconstructed"
+  },
+  {
+    "gameId": "2026_16_LAC_MIA",
+    "home": "MIA",
+    "away": "LAC",
+    "kickoff": "2026-12-27T18:00:00+00:00",
+    "recordedAt": "2026-12-08T03:00:55.242527+00:00",
+    "modelVersion": "primary-provisional-v2+joint-xgb-v2-2026-11-09",
+    "kind": "first-versioned-primary",
+    "homeProbability": 0.46882,
+    "originalHomeProbability": 0.5321,
+    "researchOnly": true,
+    "eligibleForBetting": false,
+    "evidenceLevel": "review",
+    "note": "First genuinely published provisional pick, not reconstructed"
   }
 ]
