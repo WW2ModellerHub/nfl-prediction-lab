@@ -4512,5 +4512,43 @@
     "baselineHomeProbability": 0.72575,
     "adjustmentActive": false,
     "situationalProbabilityDelta": 0
+  },
+  {
+    "gameId": "2026_17_BAL_CIN",
+    "recordedAt": "2026-12-11T06:38:59.640002+00:00",
+    "kickoff": "2027-01-01T01:15:00+00:00",
+    "home": "CIN",
+    "away": "BAL",
+    "homeProbability": 0.67079,
+    "predMargin": 5.79,
+    "predTotal": 46.52,
+    "situationalSignals": [
+      "rest_edge",
+      "repeat_road"
+    ],
+    "model": "elo-form-v1-overlays-validated-v1.5",
+    "overlayType": "none",
+    "tacticalProbabilityDelta": 0,
+    "playerProbabilityDelta": 0,
+    "qbProbabilityDelta": 0,
+    "qbResearch": {
+      "eligible": false,
+      "features": null,
+      "status": "missing-observations",
+      "reason": "CIN: recent pregame QB and sufficient prior dropbacks unavailable; BAL: recent pregame QB and sufficient prior dropbacks unavailable",
+      "source": "Recorded prior starter or dated pregame depth chart, not game-day confirmation"
+    },
+    "qbObserved": {
+      "home": "00-0036442",
+      "away": "00-0033119"
+    },
+    "injuryReportAsOf": null,
+    "qbInjuryProbabilityWeight": 0,
+    "playerFeatures": null,
+    "playerImpactStatus": "informational",
+    "tacticalFeatures": null,
+    "baselineHomeProbability": 0.67079,
+    "adjustmentActive": false,
+    "situationalProbabilityDelta": 0
   }
 ]

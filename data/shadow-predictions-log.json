@@ -1366,5 +1366,14 @@
     "baselineHomeProbability": 0.532118,
     "model": "joint-xgb-v2-2026-11-09",
     "researchOnly": true
+  },
+  {
+    "gameId": "2026_16_NE_NYJ",
+    "kickoff": "2026-12-27T18:00:00+00:00",
+    "recordedAt": "2026-12-11T06:38:59.640002+00:00",
+    "homeProbability": 0.342482,
+    "baselineHomeProbability": 0.373176,
+    "model": "joint-xgb-v2-2026-11-09",
+    "researchOnly": true
   }
 ]

@@ -1888,5 +1888,20 @@
     "eligibleForBetting": false,
     "evidenceLevel": "review",
     "note": "First genuinely published provisional pick, not reconstructed"
+  },
+  {
+    "gameId": "2026_16_NE_NYJ",
+    "home": "NYJ",
+    "away": "NE",
+    "kickoff": "2026-12-27T18:00:00+00:00",
+    "recordedAt": "2026-12-11T06:38:59.640002+00:00",
+    "modelVersion": "primary-provisional-v2+joint-xgb-v2-2026-11-09",
+    "kind": "first-versioned-primary",
+    "homeProbability": 0.342482,
+    "originalHomeProbability": 0.3732,
+    "researchOnly": true,
+    "eligibleForBetting": false,
+    "evidenceLevel": "review",
+    "note": "First genuinely published provisional pick, not reconstructed"
   }
 ]
