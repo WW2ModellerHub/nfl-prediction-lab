@@ -8784,6 +8784,64 @@
       },
       "trainingEligible": false,
       "source": "Live pre-kickoff pipeline capture, never a postgame reconstruction"
+    },
+    {
+      "captureVersion": 2,
+      "gameId": "2026_15_NE_KC",
+      "season": 2026,
+      "week": 15,
+      "kickoff": "2026-12-22T01:15:00+00:00",
+      "recordedAt": "2026-12-14T04:26:18.027498+00:00",
+      "window": "early",
+      "home": "KC",
+      "away": "NE",
+      "baselineHomeProbability": 0.5991,
+      "publishedHomeProbability": 0.61186,
+      "jointVersion": "joint-xgb-v2-2026-11-09",
+      "jointHomeProbability": 0.561292,
+      "jointMissingEvidence": [
+        "Timestamped historical injury archive",
+        "As-of projected QB with prior statistics",
+        "Historical play-by-play tactical observations",
+        "Archived pregame weather (no trained coefficient)"
+      ],
+      "weather": {
+        "status": "forecast",
+        "roof": "outdoors",
+        "stadiumId": "KAN00",
+        "source": "Open-Meteo",
+        "sourceRetrievedAt": "2026-12-14T04:26:18.027498+00:00",
+        "forecastFor": "2026-12-22T01:00:00+00:00",
+        "values": {
+          "temperatureC": 10.1,
+          "precipitationChancePct": 1.0,
+          "windMph": 17.6,
+          "gustMph": 42.3,
+          "snowfallCm": 0.0
+        }
+      },
+      "quarterbacks": {
+        "home": {
+          "id": "00-0033873",
+          "status": "Depth-chart QB (not a confirmed starter)",
+          "priorDropbacks": 288.0,
+          "priorEPA": 0.207
+        },
+        "away": {
+          "id": "00-0038476",
+          "status": "Depth-chart QB (not a confirmed starter)",
+          "priorDropbacks": 128.0,
+          "priorEPA": -0.134
+        }
+      },
+      "injuries": {
+        "status": "unavailable",
+        "asOf": null,
+        "observedFlagCounts": null,
+        "verifiedActiveRoster": false
+      },
+      "trainingEligible": false,
+      "source": "Live pre-kickoff pipeline capture, never a postgame reconstruction"
     }
   ]
 }
