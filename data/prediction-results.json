@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T04:26:18.027498+00:00",
+  "generatedAt": "2026-12-14T10:52:19.311750+00:00",
   "status": "timestamped-forward-grading",
   "trackedGames": 134,
   "completed": {
-    "games": 85,
+    "games": 86,
     "original": {
-      "games": 85,
-      "wins": 53,
+      "games": 86,
+      "wins": 54,
       "losses": 32,
-      "accuracy": 0.6235,
-      "brier": 0.198898,
-      "logLoss": 0.582385
+      "accuracy": 0.6279,
+      "brier": 0.198504,
+      "logLoss": 0.581673
     },
     "latest": {
-      "games": 85,
-      "wins": 56,
+      "games": 86,
+      "wins": 57,
       "losses": 29,
-      "accuracy": 0.6588,
-      "brier": 0.198471,
-      "logLoss": 0.580385
+      "accuracy": 0.6628,
+      "brier": 0.198297,
+      "logLoss": 0.580139
     }
   },
   "recent10": {
@@ -29,37 +29,37 @@
       "wins": 6,
       "losses": 4,
       "accuracy": 0.6,
-      "brier": 0.195945,
-      "logLoss": 0.573028
+      "brier": 0.205815,
+      "logLoss": 0.595381
     },
     "latest": {
       "games": 10,
       "wins": 5,
       "losses": 5,
       "accuracy": 0.5,
-      "brier": 0.203603,
-      "logLoss": 0.588949
+      "brier": 0.212591,
+      "logLoss": 0.608353
     }
   },
   "bySeason": [
     {
       "season": 2026,
-      "games": 85,
+      "games": 86,
       "original": {
-        "games": 85,
-        "wins": 53,
+        "games": 86,
+        "wins": 54,
         "losses": 32,
-        "accuracy": 0.6235,
-        "brier": 0.198898,
-        "logLoss": 0.582385
+        "accuracy": 0.6279,
+        "brier": 0.198504,
+        "logLoss": 0.581673
       },
       "latest": {
-        "games": 85,
-        "wins": 56,
+        "games": 86,
+        "wins": 57,
         "losses": 29,
-        "accuracy": 0.6588,
-        "brier": 0.198471,
-        "logLoss": 0.580385
+        "accuracy": 0.6628,
+        "brier": 0.198297,
+        "logLoss": 0.580139
       }
     }
   ],
@@ -67,22 +67,22 @@
     {
       "season": 2026,
       "week": 14,
-      "games": 13,
+      "games": 14,
       "original": {
-        "games": 13,
-        "wins": 9,
+        "games": 14,
+        "wins": 10,
         "losses": 4,
-        "accuracy": 0.6923,
-        "brier": 0.189637,
-        "logLoss": 0.562256
+        "accuracy": 0.7143,
+        "brier": 0.187874,
+        "logLoss": 0.559318
       },
       "latest": {
-        "games": 13,
-        "wins": 7,
+        "games": 14,
+        "wins": 8,
         "losses": 6,
-        "accuracy": 0.5385,
-        "brier": 0.193486,
-        "logLoss": 0.568477
+        "accuracy": 0.5714,
+        "brier": 0.19277,
+        "logLoss": 0.567813
       }
     },
     {
@@ -192,6 +192,34 @@
     }
   ],
   "latestResults": [
+    {
+      "gameId": "2026_14_BUF_GB",
+      "season": 2026,
+      "week": 14,
+      "kickoff": "2026-12-14T01:20:00+00:00",
+      "home": "GB",
+      "away": "BUF",
+      "homeScore": 37,
+      "awayScore": 40,
+      "winner": "BUF",
+      "outcomeHome": 0,
+      "originalPick": "BUF",
+      "originalWinProbability": 0.59385,
+      "originalHomeProbability": 0.40615,
+      "originalCorrect": true,
+      "originalRecordedAt": "2026-11-23T03:48:00.482298+00:00",
+      "latestPick": "BUF",
+      "latestWinProbability": 0.57168,
+      "latestHomeProbability": 0.42832,
+      "latestCorrect": true,
+      "latestRecordedAt": "2026-12-13T10:04:39.228314+00:00",
+      "latestHoursBeforeKickoff": 15.3,
+      "changed": true,
+      "revisionCount": 42,
+      "hadQBReport": true,
+      "latestPersonnelStatus": "statistical QB — PROVISIONAL",
+      "improvementBrier": -0.0185
+    },
     {
       "gameId": "2026_14_NYG_SEA",
       "season": 2026,
@@ -2574,6 +2602,34 @@
     }
   ],
   "allResults": [
+    {
+      "gameId": "2026_14_BUF_GB",
+      "season": 2026,
+      "week": 14,
+      "kickoff": "2026-12-14T01:20:00+00:00",
+      "home": "GB",
+      "away": "BUF",
+      "homeScore": 37,
+      "awayScore": 40,
+      "winner": "BUF",
+      "outcomeHome": 0,
+      "originalPick": "BUF",
+      "originalWinProbability": 0.59385,
+      "originalHomeProbability": 0.40615,
+      "originalCorrect": true,
+      "originalRecordedAt": "2026-11-23T03:48:00.482298+00:00",
+      "latestPick": "BUF",
+      "latestWinProbability": 0.57168,
+      "latestHomeProbability": 0.42832,
+      "latestCorrect": true,
+      "latestRecordedAt": "2026-12-13T10:04:39.228314+00:00",
+      "latestHoursBeforeKickoff": 15.3,
+      "changed": true,
+      "revisionCount": 42,
+      "hadQBReport": true,
+      "latestPersonnelStatus": "statistical QB — PROVISIONAL",
+      "improvementBrier": -0.0185
+    },
     {
       "gameId": "2026_14_NYG_SEA",
       "season": 2026,
@@ -4965,9 +5021,9 @@
       "originalProbability": 0.64807,
       "originalRecordedAt": "2026-11-24T07:00:04.178105+00:00",
       "latestPick": "JAX",
-      "latestProbability": 0.58194,
-      "latestRecordedAt": "2026-12-14T04:26:18.027498+00:00",
-      "revisions": 41
+      "latestProbability": 0.57255,
+      "latestRecordedAt": "2026-12-14T10:52:19.311750+00:00",
+      "revisions": 42
     },
     {
       "gameId": "2026_15_SF_LAC",
@@ -4978,9 +5034,9 @@
       "originalProbability": 0.69085,
       "originalRecordedAt": "2026-11-27T05:09:31.166013+00:00",
       "latestPick": "SF",
-      "latestProbability": 0.72842,
-      "latestRecordedAt": "2026-12-14T04:26:18.027498+00:00",
-      "revisions": 33
+      "latestProbability": 0.72521,
+      "latestRecordedAt": "2026-12-14T10:52:19.311750+00:00",
+      "revisions": 34
     },
     {
       "gameId": "2026_15_SEA_PHI",
@@ -4991,9 +5047,9 @@
       "originalProbability": 0.58849,
       "originalRecordedAt": "2026-11-29T03:49:15.491933+00:00",
       "latestPick": "SEA",
-      "latestProbability": 0.65592,
-      "latestRecordedAt": "2026-12-14T04:26:18.027498+00:00",
-      "revisions": 33
+      "latestProbability": 0.6633,
+      "latestRecordedAt": "2026-12-14T10:52:19.311750+00:00",
+      "revisions": 34
     },
     {
       "gameId": "2026_15_CHI_BUF",
@@ -5004,9 +5060,9 @@
       "originalProbability": 0.6587,
       "originalRecordedAt": "2026-11-29T03:49:15.491933+00:00",
       "latestPick": "BUF",
-      "latestProbability": 0.6137,
-      "latestRecordedAt": "2026-12-14T04:26:18.027498+00:00",
-      "revisions": 33
+      "latestProbability": 0.62595,
+      "latestRecordedAt": "2026-12-14T10:52:19.311750+00:00",
+      "revisions": 34
     },
     {
       "gameId": "2026_15_ATL_WAS",
@@ -5017,9 +5073,9 @@
       "originalProbability": 0.6424,
       "originalRecordedAt": "2026-11-29T21:20:54.288504+00:00",
       "latestPick": "WAS",
-      "latestProbability": 0.68407,
-      "latestRecordedAt": "2026-12-14T04:26:18.027498+00:00",
-      "revisions": 33
+      "latestProbability": 0.67369,
+      "latestRecordedAt": "2026-12-14T10:52:19.311750+00:00",
+      "revisions": 34
     },
     {
       "gameId": "2026_15_BAL_PIT",
@@ -5030,9 +5086,9 @@
       "originalProbability": 0.6811,
       "originalRecordedAt": "2026-11-29T21:20:54.288504+00:00",
       "latestPick": "PIT",
-      "latestProbability": 0.7151,
-      "latestRecordedAt": "2026-12-14T04:26:18.027498+00:00",
-      "revisions": 33
+      "latestProbability": 0.71437,
+      "latestRecordedAt": "2026-12-14T10:52:19.311750+00:00",
+      "revisions": 34
     },
     {
       "gameId": "2026_15_CIN_CAR",
@@ -5043,9 +5099,9 @@
       "originalProbability": 0.5572,
       "originalRecordedAt": "2026-11-29T21:20:54.288504+00:00",
       "latestPick": "CIN",
-      "latestProbability": 0.51669,
-      "latestRecordedAt": "2026-12-14T04:26:18.027498+00:00",
-      "revisions": 33
+      "latestProbability": 0.51197,
+      "latestRecordedAt": "2026-12-14T10:52:19.311750+00:00",
+      "revisions": 34
     },
     {
       "gameId": "2026_15_CLE_NYG",
@@ -5056,9 +5112,9 @@
       "originalProbability": 0.6001,
       "originalRecordedAt": "2026-11-29T21:20:54.288504+00:00",
       "latestPick": "NYG",
-      "latestProbability": 0.5371,
-      "latestRecordedAt": "2026-12-14T04:26:18.027498+00:00",
-      "revisions": 33
+      "latestProbability": 0.53062,
+      "latestRecordedAt": "2026-12-14T10:52:19.311750+00:00",
+      "revisions": 34
     },
     {
       "gameId": "2026_15_IND_TEN",
@@ -5070,8 +5126,8 @@
       "originalRecordedAt": "2026-11-29T21:20:54.288504+00:00",
       "latestPick": "IND",
       "latestProbability": 0.5538,
-      "latestRecordedAt": "2026-12-14T04:26:18.027498+00:00",
-      "revisions": 32
+      "latestRecordedAt": "2026-12-14T10:52:19.311750+00:00",
+      "revisions": 33
     },
     {
       "gameId": "2026_15_JAX_HOU",
@@ -5082,9 +5138,9 @@
       "originalProbability": 0.50202,
       "originalRecordedAt": "2026-11-29T21:20:54.288504+00:00",
       "latestPick": "HOU",
-      "latestProbability": 0.50946,
-      "latestRecordedAt": "2026-12-14T04:26:18.027498+00:00",
-      "revisions": 32
+      "latestProbability": 0.50765,
+      "latestRecordedAt": "2026-12-14T10:52:19.311750+00:00",
+      "revisions": 33
     },
     {
       "gameId": "2026_15_MIA_GB",
@@ -5095,9 +5151,9 @@
       "originalProbability": 0.72574,
       "originalRecordedAt": "2026-11-29T21:20:54.288504+00:00",
       "latestPick": "GB",
-      "latestProbability": 0.78087,
-      "latestRecordedAt": "2026-12-14T04:26:18.027498+00:00",
-      "revisions": 32
+      "latestProbability": 0.77172,
+      "latestRecordedAt": "2026-12-14T10:52:19.311750+00:00",
+      "revisions": 33
     },
     {
       "gameId": "2026_15_NO_TB",
@@ -5108,9 +5164,9 @@
       "originalProbability": 0.6545,
       "originalRecordedAt": "2026-11-29T21:20:54.288504+00:00",
       "latestPick": "TB",
-      "latestProbability": 0.68948,
-      "latestRecordedAt": "2026-12-14T04:26:18.027498+00:00",
-      "revisions": 30
+      "latestProbability": 0.69221,
+      "latestRecordedAt": "2026-12-14T10:52:19.311750+00:00",
+      "revisions": 31
     },
     {
       "gameId": "2026_15_NYJ_ARI",
@@ -5122,8 +5178,8 @@
       "originalRecordedAt": "2026-11-29T21:20:54.288504+00:00",
       "latestPick": "ARI",
       "latestProbability": 0.5604,
-      "latestRecordedAt": "2026-12-14T04:26:18.027498+00:00",
-      "revisions": 24
+      "latestRecordedAt": "2026-12-14T10:52:19.311750+00:00",
+      "revisions": 25
     },
     {
       "gameId": "2026_15_DAL_LA",
@@ -5134,9 +5190,9 @@
       "originalProbability": 0.72842,
       "originalRecordedAt": "2026-11-30T04:19:21.339605+00:00",
       "latestPick": "LA",
-      "latestProbability": 0.70416,
-      "latestRecordedAt": "2026-12-14T04:26:18.027498+00:00",
-      "revisions": 16
+      "latestProbability": 0.70188,
+      "latestRecordedAt": "2026-12-14T10:52:19.311750+00:00",
+      "revisions": 17
     },
     {
       "gameId": "2026_15_DEN_LV",
@@ -5147,9 +5203,9 @@
       "originalProbability": 0.67865,
       "originalRecordedAt": "2026-11-30T04:19:21.339605+00:00",
       "latestPick": "DEN",
-      "latestProbability": 0.71106,
-      "latestRecordedAt": "2026-12-14T04:26:18.027498+00:00",
-      "revisions": 16
+      "latestProbability": 0.71236,
+      "latestRecordedAt": "2026-12-14T10:52:19.311750+00:00",
+      "revisions": 17
     },
     {
       "gameId": "2026_15_DET_MIN",
@@ -5160,9 +5216,9 @@
       "originalProbability": 0.55127,
       "originalRecordedAt": "2026-11-30T04:19:21.339605+00:00",
       "latestPick": "MIN",
-      "latestProbability": 0.55597,
-      "latestRecordedAt": "2026-12-14T04:26:18.027498+00:00",
-      "revisions": 16
+      "latestProbability": 0.55566,
+      "latestRecordedAt": "2026-12-14T10:52:19.311750+00:00",
+      "revisions": 17
     },
     {
       "gameId": "2026_15_NE_KC",
@@ -5173,9 +5229,9 @@
       "originalProbability": 0.60965,
       "originalRecordedAt": "2026-12-01T03:56:50.125245+00:00",
       "latestPick": "KC",
-      "latestProbability": 0.61186,
-      "latestRecordedAt": "2026-12-14T04:26:18.027498+00:00",
-      "revisions": 16
+      "latestProbability": 0.60977,
+      "latestRecordedAt": "2026-12-14T10:52:19.311750+00:00",
+      "revisions": 17
     },
     {
       "gameId": "2026_16_HOU_PHI",
@@ -5186,9 +5242,9 @@
       "originalProbability": 0.50396,
       "originalRecordedAt": "2026-12-04T09:57:45.206596+00:00",
       "latestPick": "HOU",
-      "latestProbability": 0.52918,
-      "latestRecordedAt": "2026-12-14T04:26:18.027498+00:00",
-      "revisions": 16
+      "latestProbability": 0.53119,
+      "latestRecordedAt": "2026-12-14T10:52:19.311750+00:00",
+      "revisions": 17
     },
     {
       "gameId": "2026_16_GB_CHI",
@@ -5199,9 +5255,9 @@
       "originalProbability": 0.66682,
       "originalRecordedAt": "2026-12-04T21:30:58.227834+00:00",
       "latestPick": "CHI",
-      "latestProbability": 0.67014,
-      "latestRecordedAt": "2026-12-14T04:26:18.027498+00:00",
-      "revisions": 16
+      "latestProbability": 0.67887,
+      "latestRecordedAt": "2026-12-14T10:52:19.311750+00:00",
+      "revisions": 17
     },
     {
       "gameId": "2026_16_BUF_DEN",
@@ -5212,9 +5268,9 @@
       "originalProbability": 0.51977,
       "originalRecordedAt": "2026-12-04T21:30:58.227834+00:00",
       "latestPick": "DEN",
-      "latestProbability": 0.52793,
-      "latestRecordedAt": "2026-12-14T04:26:18.027498+00:00",
-      "revisions": 16
+      "latestProbability": 0.51543,
+      "latestRecordedAt": "2026-12-14T10:52:19.311750+00:00",
+      "revisions": 17
     },
     {
       "gameId": "2026_16_LA_SEA",
@@ -5225,9 +5281,9 @@
       "originalProbability": 0.58861,
       "originalRecordedAt": "2026-12-05T04:30:39.046917+00:00",
       "latestPick": "SEA",
-      "latestProbability": 0.63961,
-      "latestRecordedAt": "2026-12-14T04:26:18.027498+00:00",
-      "revisions": 16
+      "latestProbability": 0.64614,
+      "latestRecordedAt": "2026-12-14T10:52:19.311750+00:00",
+      "revisions": 17
     },
     {
       "gameId": "2026_16_ARI_NO",
@@ -5239,8 +5295,8 @@
       "originalRecordedAt": "2026-12-06T21:20:55.430332+00:00",
       "latestPick": "NO",
       "latestProbability": 0.5723,
-      "latestRecordedAt": "2026-12-14T04:26:18.027498+00:00",
-      "revisions": 16
+      "latestRecordedAt": "2026-12-14T10:52:19.311750+00:00",
+      "revisions": 17
     },
     {
       "gameId": "2026_16_CAR_PIT",
@@ -5251,9 +5307,9 @@
       "originalProbability": 0.65611,
       "originalRecordedAt": "2026-12-06T21:20:55.430332+00:00",
       "latestPick": "PIT",
-      "latestProbability": 0.6674,
-      "latestRecordedAt": "2026-12-14T04:26:18.027498+00:00",
-      "revisions": 15
+      "latestProbability": 0.66472,
+      "latestRecordedAt": "2026-12-14T10:52:19.311750+00:00",
+      "revisions": 16
     },
     {
       "gameId": "2026_16_CIN_IND",
@@ -5265,8 +5321,8 @@
       "originalRecordedAt": "2026-12-06T21:20:55.430332+00:00",
       "latestPick": "CIN",
       "latestProbability": 0.5796,
-      "latestRecordedAt": "2026-12-14T04:26:18.027498+00:00",
-      "revisions": 15
+      "latestRecordedAt": "2026-12-14T10:52:19.311750+00:00",
+      "revisions": 16
     },
     {
       "gameId": "2026_16_CLE_BAL",
@@ -5277,9 +5333,9 @@
       "originalProbability": 0.58279,
       "originalRecordedAt": "2026-12-06T21:20:55.430332+00:00",
       "latestPick": "BAL",
-      "latestProbability": 0.52087,
-      "latestRecordedAt": "2026-12-14T04:26:18.027498+00:00",
-      "revisions": 15
+      "latestProbability": 0.51705,
+      "latestRecordedAt": "2026-12-14T10:52:19.311750+00:00",
+      "revisions": 16
     },
     {
       "gameId": "2026_16_LAC_MIA",
@@ -5290,9 +5346,9 @@
       "originalProbability": 0.54584,
       "originalRecordedAt": "2026-12-06T21:20:55.430332+00:00",
       "latestPick": "LAC",
-      "latestProbability": 0.51432,
-      "latestRecordedAt": "2026-12-14T04:26:18.027498+00:00",
-      "revisions": 13
+      "latestProbability": 0.51477,
+      "latestRecordedAt": "2026-12-14T10:52:19.311750+00:00",
+      "revisions": 14
     },
     {
       "gameId": "2026_16_NE_NYJ",
@@ -5303,9 +5359,9 @@
       "originalProbability": 0.62303,
       "originalRecordedAt": "2026-12-06T21:20:55.430332+00:00",
       "latestPick": "NE",
-      "latestProbability": 0.62521,
-      "latestRecordedAt": "2026-12-14T04:26:18.027498+00:00",
-      "revisions": 7
+      "latestProbability": 0.6272,
+      "latestRecordedAt": "2026-12-14T10:52:19.311750+00:00",
+      "revisions": 8
     },
     {
       "gameId": "2026_16_TB_ATL",
@@ -5316,9 +5372,9 @@
       "originalProbability": 0.51252,
       "originalRecordedAt": "2026-12-06T21:20:55.430332+00:00",
       "latestPick": "TB",
-      "latestProbability": 0.5169,
-      "latestRecordedAt": "2026-12-14T04:26:18.027498+00:00",
-      "revisions": 1
+      "latestProbability": 0.52184,
+      "latestRecordedAt": "2026-12-14T10:52:19.311750+00:00",
+      "revisions": 2
     },
     {
       "gameId": "2026_16_WAS_MIN",
@@ -5329,9 +5385,9 @@
       "originalProbability": 0.69729,
       "originalRecordedAt": "2026-12-06T21:20:55.430332+00:00",
       "latestPick": "MIN",
-      "latestProbability": 0.7046,
-      "latestRecordedAt": "2026-12-14T04:26:18.027498+00:00",
-      "revisions": 1
+      "latestProbability": 0.70865,
+      "latestRecordedAt": "2026-12-14T10:52:19.311750+00:00",
+      "revisions": 2
     },
     {
       "gameId": "2026_16_TEN_LV",
@@ -5342,9 +5398,9 @@
       "originalProbability": 0.66492,
       "originalRecordedAt": "2026-12-06T21:20:55.430332+00:00",
       "latestPick": "LV",
-      "latestProbability": 0.6394,
-      "latestRecordedAt": "2026-12-14T04:26:18.027498+00:00",
-      "revisions": 1
+      "latestProbability": 0.63412,
+      "latestRecordedAt": "2026-12-14T10:52:19.311750+00:00",
+      "revisions": 2
     },
     {
       "gameId": "2026_16_SF_KC",
@@ -5355,9 +5411,9 @@
       "originalProbability": 0.50039,
       "originalRecordedAt": "2026-12-07T04:21:43.444293+00:00",
       "latestPick": "SF",
-      "latestProbability": 0.5387,
-      "latestRecordedAt": "2026-12-14T04:26:18.027498+00:00",
-      "revisions": 1
+      "latestProbability": 0.54519,
+      "latestRecordedAt": "2026-12-14T10:52:19.311750+00:00",
+      "revisions": 2
     },
     {
       "gameId": "2026_16_JAX_DAL",
@@ -5368,9 +5424,9 @@
       "originalProbability": 0.55793,
       "originalRecordedAt": "2026-12-07T04:21:43.444293+00:00",
       "latestPick": "JAX",
-      "latestProbability": 0.5784,
-      "latestRecordedAt": "2026-12-14T04:26:18.027498+00:00",
-      "revisions": 1
+      "latestProbability": 0.57223,
+      "latestRecordedAt": "2026-12-14T10:52:19.311750+00:00",
+      "revisions": 2
     },
     {
       "gameId": "2026_16_NYG_DET",
@@ -5381,9 +5437,9 @@
       "originalProbability": 0.72575,
       "originalRecordedAt": "2026-12-08T03:00:55.242527+00:00",
       "latestPick": "DET",
-      "latestProbability": 0.7464,
-      "latestRecordedAt": "2026-12-14T04:26:18.027498+00:00",
-      "revisions": 1
+      "latestProbability": 0.75007,
+      "latestRecordedAt": "2026-12-14T10:52:19.311750+00:00",
+      "revisions": 2
     },
     {
       "gameId": "2026_17_BAL_CIN",
@@ -5394,9 +5450,9 @@
       "originalProbability": 0.67079,
       "originalRecordedAt": "2026-12-11T06:38:59.640002+00:00",
       "latestPick": "CIN",
-      "latestProbability": 0.6984,
-      "latestRecordedAt": "2026-12-14T04:26:18.027498+00:00",
-      "revisions": 1
+      "latestProbability": 0.70409,
+      "latestRecordedAt": "2026-12-14T10:52:19.311750+00:00",
+      "revisions": 2
     },
     {
       "gameId": "2026_17_BUF_MIA",
@@ -5407,9 +5463,9 @@
       "originalProbability": 0.7702,
       "originalRecordedAt": "2026-12-14T04:26:18.027498+00:00",
       "latestPick": "BUF",
-      "latestProbability": 0.7702,
-      "latestRecordedAt": "2026-12-14T04:26:18.027498+00:00",
-      "revisions": 1
+      "latestProbability": 0.78274,
+      "latestRecordedAt": "2026-12-14T10:52:19.311750+00:00",
+      "revisions": 2
     },
     {
       "gameId": "2026_17_DEN_NE",
@@ -5420,9 +5476,9 @@
       "originalProbability": 0.5113,
       "originalRecordedAt": "2026-12-14T04:26:18.027498+00:00",
       "latestPick": "DEN",
-      "latestProbability": 0.5113,
-      "latestRecordedAt": "2026-12-14T04:26:18.027498+00:00",
-      "revisions": 1
+      "latestProbability": 0.51892,
+      "latestRecordedAt": "2026-12-14T10:52:19.311750+00:00",
+      "revisions": 2
     },
     {
       "gameId": "2026_17_IND_CLE",
@@ -5434,8 +5490,8 @@
       "originalRecordedAt": "2026-12-14T04:26:18.027498+00:00",
       "latestPick": "CLE",
       "latestProbability": 0.6398,
-      "latestRecordedAt": "2026-12-14T04:26:18.027498+00:00",
-      "revisions": 1
+      "latestRecordedAt": "2026-12-14T10:52:19.311750+00:00",
+      "revisions": 2
     },
     {
       "gameId": "2026_17_KC_LAC",
@@ -5446,9 +5502,9 @@
       "originalProbability": 0.6171,
       "originalRecordedAt": "2026-12-14T04:26:18.027498+00:00",
       "latestPick": "KC",
-      "latestProbability": 0.6171,
-      "latestRecordedAt": "2026-12-14T04:26:18.027498+00:00",
-      "revisions": 1
+      "latestProbability": 0.62414,
+      "latestRecordedAt": "2026-12-14T10:52:19.311750+00:00",
+      "revisions": 2
     },
     {
       "gameId": "2026_17_LA_TB",
@@ -5459,9 +5515,9 @@
       "originalProbability": 0.5538,
       "originalRecordedAt": "2026-12-14T04:26:18.027498+00:00",
       "latestPick": "LA",
-      "latestProbability": 0.5538,
-      "latestRecordedAt": "2026-12-14T04:26:18.027498+00:00",
-      "revisions": 1
+      "latestProbability": 0.55113,
+      "latestRecordedAt": "2026-12-14T10:52:19.311750+00:00",
+      "revisions": 2
     },
     {
       "gameId": "2026_17_MIN_NYJ",
@@ -5472,9 +5528,9 @@
       "originalProbability": 0.6821,
       "originalRecordedAt": "2026-12-14T04:26:18.027498+00:00",
       "latestPick": "MIN",
-      "latestProbability": 0.6821,
-      "latestRecordedAt": "2026-12-14T04:26:18.027498+00:00",
-      "revisions": 1
+      "latestProbability": 0.6826,
+      "latestRecordedAt": "2026-12-14T10:52:19.311750+00:00",
+      "revisions": 2
     },
     {
       "gameId": "2026_17_NO_ATL",
@@ -5582,22 +5638,8 @@
     }
   ],
   "upcomingCount": 48,
-  "awaitingFinal": [
-    {
-      "gameId": "2026_14_BUF_GB",
-      "kickoff": "2026-12-14T01:20:00+00:00",
-      "home": "GB",
-      "away": "BUF",
-      "originalPick": "BUF",
-      "originalProbability": 0.59385,
-      "originalRecordedAt": "2026-11-23T03:48:00.482298+00:00",
-      "latestPick": "BUF",
-      "latestProbability": 0.57168,
-      "latestRecordedAt": "2026-12-13T10:04:39.228314+00:00",
-      "revisions": 42
-    }
-  ],
-  "awaitingFinalCount": 1,
+  "awaitingFinal": [],
+  "awaitingFinalCount": 0,
   "smallSample": false,
   "note": "These are real timestamped forward predictions, NOT historical backtests. Every game counts once, irrespective of saved revisions. Original picks never change. Latest means the last actually recorded pre-kickoff pick, not necessarily a game-day estimate. Only official final scores available in nflverse schedules are graded; tied, unplayed, and unverified matches are excluded. Accuracy is favourite-pick win rate. Brier and log loss measure probability quality, and lower is better. Sample sizes below 30 are preliminary."
 }
