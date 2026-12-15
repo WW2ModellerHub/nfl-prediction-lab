@@ -5113,5 +5113,42 @@
     "baselineHomeProbability": 0.80309,
     "adjustmentActive": false,
     "situationalProbabilityDelta": 0
+  },
+  {
+    "gameId": "2026_17_HOU_GB",
+    "recordedAt": "2026-12-15T10:51:45.194114+00:00",
+    "kickoff": "2027-01-05T01:15:00+00:00",
+    "home": "GB",
+    "away": "HOU",
+    "homeProbability": 0.58688,
+    "predMargin": 2.02,
+    "predTotal": 46.12,
+    "situationalSignals": [
+      "repeat_road"
+    ],
+    "model": "elo-form-v1-overlays-validated-v1.5",
+    "overlayType": "none",
+    "tacticalProbabilityDelta": 0,
+    "playerProbabilityDelta": 0,
+    "qbProbabilityDelta": 0,
+    "qbResearch": {
+      "eligible": false,
+      "features": null,
+      "status": "missing-observations",
+      "reason": "GB: recent pregame QB and sufficient prior dropbacks unavailable; HOU: recent pregame QB and sufficient prior dropbacks unavailable",
+      "source": "Recorded prior starter or dated pregame depth chart, not game-day confirmation"
+    },
+    "qbObserved": {
+      "home": "00-0036264",
+      "away": "00-0039163"
+    },
+    "injuryReportAsOf": null,
+    "qbInjuryProbabilityWeight": 0,
+    "playerFeatures": null,
+    "playerImpactStatus": "informational",
+    "tacticalFeatures": null,
+    "baselineHomeProbability": 0.58688,
+    "adjustmentActive": false,
+    "situationalProbabilityDelta": 0
   }
 ]

@@ -1492,5 +1492,14 @@
     "baselineHomeProbability": 0.317898,
     "model": "joint-xgb-v2-2026-11-09",
     "researchOnly": true
+  },
+  {
+    "gameId": "2026_17_NO_ATL",
+    "kickoff": "2027-01-03T18:00:00+00:00",
+    "recordedAt": "2026-12-15T10:51:45.194114+00:00",
+    "homeProbability": 0.551875,
+    "baselineHomeProbability": 0.601354,
+    "model": "joint-xgb-v2-2026-11-09",
+    "researchOnly": true
   }
 ]
