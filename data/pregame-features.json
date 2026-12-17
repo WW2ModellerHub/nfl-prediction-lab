@@ -8842,6 +8842,62 @@
       },
       "trainingEligible": false,
       "source": "Live pre-kickoff pipeline capture, never a postgame reconstruction"
+    },
+    {
+      "captureVersion": 2,
+      "gameId": "2026_16_HOU_PHI",
+      "season": 2026,
+      "week": 16,
+      "kickoff": "2026-12-25T01:15:00+00:00",
+      "recordedAt": "2026-12-17T03:21:08.155735+00:00",
+      "window": "early",
+      "home": "PHI",
+      "away": "HOU",
+      "baselineHomeProbability": 0.4785,
+      "publishedHomeProbability": 0.46881,
+      "jointVersion": "joint-xgb-v2-2026-11-09",
+      "jointHomeProbability": 0.401384,
+      "jointMissingEvidence": [
+        "Timestamped historical injury archive",
+        "Archived pregame weather (no trained coefficient)"
+      ],
+      "weather": {
+        "status": "forecast",
+        "roof": "outdoors",
+        "stadiumId": "PHI00",
+        "source": "Open-Meteo",
+        "sourceRetrievedAt": "2026-12-17T03:21:08.155735+00:00",
+        "forecastFor": "2026-12-25T01:00:00+00:00",
+        "values": {
+          "temperatureC": 18.3,
+          "precipitationChancePct": 39.0,
+          "windMph": 16.5,
+          "gustMph": 44.1,
+          "snowfallCm": 0.0
+        }
+      },
+      "quarterbacks": {
+        "home": {
+          "id": "00-0039398",
+          "status": "Depth-chart QB (not a confirmed starter)",
+          "priorDropbacks": 171.0,
+          "priorEPA": -0.158
+        },
+        "away": {
+          "id": "00-0039163",
+          "status": "Depth-chart QB (not a confirmed starter)",
+          "priorDropbacks": 307.0,
+          "priorEPA": 0.091
+        }
+      },
+      "injuries": {
+        "status": "unavailable",
+        "asOf": null,
+        "observedFlagCounts": null,
+        "verifiedActiveRoster": false
+      },
+      "trainingEligible": false,
+      "source": "Live pre-kickoff pipeline capture, never a postgame reconstruction"
     }
   ]
 }
