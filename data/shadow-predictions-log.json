@@ -1501,5 +1501,14 @@
     "baselineHomeProbability": 0.601354,
     "model": "joint-xgb-v2-2026-11-09",
     "researchOnly": true
+  },
+  {
+    "gameId": "2026_17_NYG_DAL",
+    "kickoff": "2027-01-03T18:00:00+00:00",
+    "recordedAt": "2026-12-18T02:30:20.568523+00:00",
+    "homeProbability": 0.606619,
+    "baselineHomeProbability": 0.571954,
+    "model": "joint-xgb-v2-2026-11-09",
+    "researchOnly": true
   }
 ]
