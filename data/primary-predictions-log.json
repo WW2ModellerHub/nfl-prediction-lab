@@ -2113,5 +2113,35 @@
     "eligibleForBetting": false,
     "evidenceLevel": "review",
     "note": "First genuinely published provisional pick, not reconstructed"
+  },
+  {
+    "gameId": "2026_15_MIA_GB",
+    "home": "GB",
+    "away": "MIA",
+    "kickoff": "2026-12-20T18:00:00+00:00",
+    "recordedAt": "2026-12-19T22:14:28.967980+00:00",
+    "modelVersion": "primary-provisional-v2+joint-xgb-v2-2026-11-09",
+    "kind": "first-versioned-primary",
+    "homeProbability": 0.814068,
+    "originalHomeProbability": 0.7625,
+    "researchOnly": true,
+    "eligibleForBetting": false,
+    "evidenceLevel": "hold",
+    "note": "First genuinely published provisional pick, not reconstructed"
+  },
+  {
+    "gameId": "2026_17_PIT_TEN",
+    "home": "TEN",
+    "away": "PIT",
+    "kickoff": "2027-01-03T18:00:00+00:00",
+    "recordedAt": "2026-12-19T22:14:28.967980+00:00",
+    "modelVersion": "primary-provisional-v2+joint-xgb-v2-2026-11-09",
+    "kind": "first-versioned-primary",
+    "homeProbability": 0.314198,
+    "originalHomeProbability": 0.3177,
+    "researchOnly": true,
+    "eligibleForBetting": false,
+    "evidenceLevel": "review",
+    "note": "First genuinely published provisional pick, not reconstructed"
   }
 ]

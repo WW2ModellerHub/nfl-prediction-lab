@@ -1510,5 +1510,14 @@
     "baselineHomeProbability": 0.571954,
     "model": "joint-xgb-v2-2026-11-09",
     "researchOnly": true
+  },
+  {
+    "gameId": "2026_17_PIT_TEN",
+    "kickoff": "2027-01-03T18:00:00+00:00",
+    "recordedAt": "2026-12-19T22:14:28.967980+00:00",
+    "homeProbability": 0.314198,
+    "baselineHomeProbability": 0.317693,
+    "model": "joint-xgb-v2-2026-11-09",
+    "researchOnly": true
   }
 ]
