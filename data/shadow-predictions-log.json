@@ -1528,5 +1528,104 @@
     "baselineHomeProbability": 0.388357,
     "model": "joint-xgb-v2-2026-11-09",
     "researchOnly": true
+  },
+  {
+    "gameId": "2026_17_WAS_JAX",
+    "kickoff": "2027-01-03T18:00:00+00:00",
+    "recordedAt": "2026-12-20T22:30:03.116890+00:00",
+    "homeProbability": 0.773331,
+    "baselineHomeProbability": 0.719244,
+    "model": "joint-xgb-v2-2026-11-09",
+    "researchOnly": true
+  },
+  {
+    "gameId": "2026_17_LV_ARI",
+    "kickoff": "2027-01-03T21:05:00+00:00",
+    "recordedAt": "2026-12-20T22:30:03.116890+00:00",
+    "homeProbability": 0.506343,
+    "baselineHomeProbability": 0.561518,
+    "model": "joint-xgb-v2-2026-11-09",
+    "researchOnly": true
+  },
+  {
+    "gameId": "2026_17_DET_CHI",
+    "kickoff": "2027-01-03T21:25:00+00:00",
+    "recordedAt": "2026-12-20T22:30:03.116890+00:00",
+    "homeProbability": 0.52213,
+    "baselineHomeProbability": 0.574052,
+    "model": "joint-xgb-v2-2026-11-09",
+    "researchOnly": true
+  },
+  {
+    "gameId": "2026_17_PHI_SF",
+    "kickoff": "2027-01-04T01:20:00+00:00",
+    "recordedAt": "2026-12-20T22:30:03.116890+00:00",
+    "homeProbability": 0.856207,
+    "baselineHomeProbability": 0.813561,
+    "model": "joint-xgb-v2-2026-11-09",
+    "researchOnly": true
+  },
+  {
+    "gameId": "2026_17_HOU_GB",
+    "kickoff": "2027-01-05T01:15:00+00:00",
+    "recordedAt": "2026-12-20T22:30:03.116890+00:00",
+    "homeProbability": 0.638893,
+    "baselineHomeProbability": 0.619705,
+    "model": "joint-xgb-v2-2026-11-09",
+    "researchOnly": true
+  },
+  {
+    "gameId": "2026_18_ATL_CAR",
+    "kickoff": "2027-01-10T18:00:00+00:00",
+    "recordedAt": "2026-12-20T22:30:03.116890+00:00",
+    "homeProbability": 0.74453,
+    "baselineHomeProbability": 0.682336,
+    "model": "joint-xgb-v2-2026-11-09",
+    "researchOnly": true
+  },
+  {
+    "gameId": "2026_18_CHI_MIN",
+    "kickoff": "2027-01-10T18:00:00+00:00",
+    "recordedAt": "2026-12-20T22:30:03.116890+00:00",
+    "homeProbability": 0.520533,
+    "baselineHomeProbability": 0.559554,
+    "model": "joint-xgb-v2-2026-11-09",
+    "researchOnly": true
+  },
+  {
+    "gameId": "2026_18_CLE_CIN",
+    "kickoff": "2027-01-10T18:00:00+00:00",
+    "recordedAt": "2026-12-20T22:30:03.116890+00:00",
+    "homeProbability": 0.637813,
+    "baselineHomeProbability": 0.638853,
+    "model": "joint-xgb-v2-2026-11-09",
+    "researchOnly": true
+  },
+  {
+    "gameId": "2026_18_DAL_WAS",
+    "kickoff": "2027-01-10T18:00:00+00:00",
+    "recordedAt": "2026-12-20T22:30:03.116890+00:00",
+    "homeProbability": 0.563229,
+    "baselineHomeProbability": 0.595665,
+    "model": "joint-xgb-v2-2026-11-09",
+    "researchOnly": true
+  },
+  {
+    "gameId": "2026_18_DET_GB",
+    "kickoff": "2027-01-10T18:00:00+00:00",
+    "recordedAt": "2026-12-20T22:30:03.116890+00:00",
+    "homeProbability": 0.419538,
+    "baselineHomeProbability": 0.489624,
+    "model": "joint-xgb-v2-2026-11-09",
+    "researchOnly": true
+  },
+  {
+    "gameId": "2026_18_JAX_IND",
+    "kickoff": "2027-01-10T18:00:00+00:00",
+    "recordedAt": "2026-12-20T22:30:03.116890+00:00",
+    "homeProbability": 0.311064,
+    "baselineHomeProbability": 0.346634,
+    "model": "joint-xgb-v2-2026-11-09",
+    "researchOnly": true
   }
 ]
