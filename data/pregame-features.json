@@ -9798,6 +9798,62 @@
       },
       "trainingEligible": false,
       "source": "Live pre-kickoff pipeline capture, never a postgame reconstruction"
+    },
+    {
+      "captureVersion": 2,
+      "gameId": "2026_16_JAX_DAL",
+      "season": 2026,
+      "week": 16,
+      "kickoff": "2026-12-28T01:20:00+00:00",
+      "recordedAt": "2026-12-20T02:00:46.727713+00:00",
+      "window": "early",
+      "home": "DAL",
+      "away": "JAX",
+      "baselineHomeProbability": 0.4033,
+      "publishedHomeProbability": 0.40939,
+      "jointVersion": "joint-xgb-v2-2026-11-09",
+      "jointHomeProbability": 0.410614,
+      "jointMissingEvidence": [
+        "Timestamped historical injury archive",
+        "Archived pregame weather (no trained coefficient)"
+      ],
+      "weather": {
+        "status": "roof-unconfirmed",
+        "roof": "unknown",
+        "stadiumId": "DAL00",
+        "source": "Open-Meteo",
+        "sourceRetrievedAt": "2026-12-20T02:00:46.727713+00:00",
+        "forecastFor": "2026-12-28T01:00:00+00:00",
+        "values": {
+          "temperatureC": 15.4,
+          "precipitationChancePct": 0.0,
+          "windMph": 8.2,
+          "gustMph": 22.1,
+          "snowfallCm": 0.0
+        }
+      },
+      "quarterbacks": {
+        "home": {
+          "id": "00-0033077",
+          "status": "Depth-chart QB (not a confirmed starter)",
+          "priorDropbacks": 297.0,
+          "priorEPA": 0.172
+        },
+        "away": {
+          "id": "00-0036971",
+          "status": "Depth-chart QB (not a confirmed starter)",
+          "priorDropbacks": 270.0,
+          "priorEPA": 0.004
+        }
+      },
+      "injuries": {
+        "status": "unavailable",
+        "asOf": null,
+        "observedFlagCounts": null,
+        "verifiedActiveRoster": false
+      },
+      "trainingEligible": false,
+      "source": "Live pre-kickoff pipeline capture, never a postgame reconstruction"
     }
   ]
 }

@@ -2143,5 +2143,20 @@
     "eligibleForBetting": false,
     "evidenceLevel": "review",
     "note": "First genuinely published provisional pick, not reconstructed"
+  },
+  {
+    "gameId": "2026_17_SEA_CAR",
+    "home": "CAR",
+    "away": "SEA",
+    "kickoff": "2027-01-03T18:00:00+00:00",
+    "recordedAt": "2026-12-20T02:00:46.727713+00:00",
+    "modelVersion": "primary-provisional-v2+joint-xgb-v2-2026-11-09",
+    "kind": "first-versioned-primary",
+    "homeProbability": 0.389779,
+    "originalHomeProbability": 0.38814,
+    "researchOnly": true,
+    "eligibleForBetting": false,
+    "evidenceLevel": "review",
+    "note": "First genuinely published provisional pick, not reconstructed"
   }
 ]
