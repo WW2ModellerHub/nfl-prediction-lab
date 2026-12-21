@@ -1627,5 +1627,14 @@
     "baselineHomeProbability": 0.346634,
     "model": "joint-xgb-v2-2026-11-09",
     "researchOnly": true
+  },
+  {
+    "gameId": "2026_18_LAC_DEN",
+    "kickoff": "2027-01-10T18:00:00+00:00",
+    "recordedAt": "2026-12-21T02:20:58.649817+00:00",
+    "homeProbability": 0.846648,
+    "baselineHomeProbability": 0.790708,
+    "model": "joint-xgb-v2-2026-11-09",
+    "researchOnly": true
   }
 ]
