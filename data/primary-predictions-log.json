@@ -2353,5 +2353,20 @@
     "eligibleForBetting": false,
     "evidenceLevel": "review",
     "note": "First genuinely published provisional pick, not reconstructed"
+  },
+  {
+    "gameId": "2026_18_LV_KC",
+    "home": "KC",
+    "away": "LV",
+    "kickoff": "2027-01-10T18:00:00+00:00",
+    "recordedAt": "2026-12-22T15:07:18.301295+00:00",
+    "modelVersion": "primary-provisional-v2+joint-xgb-v2-2026-11-09",
+    "kind": "first-versioned-primary",
+    "homeProbability": 0.770743,
+    "originalHomeProbability": 0.76823,
+    "researchOnly": true,
+    "eligibleForBetting": false,
+    "evidenceLevel": "review",
+    "note": "First genuinely published provisional pick, not reconstructed"
   }
 ]
