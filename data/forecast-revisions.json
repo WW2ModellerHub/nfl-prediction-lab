@@ -496422,5 +496422,2658 @@
       "home": "unavailable",
       "away": "unavailable"
     }
+  },
+  {
+    "gameId": "2026_16_HOU_PHI",
+    "kickoff": "2026-12-25T01:15:00+00:00",
+    "recordedAt": "2026-12-23T19:38:04.712204+00:00",
+    "kind": "refresh",
+    "origin": "automated-verified-source-refresh",
+    "home": "PHI",
+    "away": "HOU",
+    "homeProbability": 0.4854,
+    "baselineHomeProbability": 0.4854,
+    "predHome": 21.2,
+    "predAway": 22.2,
+    "predMargin": -1.0,
+    "predTotal": 43.3,
+    "model": "Elo + form (research overlays OFF)",
+    "overlayType": "none",
+    "personnelStatus": "no-qualifying-evidence",
+    "personnelHomeDelta": 0.0,
+    "personnelMarginDelta": 0,
+    "personnelEvidence": [],
+    "prePersonnelProbability": null,
+    "provisionalPlayerApplied": false,
+    "personnelSourceMode": "fresh",
+    "personnelSourceObservedAt": "2026-12-23T19:38:04.712204+00:00",
+    "playerEffectDeltas": {
+      "qb-statistical": 0.0,
+      "qb-replacement": 0.0,
+      "other-injuries": 0.0
+    },
+    "personnelWarnings": [
+      "PHI: Darius Cooper questionable — NOT included as OUT",
+      "PHI: Eli Stowers questionable — NOT included as OUT",
+      "PHI: Will Shipley questionable — NOT included as OUT",
+      "PHI: Saquon Barkley questionable — NOT included as OUT",
+      "PHI: Kelee Ringo questionable — NOT included as OUT",
+      "PHI: Riq Woolen questionable — NOT included as OUT"
+    ],
+    "mediaRetrievedAt": "2026-12-23T19:38:04.712204+00:00",
+    "qbNames": {
+      "home": "Joe Milton III",
+      "away": "C.J. Stroud"
+    },
+    "provisionalPlayerRules": true,
+    "appliedLayerDeltas": {
+      "elo": -0.0027525,
+      "form": -0.0118475
+    },
+    "layerExplanationStatus": "model-derived",
+    "verificationLevel": "hold",
+    "verificationAt": "2026-12-23T19:38:04.712204+00:00",
+    "verificationIssues": [
+      "PHI: nflverse and ESPN projected starting QBs disagree",
+      "PHI: Sleeper depth chart lists Tanner McKee as QB1, other charts project Joe Milton III",
+      "PHI: Sleeper lists projected QB Joe Milton III as DOUBTFUL",
+      "PHI: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
+      "HOU: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
+    ],
+    "reportMirrorStatus": "unavailable",
+    "reportTimestampBasis": {
+      "home": "unavailable",
+      "away": "unavailable"
+    }
+  },
+  {
+    "gameId": "2026_16_GB_CHI",
+    "kickoff": "2026-12-25T18:00:00+00:00",
+    "recordedAt": "2026-12-23T19:38:04.712204+00:00",
+    "kind": "refresh",
+    "origin": "automated-verified-source-refresh",
+    "home": "CHI",
+    "away": "GB",
+    "homeProbability": 0.64997,
+    "baselineHomeProbability": 0.6527,
+    "predHome": 25.9,
+    "predAway": 22.4,
+    "predMargin": 3.59,
+    "predTotal": 48.4,
+    "model": "Elo + form (research overlays OFF) + provisional QB/replacement and injury context",
+    "overlayType": "none",
+    "personnelStatus": "statistical QB — PROVISIONAL",
+    "personnelHomeDelta": -0.00273,
+    "personnelMarginDelta": -0.109,
+    "personnelEvidence": [
+      {
+        "team": "CHI vs GB",
+        "side": "both",
+        "kind": "qb-efficiency",
+        "player": "Historical QB matchup",
+        "status": "Pregame EPA / sack / starter-change features",
+        "pointsAgainstTeam": 0.109,
+        "evidence": "Earlier completed-season statistical QB calibration only",
+        "assumption": "Provisional research effect (not certified starter or prospectively validated)"
+      }
+    ],
+    "prePersonnelProbability": 0.6527,
+    "provisionalPlayerApplied": true,
+    "personnelSourceMode": "fresh",
+    "personnelSourceObservedAt": "2026-12-23T19:38:04.712204+00:00",
+    "playerEffectDeltas": {
+      "qb-statistical": -0.00273,
+      "qb-replacement": 0.0,
+      "other-injuries": 0.0
+    },
+    "personnelWarnings": [
+      "CHI: Colston Loveland questionable — NOT included as OUT",
+      "CHI: Cam Lewis questionable — NOT included as OUT",
+      "CHI: Jonah Jackson questionable — NOT included as OUT",
+      "CHI: Buddy Johnson questionable — NOT included as OUT",
+      "CHI: Austin Booker questionable — NOT included as OUT",
+      "CHI: Clark Phillips III questionable — NOT included as OUT"
+    ],
+    "mediaRetrievedAt": "2026-12-23T19:38:04.712204+00:00",
+    "qbNames": {
+      "home": "Caleb Williams",
+      "away": "Jordan Love"
+    },
+    "provisionalPlayerRules": true,
+    "appliedLayerDeltas": {
+      "elo": 0.1103939,
+      "form": 0.0423061,
+      "qb-statistical": -0.00273
+    },
+    "layerExplanationStatus": "provisional",
+    "verificationLevel": "review",
+    "verificationAt": "2026-12-23T19:38:04.712204+00:00",
+    "verificationIssues": [
+      "CHI: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
+      "GB: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
+    ],
+    "reportMirrorStatus": "unavailable",
+    "reportTimestampBasis": {
+      "home": "unavailable",
+      "away": "unavailable"
+    }
+  },
+  {
+    "gameId": "2026_16_BUF_DEN",
+    "kickoff": "2026-12-25T21:30:00+00:00",
+    "recordedAt": "2026-12-23T19:38:04.712204+00:00",
+    "kind": "refresh",
+    "origin": "automated-verified-source-refresh",
+    "home": "DEN",
+    "away": "BUF",
+    "homeProbability": 0.50855,
+    "baselineHomeProbability": 0.5108,
+    "predHome": 24.7,
+    "predAway": 23.8,
+    "predMargin": 0.82,
+    "predTotal": 48.6,
+    "model": "Elo + form (research overlays OFF) + provisional QB/replacement and injury context",
+    "overlayType": "none",
+    "personnelStatus": "statistical QB — PROVISIONAL",
+    "personnelHomeDelta": -0.00225,
+    "personnelMarginDelta": -0.082,
+    "personnelEvidence": [
+      {
+        "team": "DEN vs BUF",
+        "side": "both",
+        "kind": "qb-efficiency",
+        "player": "Historical QB matchup",
+        "status": "Pregame EPA / sack / starter-change features",
+        "pointsAgainstTeam": 0.082,
+        "evidence": "Earlier completed-season statistical QB calibration only",
+        "assumption": "Provisional research effect (not certified starter or prospectively validated)"
+      }
+    ],
+    "prePersonnelProbability": 0.5108,
+    "provisionalPlayerApplied": true,
+    "personnelSourceMode": "fresh",
+    "personnelSourceObservedAt": "2026-12-23T19:38:04.712204+00:00",
+    "playerEffectDeltas": {
+      "qb-statistical": -0.00225,
+      "qb-replacement": 0.0,
+      "other-injuries": 0.0
+    },
+    "personnelWarnings": [
+      "DEN: Mike McGlinchey questionable — NOT included as OUT",
+      "DEN: Eyioma Uwazurike questionable — NOT included as OUT",
+      "DEN: JL Skinner questionable — NOT included as OUT",
+      "DEN: Jonathon Cooper questionable — NOT included as OUT",
+      "DEN: Alex Singleton questionable — NOT included as OUT",
+      "BUF: Greg Rousseau questionable — NOT included as OUT"
+    ],
+    "mediaRetrievedAt": "2026-12-23T19:38:04.712204+00:00",
+    "qbNames": {
+      "home": "Bo Nix",
+      "away": "Josh Allen"
+    },
+    "provisionalPlayerRules": true,
+    "appliedLayerDeltas": {
+      "elo": 0.0008747,
+      "form": 0.0099253,
+      "qb-statistical": -0.00225
+    },
+    "layerExplanationStatus": "provisional",
+    "verificationLevel": "review",
+    "verificationAt": "2026-12-23T19:38:04.712204+00:00",
+    "verificationIssues": [
+      "DEN: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
+      "BUF: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
+    ],
+    "reportMirrorStatus": "unavailable",
+    "reportTimestampBasis": {
+      "home": "unavailable",
+      "away": "unavailable"
+    }
+  },
+  {
+    "gameId": "2026_16_LA_SEA",
+    "kickoff": "2026-12-26T01:15:00+00:00",
+    "recordedAt": "2026-12-23T19:38:04.712204+00:00",
+    "kind": "refresh",
+    "origin": "automated-verified-source-refresh",
+    "home": "SEA",
+    "away": "LA",
+    "homeProbability": 0.6456,
+    "baselineHomeProbability": 0.6417,
+    "predHome": 23.4,
+    "predAway": 18.7,
+    "predMargin": 4.56,
+    "predTotal": 42.1,
+    "model": "Elo + form (research overlays OFF) + provisional QB/replacement and injury context",
+    "overlayType": "none",
+    "personnelStatus": "statistical QB — PROVISIONAL",
+    "personnelHomeDelta": 0.0039,
+    "personnelMarginDelta": 0.155,
+    "personnelEvidence": [
+      {
+        "team": "SEA vs LA",
+        "side": "both",
+        "kind": "qb-efficiency",
+        "player": "Historical QB matchup",
+        "status": "Pregame EPA / sack / starter-change features",
+        "pointsAgainstTeam": -0.155,
+        "evidence": "Earlier completed-season statistical QB calibration only",
+        "assumption": "Provisional research effect (not certified starter or prospectively validated)"
+      }
+    ],
+    "prePersonnelProbability": 0.6417,
+    "provisionalPlayerApplied": true,
+    "personnelSourceMode": "fresh",
+    "personnelSourceObservedAt": "2026-12-23T19:38:04.712204+00:00",
+    "playerEffectDeltas": {
+      "qb-statistical": 0.0039,
+      "qb-replacement": 0.0,
+      "other-injuries": 0.0
+    },
+    "personnelWarnings": [
+      "SEA: Zach Charbonnet questionable — NOT included as OUT",
+      "SEA: Quenton Nelson questionable — NOT included as OUT",
+      "SEA: Josh Jobe questionable — NOT included as OUT",
+      "LA: Byron Young questionable — NOT included as OUT",
+      "LA: Myles Garrett questionable — NOT included as OUT",
+      "LA: Josh Wallace questionable — NOT included as OUT"
+    ],
+    "mediaRetrievedAt": "2026-12-23T19:38:04.712204+00:00",
+    "qbNames": {
+      "home": "Sam Darnold",
+      "away": "Matthew Stafford"
+    },
+    "provisionalPlayerRules": true,
+    "appliedLayerDeltas": {
+      "elo": 0.0914759,
+      "form": 0.0502241,
+      "qb-statistical": 0.0039
+    },
+    "layerExplanationStatus": "provisional",
+    "verificationLevel": "review",
+    "verificationAt": "2026-12-23T19:38:04.712204+00:00",
+    "verificationIssues": [
+      "SEA: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
+      "LA: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
+    ],
+    "reportMirrorStatus": "unavailable",
+    "reportTimestampBasis": {
+      "home": "unavailable",
+      "away": "unavailable"
+    }
+  },
+  {
+    "gameId": "2026_16_CIN_IND",
+    "kickoff": "2026-12-26T21:30:00+00:00",
+    "recordedAt": "2026-12-23T19:38:04.712204+00:00",
+    "kind": "refresh",
+    "origin": "automated-verified-source-refresh",
+    "home": "IND",
+    "away": "CIN",
+    "homeProbability": 0.42788,
+    "baselineHomeProbability": 0.4347,
+    "predHome": 22.3,
+    "predAway": 22.8,
+    "predMargin": -0.55,
+    "predTotal": 45.0,
+    "model": "Elo + form (research overlays OFF) + provisional QB/replacement and injury context",
+    "overlayType": "none",
+    "personnelStatus": "statistical QB — PROVISIONAL",
+    "personnelHomeDelta": -0.00682,
+    "personnelMarginDelta": -0.253,
+    "personnelEvidence": [
+      {
+        "team": "IND vs CIN",
+        "side": "both",
+        "kind": "qb-efficiency",
+        "player": "Historical QB matchup",
+        "status": "Pregame EPA / sack / starter-change features",
+        "pointsAgainstTeam": 0.253,
+        "evidence": "Earlier completed-season statistical QB calibration only",
+        "assumption": "Provisional research effect (not certified starter or prospectively validated)"
+      }
+    ],
+    "prePersonnelProbability": 0.4347,
+    "provisionalPlayerApplied": true,
+    "personnelSourceMode": "fresh",
+    "personnelSourceObservedAt": "2026-12-23T19:38:04.712204+00:00",
+    "playerEffectDeltas": {
+      "qb-statistical": -0.00682,
+      "qb-replacement": 0.0,
+      "other-injuries": 0.0
+    },
+    "personnelWarnings": [
+      "IND: Drew Ogletree questionable — NOT included as OUT",
+      "IND: Arden Key questionable — NOT included as OUT",
+      "IND: Micheal Clemons questionable — NOT included as OUT",
+      "IND: Justin Walley questionable — NOT included as OUT",
+      "CIN: Joe Burrow questionable — NOT included as OUT",
+      "CIN: Chase Brown questionable — NOT included as OUT"
+    ],
+    "mediaRetrievedAt": "2026-12-23T19:38:04.712204+00:00",
+    "qbNames": {
+      "home": "Anthony Richardson Sr.",
+      "away": "Joe Burrow"
+    },
+    "provisionalPlayerRules": true,
+    "appliedLayerDeltas": {
+      "elo": -0.0617753,
+      "form": -0.0035247,
+      "qb-statistical": -0.00682
+    },
+    "layerExplanationStatus": "provisional",
+    "verificationLevel": "review",
+    "verificationAt": "2026-12-23T19:38:04.712204+00:00",
+    "verificationIssues": [
+      "IND: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
+      "CIN: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
+    ],
+    "reportMirrorStatus": "unavailable",
+    "reportTimestampBasis": {
+      "home": "unavailable",
+      "away": "unavailable"
+    }
+  },
+  {
+    "gameId": "2026_16_WAS_MIN",
+    "kickoff": "2026-12-27T01:00:00+00:00",
+    "recordedAt": "2026-12-23T19:38:04.712204+00:00",
+    "kind": "refresh",
+    "origin": "automated-verified-source-refresh",
+    "home": "MIN",
+    "away": "WAS",
+    "homeProbability": 0.70325,
+    "baselineHomeProbability": 0.7019,
+    "predHome": 23.1,
+    "predAway": 18.4,
+    "predMargin": 4.76,
+    "predTotal": 41.5,
+    "model": "Elo + form (research overlays OFF) + provisional QB/replacement and injury context",
+    "overlayType": "none",
+    "personnelStatus": "statistical QB — PROVISIONAL",
+    "personnelHomeDelta": 0.00135,
+    "personnelMarginDelta": 0.059,
+    "personnelEvidence": [
+      {
+        "team": "MIN vs WAS",
+        "side": "both",
+        "kind": "qb-efficiency",
+        "player": "Historical QB matchup",
+        "status": "Pregame EPA / sack / starter-change features",
+        "pointsAgainstTeam": -0.059,
+        "evidence": "Earlier completed-season statistical QB calibration only",
+        "assumption": "Provisional research effect (not certified starter or prospectively validated)"
+      }
+    ],
+    "prePersonnelProbability": 0.7019,
+    "provisionalPlayerApplied": true,
+    "personnelSourceMode": "fresh",
+    "personnelSourceObservedAt": "2026-12-23T19:38:04.712204+00:00",
+    "playerEffectDeltas": {
+      "qb-statistical": 0.00135,
+      "qb-replacement": 0.0,
+      "other-injuries": 0.0
+    },
+    "personnelWarnings": [
+      "MIN: Carson Wentz questionable — NOT included as OUT",
+      "MIN: Chaz Chambliss questionable — NOT included as OUT",
+      "MIN: Aaron Jones Sr. questionable — NOT included as OUT",
+      "MIN: T.J. Hockenson questionable — NOT included as OUT",
+      "MIN: James Pierre questionable — NOT included as OUT",
+      "WAS: Deatrich Wise Jr. questionable — NOT included as OUT"
+    ],
+    "mediaRetrievedAt": "2026-12-23T19:38:04.712204+00:00",
+    "qbNames": {
+      "home": "Kirk Cousins",
+      "away": "Jayden Daniels"
+    },
+    "provisionalPlayerRules": true,
+    "appliedLayerDeltas": {
+      "elo": 0.1490349,
+      "form": 0.0528651,
+      "qb-statistical": 0.00135
+    },
+    "layerExplanationStatus": "provisional",
+    "verificationLevel": "review",
+    "verificationAt": "2026-12-23T19:38:04.712204+00:00",
+    "verificationIssues": [
+      "MIN: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
+      "WAS: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
+    ],
+    "reportMirrorStatus": "unavailable",
+    "reportTimestampBasis": {
+      "home": "unavailable",
+      "away": "unavailable"
+    }
+  },
+  {
+    "gameId": "2026_16_ARI_NO",
+    "kickoff": "2026-12-27T18:00:00+00:00",
+    "recordedAt": "2026-12-23T19:38:04.712204+00:00",
+    "kind": "refresh",
+    "origin": "automated-verified-source-refresh",
+    "home": "NO",
+    "away": "ARI",
+    "homeProbability": 0.6277,
+    "baselineHomeProbability": 0.6277,
+    "predHome": 26.7,
+    "predAway": 22.2,
+    "predMargin": 4.5,
+    "predTotal": 48.9,
+    "model": "Elo + form (research overlays OFF)",
+    "overlayType": "none",
+    "personnelStatus": "QB replacement scenario only",
+    "personnelHomeDelta": 0.0,
+    "personnelMarginDelta": 0,
+    "personnelEvidence": [],
+    "prePersonnelProbability": null,
+    "provisionalPlayerApplied": false,
+    "personnelSourceMode": "fresh",
+    "personnelSourceObservedAt": "2026-12-23T19:38:04.712204+00:00",
+    "playerEffectDeltas": {
+      "qb-statistical": 0.0,
+      "qb-replacement": 0.0,
+      "other-injuries": 0.0
+    },
+    "personnelWarnings": [
+      "NO: Martin Emerson Jr. questionable — NOT included as OUT",
+      "NO: Pete Werner questionable — NOT included as OUT",
+      "NO: Kaden Elliss questionable — NOT included as OUT",
+      "ARI: changed QB projection, but direction unverified — no automatic penalty",
+      "ARI: Wydett Williams Jr. questionable — NOT included as OUT",
+      "ARI: Kedon Slovis questionable — NOT included as OUT"
+    ],
+    "mediaRetrievedAt": "2026-12-23T19:38:04.712204+00:00",
+    "qbNames": {
+      "home": "Tyler Shough",
+      "away": "Carson Beck"
+    },
+    "provisionalPlayerRules": true,
+    "appliedLayerDeltas": {
+      "elo": 0.0765411,
+      "form": 0.0511589
+    },
+    "layerExplanationStatus": "model-derived",
+    "verificationLevel": "review",
+    "verificationAt": "2026-12-23T19:38:04.712204+00:00",
+    "verificationIssues": [
+      "NO: Sleeper depth chart lists Spencer Rattler as QB1, other charts project Tyler Shough",
+      "NO: Sleeper lists projected QB Tyler Shough as OUT",
+      "NO: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
+      "ARI: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
+    ],
+    "reportMirrorStatus": "unavailable",
+    "reportTimestampBasis": {
+      "home": "unavailable",
+      "away": "unavailable"
+    }
+  },
+  {
+    "gameId": "2026_16_CAR_PIT",
+    "kickoff": "2026-12-27T18:00:00+00:00",
+    "recordedAt": "2026-12-23T19:38:04.712204+00:00",
+    "kind": "refresh",
+    "origin": "automated-verified-source-refresh",
+    "home": "PIT",
+    "away": "CAR",
+    "homeProbability": 0.6105,
+    "baselineHomeProbability": 0.6105,
+    "predHome": 24.1,
+    "predAway": 22.2,
+    "predMargin": 1.9,
+    "predTotal": 46.2,
+    "model": "Elo + form (research overlays OFF)",
+    "overlayType": "none",
+    "personnelStatus": "no-qualifying-evidence",
+    "personnelHomeDelta": 0.0,
+    "personnelMarginDelta": 0,
+    "personnelEvidence": [],
+    "prePersonnelProbability": null,
+    "provisionalPlayerApplied": false,
+    "personnelSourceMode": "fresh",
+    "personnelSourceObservedAt": "2026-12-23T19:38:04.712204+00:00",
+    "playerEffectDeltas": {
+      "qb-statistical": 0.0,
+      "qb-replacement": 0.0,
+      "other-injuries": 0.0
+    },
+    "personnelWarnings": [
+      "PIT: Chris Boswell questionable — NOT included as OUT",
+      "PIT: Jack Sawyer questionable — NOT included as OUT",
+      "PIT: Sean Murphy-Bunting questionable — NOT included as OUT",
+      "PIT: Keeanu Benton questionable — NOT included as OUT",
+      "CAR: Darren Waller questionable — NOT included as OUT",
+      "CAR: Patrick Jones II questionable — NOT included as OUT"
+    ],
+    "mediaRetrievedAt": "2026-12-23T19:38:04.712204+00:00",
+    "qbNames": {
+      "home": "Mason Rudolph",
+      "away": "Bryce Young"
+    },
+    "provisionalPlayerRules": true,
+    "appliedLayerDeltas": {
+      "elo": 0.088501,
+      "form": 0.021999
+    },
+    "layerExplanationStatus": "model-derived",
+    "verificationLevel": "hold",
+    "verificationAt": "2026-12-23T19:38:04.712204+00:00",
+    "verificationIssues": [
+      "PIT: nflverse and ESPN projected starting QBs disagree",
+      "PIT: Sleeper depth chart lists Will Howard as QB1, other charts project Mason Rudolph",
+      "PIT: Sleeper lists projected QB Mason Rudolph as OUT",
+      "PIT: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
+      "CAR: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
+    ],
+    "reportMirrorStatus": "unavailable",
+    "reportTimestampBasis": {
+      "home": "unavailable",
+      "away": "unavailable"
+    }
+  },
+  {
+    "gameId": "2026_16_CLE_BAL",
+    "kickoff": "2026-12-27T18:00:00+00:00",
+    "recordedAt": "2026-12-23T19:38:04.712204+00:00",
+    "kind": "refresh",
+    "origin": "automated-verified-source-refresh",
+    "home": "BAL",
+    "away": "CLE",
+    "homeProbability": 0.54345,
+    "baselineHomeProbability": 0.5484,
+    "predHome": 21.7,
+    "predAway": 21.2,
+    "predMargin": 0.52,
+    "predTotal": 43.0,
+    "model": "Elo + form (research overlays OFF) + provisional QB/replacement and injury context",
+    "overlayType": "none",
+    "personnelStatus": "statistical QB — PROVISIONAL",
+    "personnelHomeDelta": -0.00495,
+    "personnelMarginDelta": -0.181,
+    "personnelEvidence": [
+      {
+        "team": "BAL vs CLE",
+        "side": "both",
+        "kind": "qb-efficiency",
+        "player": "Historical QB matchup",
+        "status": "Pregame EPA / sack / starter-change features",
+        "pointsAgainstTeam": 0.181,
+        "evidence": "Earlier completed-season statistical QB calibration only",
+        "assumption": "Provisional research effect (not certified starter or prospectively validated)"
+      }
+    ],
+    "prePersonnelProbability": 0.5484,
+    "provisionalPlayerApplied": true,
+    "personnelSourceMode": "fresh",
+    "personnelSourceObservedAt": "2026-12-23T19:38:04.712204+00:00",
+    "playerEffectDeltas": {
+      "qb-statistical": -0.00495,
+      "qb-replacement": 0.0,
+      "other-injuries": 0.0
+    },
+    "personnelWarnings": [
+      "BAL: Keyon Martin questionable — NOT included as OUT",
+      "BAL: Nate Wiggins questionable — NOT included as OUT",
+      "BAL: Roger Rosengarten questionable — NOT included as OUT",
+      "CLE: Quinshon Judkins questionable — NOT included as OUT",
+      "CLE: Mike Hall Jr. questionable — NOT included as OUT",
+      "CLE: Tytus Howard questionable — NOT included as OUT"
+    ],
+    "mediaRetrievedAt": "2026-12-23T19:38:04.712204+00:00",
+    "qbNames": {
+      "home": "Jacoby Brissett",
+      "away": "Shedeur Sanders"
+    },
+    "provisionalPlayerRules": true,
+    "appliedLayerDeltas": {
+      "elo": 0.0402809,
+      "form": 0.0081191,
+      "qb-statistical": -0.00495
+    },
+    "layerExplanationStatus": "provisional",
+    "verificationLevel": "review",
+    "verificationAt": "2026-12-23T19:38:04.712204+00:00",
+    "verificationIssues": [
+      "BAL: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
+      "CLE: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
+    ],
+    "reportMirrorStatus": "unavailable",
+    "reportTimestampBasis": {
+      "home": "unavailable",
+      "away": "unavailable"
+    }
+  },
+  {
+    "gameId": "2026_16_LAC_MIA",
+    "kickoff": "2026-12-27T18:00:00+00:00",
+    "recordedAt": "2026-12-23T19:38:04.712204+00:00",
+    "kind": "refresh",
+    "origin": "automated-verified-source-refresh",
+    "home": "MIA",
+    "away": "LAC",
+    "homeProbability": 0.48261,
+    "baselineHomeProbability": 0.4894,
+    "predHome": 21.9,
+    "predAway": 22.4,
+    "predMargin": -0.55,
+    "predTotal": 44.3,
+    "model": "Elo + form (research overlays OFF) + provisional QB/replacement and injury context",
+    "overlayType": "none",
+    "personnelStatus": "statistical QB — PROVISIONAL",
+    "personnelHomeDelta": -0.00679,
+    "personnelMarginDelta": -0.247,
+    "personnelEvidence": [
+      {
+        "team": "MIA vs LAC",
+        "side": "both",
+        "kind": "qb-efficiency",
+        "player": "Historical QB matchup",
+        "status": "Pregame EPA / sack / starter-change features",
+        "pointsAgainstTeam": 0.247,
+        "evidence": "Earlier completed-season statistical QB calibration only",
+        "assumption": "Provisional research effect (not certified starter or prospectively validated)"
+      }
+    ],
+    "prePersonnelProbability": 0.4894,
+    "provisionalPlayerApplied": true,
+    "personnelSourceMode": "fresh",
+    "personnelSourceObservedAt": "2026-12-23T19:38:04.712204+00:00",
+    "playerEffectDeltas": {
+      "qb-statistical": -0.00679,
+      "qb-replacement": 0.0,
+      "other-injuries": 0.0
+    },
+    "personnelWarnings": [
+      "MIA: Jaylen Wright questionable — NOT included as OUT",
+      "MIA: Ollie Gordon II questionable — NOT included as OUT",
+      "MIA: Dante Trader Jr. questionable — NOT included as OUT",
+      "MIA: Jalen Reagor questionable — NOT included as OUT",
+      "LAC: Tre' Harris questionable — NOT included as OUT",
+      "LAC: Daiyan Henley questionable — NOT included as OUT"
+    ],
+    "mediaRetrievedAt": "2026-12-23T19:38:04.712204+00:00",
+    "qbNames": {
+      "home": "Malik Willis",
+      "away": "Justin Herbert"
+    },
+    "provisionalPlayerRules": true,
+    "appliedLayerDeltas": {
+      "elo": -0.0069974,
+      "form": -0.0036026,
+      "qb-statistical": -0.00679
+    },
+    "layerExplanationStatus": "provisional",
+    "verificationLevel": "review",
+    "verificationAt": "2026-12-23T19:38:04.712204+00:00",
+    "verificationIssues": [
+      "MIA: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
+      "LAC: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
+    ],
+    "reportMirrorStatus": "unavailable",
+    "reportTimestampBasis": {
+      "home": "unavailable",
+      "away": "unavailable"
+    }
+  },
+  {
+    "gameId": "2026_16_NE_NYJ",
+    "kickoff": "2026-12-27T18:00:00+00:00",
+    "recordedAt": "2026-12-23T19:38:04.712204+00:00",
+    "kind": "refresh",
+    "origin": "automated-verified-source-refresh",
+    "home": "NYJ",
+    "away": "NE",
+    "homeProbability": 0.38566,
+    "baselineHomeProbability": 0.3828,
+    "predHome": 22.4,
+    "predAway": 22.9,
+    "predMargin": -0.59,
+    "predTotal": 45.2,
+    "model": "Elo + form (research overlays OFF) + provisional QB/replacement and injury context",
+    "overlayType": "none",
+    "personnelStatus": "statistical QB — PROVISIONAL",
+    "personnelHomeDelta": 0.00286,
+    "personnelMarginDelta": 0.11,
+    "personnelEvidence": [
+      {
+        "team": "NYJ vs NE",
+        "side": "both",
+        "kind": "qb-efficiency",
+        "player": "Historical QB matchup",
+        "status": "Pregame EPA / sack / starter-change features",
+        "pointsAgainstTeam": -0.11,
+        "evidence": "Earlier completed-season statistical QB calibration only",
+        "assumption": "Provisional research effect (not certified starter or prospectively validated)"
+      }
+    ],
+    "prePersonnelProbability": 0.3828,
+    "provisionalPlayerApplied": true,
+    "personnelSourceMode": "fresh",
+    "personnelSourceObservedAt": "2026-12-23T19:38:04.712204+00:00",
+    "playerEffectDeltas": {
+      "qb-statistical": 0.00286,
+      "qb-replacement": 0.0,
+      "other-injuries": 0.0
+    },
+    "personnelWarnings": [
+      "NYJ: Dylan Parham questionable — NOT included as OUT"
+    ],
+    "mediaRetrievedAt": "2026-12-23T19:38:04.712204+00:00",
+    "qbNames": {
+      "home": "Geno Smith",
+      "away": "Tommy DeVito"
+    },
+    "provisionalPlayerRules": true,
+    "appliedLayerDeltas": {
+      "elo": -0.109079,
+      "form": -0.008121,
+      "qb-statistical": 0.00286
+    },
+    "layerExplanationStatus": "provisional",
+    "verificationLevel": "review",
+    "verificationAt": "2026-12-23T19:38:04.712204+00:00",
+    "verificationIssues": [
+      "NYJ: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
+      "NE: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
+    ],
+    "reportMirrorStatus": "unavailable",
+    "reportTimestampBasis": {
+      "home": "unavailable",
+      "away": "unavailable"
+    }
+  },
+  {
+    "gameId": "2026_16_TB_ATL",
+    "kickoff": "2026-12-27T18:00:00+00:00",
+    "recordedAt": "2026-12-23T19:38:04.712204+00:00",
+    "kind": "refresh",
+    "origin": "automated-verified-source-refresh",
+    "home": "ATL",
+    "away": "TB",
+    "homeProbability": 0.52215,
+    "baselineHomeProbability": 0.5345,
+    "predHome": 22.6,
+    "predAway": 22.4,
+    "predMargin": 0.15,
+    "predTotal": 45.0,
+    "model": "Elo + form (research overlays OFF) + provisional QB/replacement and injury context",
+    "overlayType": "none",
+    "personnelStatus": "statistical QB — PROVISIONAL",
+    "personnelHomeDelta": -0.01235,
+    "personnelMarginDelta": -0.451,
+    "personnelEvidence": [
+      {
+        "team": "ATL vs TB",
+        "side": "both",
+        "kind": "qb-efficiency",
+        "player": "Historical QB matchup",
+        "status": "Pregame EPA / sack / starter-change features",
+        "pointsAgainstTeam": 0.451,
+        "evidence": "Earlier completed-season statistical QB calibration only",
+        "assumption": "Provisional research effect (not certified starter or prospectively validated)"
+      }
+    ],
+    "prePersonnelProbability": 0.5345,
+    "provisionalPlayerApplied": true,
+    "personnelSourceMode": "fresh",
+    "personnelSourceObservedAt": "2026-12-23T19:38:04.712204+00:00",
+    "playerEffectDeltas": {
+      "qb-statistical": -0.01235,
+      "qb-replacement": 0.0,
+      "other-injuries": 0.0
+    },
+    "personnelWarnings": [
+      "ATL: Drake London questionable — NOT included as OUT",
+      "ATL: Bijan Robinson questionable — NOT included as OUT",
+      "ATL: Billy Bowman Jr. questionable — NOT included as OUT",
+      "TB: Antoine Winfield Jr. questionable — NOT included as OUT",
+      "TB: Justin Skule questionable — NOT included as OUT"
+    ],
+    "mediaRetrievedAt": "2026-12-23T19:38:04.712204+00:00",
+    "qbNames": {
+      "home": "Daniel Jones",
+      "away": "Baker Mayfield"
+    },
+    "provisionalPlayerRules": true,
+    "appliedLayerDeltas": {
+      "elo": 0.0270978,
+      "form": 0.0074022,
+      "qb-statistical": -0.01235
+    },
+    "layerExplanationStatus": "provisional",
+    "verificationLevel": "review",
+    "verificationAt": "2026-12-23T19:38:04.712204+00:00",
+    "verificationIssues": [
+      "ATL: Sleeper depth chart lists Andy Dalton as QB1, other charts project Daniel Jones",
+      "ATL: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
+      "TB: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
+    ],
+    "reportMirrorStatus": "unavailable",
+    "reportTimestampBasis": {
+      "home": "unavailable",
+      "away": "unavailable"
+    }
+  },
+  {
+    "gameId": "2026_16_TEN_LV",
+    "kickoff": "2026-12-27T21:05:00+00:00",
+    "recordedAt": "2026-12-23T19:38:04.712204+00:00",
+    "kind": "refresh",
+    "origin": "automated-verified-source-refresh",
+    "home": "LV",
+    "away": "TEN",
+    "homeProbability": 0.61004,
+    "baselineHomeProbability": 0.6146,
+    "predHome": 26.5,
+    "predAway": 24.3,
+    "predMargin": 2.23,
+    "predTotal": 50.8,
+    "model": "Elo + form (research overlays OFF) + provisional QB/replacement and injury context",
+    "overlayType": "none",
+    "personnelStatus": "statistical QB — PROVISIONAL",
+    "personnelHomeDelta": -0.00456,
+    "personnelMarginDelta": -0.175,
+    "personnelEvidence": [
+      {
+        "team": "LV vs TEN",
+        "side": "both",
+        "kind": "qb-efficiency",
+        "player": "Historical QB matchup",
+        "status": "Pregame EPA / sack / starter-change features",
+        "pointsAgainstTeam": 0.175,
+        "evidence": "Earlier completed-season statistical QB calibration only",
+        "assumption": "Provisional research effect (not certified starter or prospectively validated)"
+      }
+    ],
+    "prePersonnelProbability": 0.6146,
+    "provisionalPlayerApplied": true,
+    "personnelSourceMode": "fresh",
+    "personnelSourceObservedAt": "2026-12-23T19:38:04.712204+00:00",
+    "playerEffectDeltas": {
+      "qb-statistical": -0.00456,
+      "qb-replacement": 0.0,
+      "other-injuries": 0.0
+    },
+    "personnelWarnings": [
+      "LV: Darrell Luter Jr. questionable — NOT included as OUT",
+      "LV: JJ Pegues questionable — NOT included as OUT",
+      "LV: Jack Bech questionable — NOT included as OUT",
+      "LV: Maxx Crosby questionable — NOT included as OUT",
+      "LV: Bryce Cabeldue questionable — NOT included as OUT",
+      "LV: Trey Zuhn III questionable — NOT included as OUT"
+    ],
+    "mediaRetrievedAt": "2026-12-23T19:38:04.712204+00:00",
+    "qbNames": {
+      "home": "Fernando Mendoza",
+      "away": "Cam Ward"
+    },
+    "provisionalPlayerRules": true,
+    "appliedLayerDeltas": {
+      "elo": 0.0868594,
+      "form": 0.0277406,
+      "qb-statistical": -0.00456
+    },
+    "layerExplanationStatus": "provisional",
+    "verificationLevel": "review",
+    "verificationAt": "2026-12-23T19:38:04.712204+00:00",
+    "verificationIssues": [
+      "LV: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
+      "TEN: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
+    ],
+    "reportMirrorStatus": "unavailable",
+    "reportTimestampBasis": {
+      "home": "unavailable",
+      "away": "unavailable"
+    }
+  },
+  {
+    "gameId": "2026_16_SF_KC",
+    "kickoff": "2026-12-27T21:25:00+00:00",
+    "recordedAt": "2026-12-23T19:38:04.712204+00:00",
+    "kind": "refresh",
+    "origin": "automated-verified-source-refresh",
+    "home": "KC",
+    "away": "SF",
+    "homeProbability": 0.42544,
+    "baselineHomeProbability": 0.4345,
+    "predHome": 21.8,
+    "predAway": 23.1,
+    "predMargin": -1.24,
+    "predTotal": 44.8,
+    "model": "Elo + form (research overlays OFF) + provisional QB/replacement and injury context",
+    "overlayType": "none",
+    "personnelStatus": "statistical QB — PROVISIONAL",
+    "personnelHomeDelta": -0.00906,
+    "personnelMarginDelta": -0.336,
+    "personnelEvidence": [
+      {
+        "team": "KC vs SF",
+        "side": "both",
+        "kind": "qb-efficiency",
+        "player": "Historical QB matchup",
+        "status": "Pregame EPA / sack / starter-change features",
+        "pointsAgainstTeam": 0.336,
+        "evidence": "Earlier completed-season statistical QB calibration only",
+        "assumption": "Provisional research effect (not certified starter or prospectively validated)"
+      }
+    ],
+    "prePersonnelProbability": 0.4345,
+    "provisionalPlayerApplied": true,
+    "personnelSourceMode": "fresh",
+    "personnelSourceObservedAt": "2026-12-23T19:38:04.712204+00:00",
+    "playerEffectDeltas": {
+      "qb-statistical": -0.00906,
+      "qb-replacement": 0.0,
+      "other-injuries": 0.0
+    },
+    "personnelWarnings": [
+      "KC: Creed Humphrey questionable — NOT included as OUT",
+      "KC: Bryson Eason questionable — NOT included as OUT",
+      "KC: Jaylon Moore questionable — NOT included as OUT",
+      "KC: Omarr Norman-Lott questionable — NOT included as OUT",
+      "SF: Deommodore Lenoir questionable — NOT included as OUT",
+      "SF: Deebo Samuel Sr. questionable — NOT included as OUT"
+    ],
+    "mediaRetrievedAt": "2026-12-23T19:38:04.712204+00:00",
+    "qbNames": {
+      "home": "Patrick Mahomes",
+      "away": "Brock Purdy"
+    },
+    "provisionalPlayerRules": true,
+    "appliedLayerDeltas": {
+      "elo": -0.0550527,
+      "form": -0.0104473,
+      "qb-statistical": -0.00906
+    },
+    "layerExplanationStatus": "provisional",
+    "verificationLevel": "review",
+    "verificationAt": "2026-12-23T19:38:04.712204+00:00",
+    "verificationIssues": [
+      "KC: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
+      "SF: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
+    ],
+    "reportMirrorStatus": "unavailable",
+    "reportTimestampBasis": {
+      "home": "unavailable",
+      "away": "unavailable"
+    }
+  },
+  {
+    "gameId": "2026_16_JAX_DAL",
+    "kickoff": "2026-12-28T01:20:00+00:00",
+    "recordedAt": "2026-12-23T19:38:04.712204+00:00",
+    "kind": "refresh",
+    "origin": "automated-verified-source-refresh",
+    "home": "DAL",
+    "away": "JAX",
+    "homeProbability": 0.38494,
+    "baselineHomeProbability": 0.3791,
+    "predHome": 23.5,
+    "predAway": 26.1,
+    "predMargin": -2.57,
+    "predTotal": 49.6,
+    "model": "Elo + form (research overlays OFF) + provisional QB/replacement and injury context",
+    "overlayType": "none",
+    "personnelStatus": "statistical QB — PROVISIONAL",
+    "personnelHomeDelta": 0.00584,
+    "personnelMarginDelta": 0.225,
+    "personnelEvidence": [
+      {
+        "team": "DAL vs JAX",
+        "side": "both",
+        "kind": "qb-efficiency",
+        "player": "Historical QB matchup",
+        "status": "Pregame EPA / sack / starter-change features",
+        "pointsAgainstTeam": -0.225,
+        "evidence": "Earlier completed-season statistical QB calibration only",
+        "assumption": "Provisional research effect (not certified starter or prospectively validated)"
+      }
+    ],
+    "prePersonnelProbability": 0.3791,
+    "provisionalPlayerApplied": true,
+    "personnelSourceMode": "fresh",
+    "personnelSourceObservedAt": "2026-12-23T19:38:04.712204+00:00",
+    "playerEffectDeltas": {
+      "qb-statistical": 0.00584,
+      "qb-replacement": 0.0,
+      "other-injuries": 0.0
+    },
+    "personnelWarnings": [
+      "DAL: Shavon Revel Jr. questionable — NOT included as OUT",
+      "DAL: Cobie Durant questionable — NOT included as OUT",
+      "JAX: Trevor Lawrence questionable — NOT included as OUT",
+      "JAX: Jalen McLeod questionable — NOT included as OUT",
+      "JAX: Kaevon Merriweather questionable — NOT included as OUT",
+      "JAX: Daniel Faalele questionable — NOT included as OUT"
+    ],
+    "mediaRetrievedAt": "2026-12-23T19:38:04.712204+00:00",
+    "qbNames": {
+      "home": "Dak Prescott",
+      "away": "Trevor Lawrence"
+    },
+    "provisionalPlayerRules": true,
+    "appliedLayerDeltas": {
+      "elo": -0.0890576,
+      "form": -0.0318424,
+      "qb-statistical": 0.00584
+    },
+    "layerExplanationStatus": "provisional",
+    "verificationLevel": "review",
+    "verificationAt": "2026-12-23T19:38:04.712204+00:00",
+    "verificationIssues": [
+      "DAL: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
+      "JAX: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
+    ],
+    "reportMirrorStatus": "unavailable",
+    "reportTimestampBasis": {
+      "home": "unavailable",
+      "away": "unavailable"
+    }
+  },
+  {
+    "gameId": "2026_16_NYG_DET",
+    "kickoff": "2026-12-29T01:15:00+00:00",
+    "recordedAt": "2026-12-23T19:38:04.712204+00:00",
+    "kind": "refresh",
+    "origin": "automated-verified-source-refresh",
+    "home": "DET",
+    "away": "NYG",
+    "homeProbability": 0.7424,
+    "baselineHomeProbability": 0.7408,
+    "predHome": 26.8,
+    "predAway": 20.1,
+    "predMargin": 6.88,
+    "predTotal": 46.9,
+    "model": "Elo + form (research overlays OFF) + provisional QB/replacement and injury context",
+    "overlayType": "none",
+    "personnelStatus": "statistical QB — PROVISIONAL",
+    "personnelHomeDelta": 0.0016,
+    "personnelMarginDelta": 0.076,
+    "personnelEvidence": [
+      {
+        "team": "DET vs NYG",
+        "side": "both",
+        "kind": "qb-efficiency",
+        "player": "Historical QB matchup",
+        "status": "Pregame EPA / sack / starter-change features",
+        "pointsAgainstTeam": -0.076,
+        "evidence": "Earlier completed-season statistical QB calibration only",
+        "assumption": "Provisional research effect (not certified starter or prospectively validated)"
+      }
+    ],
+    "prePersonnelProbability": 0.7408,
+    "provisionalPlayerApplied": true,
+    "personnelSourceMode": "fresh",
+    "personnelSourceObservedAt": "2026-12-23T19:38:04.712204+00:00",
+    "playerEffectDeltas": {
+      "qb-statistical": 0.0016,
+      "qb-replacement": 0.0,
+      "other-injuries": 0.0
+    },
+    "personnelWarnings": [
+      "DET: Isiah Pacheco questionable — NOT included as OUT",
+      "DET: Amon-Ra St. Brown questionable — NOT included as OUT",
+      "DET: Ennis Rakestraw Jr. questionable — NOT included as OUT",
+      "DET: Tyler Lacy questionable — NOT included as OUT",
+      "DET: Christian Izien questionable — NOT included as OUT",
+      "NYG: Paulson Adebo questionable — NOT included as OUT"
+    ],
+    "mediaRetrievedAt": "2026-12-23T19:38:04.712204+00:00",
+    "qbNames": {
+      "home": "Jared Goff",
+      "away": "J.J. McCarthy"
+    },
+    "provisionalPlayerRules": true,
+    "appliedLayerDeltas": {
+      "elo": 0.1654941,
+      "form": 0.0753059,
+      "qb-statistical": 0.0016
+    },
+    "layerExplanationStatus": "provisional",
+    "verificationLevel": "review",
+    "verificationAt": "2026-12-23T19:38:04.712204+00:00",
+    "verificationIssues": [
+      "DET: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
+      "NYG: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
+    ],
+    "reportMirrorStatus": "unavailable",
+    "reportTimestampBasis": {
+      "home": "unavailable",
+      "away": "unavailable"
+    }
+  },
+  {
+    "gameId": "2026_17_BAL_CIN",
+    "kickoff": "2027-01-01T01:15:00+00:00",
+    "recordedAt": "2026-12-23T19:38:04.712204+00:00",
+    "kind": "refresh",
+    "origin": "automated-verified-source-refresh",
+    "home": "CIN",
+    "away": "BAL",
+    "homeProbability": 0.66853,
+    "baselineHomeProbability": 0.6623,
+    "predHome": 26.1,
+    "predAway": 21.4,
+    "predMargin": 4.85,
+    "predTotal": 47.5,
+    "model": "Elo + form (research overlays OFF) + provisional QB/replacement and injury context",
+    "overlayType": "none",
+    "personnelStatus": "statistical QB — PROVISIONAL",
+    "personnelHomeDelta": 0.00623,
+    "personnelMarginDelta": 0.254,
+    "personnelEvidence": [
+      {
+        "team": "CIN vs BAL",
+        "side": "both",
+        "kind": "qb-efficiency",
+        "player": "Historical QB matchup",
+        "status": "Pregame EPA / sack / starter-change features",
+        "pointsAgainstTeam": -0.254,
+        "evidence": "Earlier completed-season statistical QB calibration only",
+        "assumption": "Provisional research effect (not certified starter or prospectively validated)"
+      }
+    ],
+    "prePersonnelProbability": 0.6623,
+    "provisionalPlayerApplied": true,
+    "personnelSourceMode": "fresh",
+    "personnelSourceObservedAt": "2026-12-23T19:38:04.712204+00:00",
+    "playerEffectDeltas": {
+      "qb-statistical": 0.00623,
+      "qb-replacement": 0.0,
+      "other-injuries": 0.0
+    },
+    "personnelWarnings": [],
+    "mediaRetrievedAt": "2026-12-23T19:38:04.712204+00:00",
+    "qbNames": {
+      "home": "Joe Burrow",
+      "away": "Jacoby Brissett"
+    },
+    "provisionalPlayerRules": true,
+    "appliedLayerDeltas": {
+      "elo": 0.1105702,
+      "form": 0.0517298,
+      "qb-statistical": 0.00623
+    },
+    "layerExplanationStatus": "provisional",
+    "verificationLevel": "review",
+    "verificationAt": "2026-12-23T19:38:04.712204+00:00",
+    "verificationIssues": [
+      "CIN: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
+      "BAL: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
+    ],
+    "reportMirrorStatus": "unavailable",
+    "reportTimestampBasis": {
+      "home": "unavailable",
+      "away": "unavailable"
+    }
+  },
+  {
+    "gameId": "2026_17_BUF_MIA",
+    "kickoff": "2027-01-03T18:00:00+00:00",
+    "recordedAt": "2026-12-23T19:38:04.712204+00:00",
+    "kind": "refresh",
+    "origin": "automated-verified-source-refresh",
+    "home": "MIA",
+    "away": "BUF",
+    "homeProbability": 0.20153,
+    "baselineHomeProbability": 0.2114,
+    "predHome": 18.8,
+    "predAway": 27.0,
+    "predMargin": -8.15,
+    "predTotal": 45.9,
+    "model": "Elo + form (research overlays OFF) + provisional QB/replacement and injury context",
+    "overlayType": "none",
+    "personnelStatus": "statistical QB — PROVISIONAL",
+    "personnelHomeDelta": -0.00987,
+    "personnelMarginDelta": -0.548,
+    "personnelEvidence": [
+      {
+        "team": "MIA vs BUF",
+        "side": "both",
+        "kind": "qb-efficiency",
+        "player": "Historical QB matchup",
+        "status": "Pregame EPA / sack / starter-change features",
+        "pointsAgainstTeam": 0.548,
+        "evidence": "Earlier completed-season statistical QB calibration only",
+        "assumption": "Provisional research effect (not certified starter or prospectively validated)"
+      }
+    ],
+    "prePersonnelProbability": 0.2114,
+    "provisionalPlayerApplied": true,
+    "personnelSourceMode": "fresh",
+    "personnelSourceObservedAt": "2026-12-23T19:38:04.712204+00:00",
+    "playerEffectDeltas": {
+      "qb-statistical": -0.00987,
+      "qb-replacement": 0.0,
+      "other-injuries": 0.0
+    },
+    "personnelWarnings": [],
+    "mediaRetrievedAt": "2026-12-23T19:38:04.712204+00:00",
+    "qbNames": {
+      "home": "Malik Willis",
+      "away": "Josh Allen"
+    },
+    "provisionalPlayerRules": true,
+    "appliedLayerDeltas": {
+      "elo": -0.2052225,
+      "form": -0.0833775,
+      "qb-statistical": -0.00987
+    },
+    "layerExplanationStatus": "provisional",
+    "verificationLevel": "review",
+    "verificationAt": "2026-12-23T19:38:04.712204+00:00",
+    "verificationIssues": [
+      "MIA: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
+      "BUF: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
+    ],
+    "reportMirrorStatus": "unavailable",
+    "reportTimestampBasis": {
+      "home": "unavailable",
+      "away": "unavailable"
+    }
+  },
+  {
+    "gameId": "2026_17_DEN_NE",
+    "kickoff": "2027-01-03T18:00:00+00:00",
+    "recordedAt": "2026-12-23T19:38:04.712204+00:00",
+    "kind": "refresh",
+    "origin": "automated-verified-source-refresh",
+    "home": "NE",
+    "away": "DEN",
+    "homeProbability": 0.49719,
+    "baselineHomeProbability": 0.5018,
+    "predHome": 23.1,
+    "predAway": 22.9,
+    "predMargin": 0.23,
+    "predTotal": 46.1,
+    "model": "Elo + form (research overlays OFF) + provisional QB/replacement and injury context",
+    "overlayType": "none",
+    "personnelStatus": "statistical QB — PROVISIONAL",
+    "personnelHomeDelta": -0.00461,
+    "personnelMarginDelta": -0.168,
+    "personnelEvidence": [
+      {
+        "team": "NE vs DEN",
+        "side": "both",
+        "kind": "qb-efficiency",
+        "player": "Historical QB matchup",
+        "status": "Pregame EPA / sack / starter-change features",
+        "pointsAgainstTeam": 0.168,
+        "evidence": "Earlier completed-season statistical QB calibration only",
+        "assumption": "Provisional research effect (not certified starter or prospectively validated)"
+      }
+    ],
+    "prePersonnelProbability": 0.5018,
+    "provisionalPlayerApplied": true,
+    "personnelSourceMode": "fresh",
+    "personnelSourceObservedAt": "2026-12-23T19:38:04.712204+00:00",
+    "playerEffectDeltas": {
+      "qb-statistical": -0.00461,
+      "qb-replacement": 0.0,
+      "other-injuries": 0.0
+    },
+    "personnelWarnings": [],
+    "mediaRetrievedAt": "2026-12-23T19:38:04.712204+00:00",
+    "qbNames": {
+      "home": "Tommy DeVito",
+      "away": "Bo Nix"
+    },
+    "provisionalPlayerRules": true,
+    "appliedLayerDeltas": {
+      "elo": -0.0027269,
+      "form": 0.0045269,
+      "qb-statistical": -0.00461
+    },
+    "layerExplanationStatus": "provisional",
+    "verificationLevel": "review",
+    "verificationAt": "2026-12-23T19:38:04.712204+00:00",
+    "verificationIssues": [
+      "NE: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
+      "DEN: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
+    ],
+    "reportMirrorStatus": "unavailable",
+    "reportTimestampBasis": {
+      "home": "unavailable",
+      "away": "unavailable"
+    }
+  },
+  {
+    "gameId": "2026_17_IND_CLE",
+    "kickoff": "2027-01-03T18:00:00+00:00",
+    "recordedAt": "2026-12-23T19:38:04.712204+00:00",
+    "kind": "refresh",
+    "origin": "automated-verified-source-refresh",
+    "home": "CLE",
+    "away": "IND",
+    "homeProbability": 0.64405,
+    "baselineHomeProbability": 0.6395,
+    "predHome": 22.4,
+    "predAway": 18.1,
+    "predMargin": 4.28,
+    "predTotal": 40.5,
+    "model": "Elo + form (research overlays OFF) + provisional QB/replacement and injury context",
+    "overlayType": "none",
+    "personnelStatus": "statistical QB — PROVISIONAL",
+    "personnelHomeDelta": 0.00455,
+    "personnelMarginDelta": 0.18,
+    "personnelEvidence": [
+      {
+        "team": "CLE vs IND",
+        "side": "both",
+        "kind": "qb-efficiency",
+        "player": "Historical QB matchup",
+        "status": "Pregame EPA / sack / starter-change features",
+        "pointsAgainstTeam": -0.18,
+        "evidence": "Earlier completed-season statistical QB calibration only",
+        "assumption": "Provisional research effect (not certified starter or prospectively validated)"
+      }
+    ],
+    "prePersonnelProbability": 0.6395,
+    "provisionalPlayerApplied": true,
+    "personnelSourceMode": "fresh",
+    "personnelSourceObservedAt": "2026-12-23T19:38:04.712204+00:00",
+    "playerEffectDeltas": {
+      "qb-statistical": 0.00455,
+      "qb-replacement": 0.0,
+      "other-injuries": 0.0
+    },
+    "personnelWarnings": [],
+    "mediaRetrievedAt": "2026-12-23T19:38:04.712204+00:00",
+    "qbNames": {
+      "home": "Shedeur Sanders",
+      "away": "Anthony Richardson Sr."
+    },
+    "provisionalPlayerRules": true,
+    "appliedLayerDeltas": {
+      "elo": 0.0929241,
+      "form": 0.0465759,
+      "qb-statistical": 0.00455
+    },
+    "layerExplanationStatus": "provisional",
+    "verificationLevel": "review",
+    "verificationAt": "2026-12-23T19:38:04.712204+00:00",
+    "verificationIssues": [
+      "CLE: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
+      "IND: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
+    ],
+    "reportMirrorStatus": "unavailable",
+    "reportTimestampBasis": {
+      "home": "unavailable",
+      "away": "unavailable"
+    }
+  },
+  {
+    "gameId": "2026_17_KC_LAC",
+    "kickoff": "2027-01-03T18:00:00+00:00",
+    "recordedAt": "2026-12-23T19:38:04.712204+00:00",
+    "kind": "refresh",
+    "origin": "automated-verified-source-refresh",
+    "home": "LAC",
+    "away": "KC",
+    "homeProbability": 0.38768,
+    "baselineHomeProbability": 0.3926,
+    "predHome": 20.5,
+    "predAway": 22.9,
+    "predMargin": -2.39,
+    "predTotal": 43.4,
+    "model": "Elo + form (research overlays OFF) + provisional QB/replacement and injury context",
+    "overlayType": "none",
+    "personnelStatus": "statistical QB — PROVISIONAL",
+    "personnelHomeDelta": -0.00492,
+    "personnelMarginDelta": -0.188,
+    "personnelEvidence": [
+      {
+        "team": "LAC vs KC",
+        "side": "both",
+        "kind": "qb-efficiency",
+        "player": "Historical QB matchup",
+        "status": "Pregame EPA / sack / starter-change features",
+        "pointsAgainstTeam": 0.188,
+        "evidence": "Earlier completed-season statistical QB calibration only",
+        "assumption": "Provisional research effect (not certified starter or prospectively validated)"
+      }
+    ],
+    "prePersonnelProbability": 0.3926,
+    "provisionalPlayerApplied": true,
+    "personnelSourceMode": "fresh",
+    "personnelSourceObservedAt": "2026-12-23T19:38:04.712204+00:00",
+    "playerEffectDeltas": {
+      "qb-statistical": -0.00492,
+      "qb-replacement": 0.0,
+      "other-injuries": 0.0
+    },
+    "personnelWarnings": [],
+    "mediaRetrievedAt": "2026-12-23T19:38:04.712204+00:00",
+    "qbNames": {
+      "home": "Justin Herbert",
+      "away": "Patrick Mahomes"
+    },
+    "provisionalPlayerRules": true,
+    "appliedLayerDeltas": {
+      "elo": -0.0817079,
+      "form": -0.0256921,
+      "qb-statistical": -0.00492
+    },
+    "layerExplanationStatus": "provisional",
+    "verificationLevel": "review",
+    "verificationAt": "2026-12-23T19:38:04.712204+00:00",
+    "verificationIssues": [
+      "LAC: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
+      "KC: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
+    ],
+    "reportMirrorStatus": "unavailable",
+    "reportTimestampBasis": {
+      "home": "unavailable",
+      "away": "unavailable"
+    }
+  },
+  {
+    "gameId": "2026_17_LA_TB",
+    "kickoff": "2027-01-03T18:00:00+00:00",
+    "recordedAt": "2026-12-23T19:38:04.712204+00:00",
+    "kind": "refresh",
+    "origin": "automated-verified-source-refresh",
+    "home": "TB",
+    "away": "LA",
+    "homeProbability": 0.40575,
+    "baselineHomeProbability": 0.4096,
+    "predHome": 21.6,
+    "predAway": 23.1,
+    "predMargin": -1.45,
+    "predTotal": 44.7,
+    "model": "Elo + form (research overlays OFF) + provisional QB/replacement and injury context",
+    "overlayType": "none",
+    "personnelStatus": "statistical QB — PROVISIONAL",
+    "personnelHomeDelta": -0.00385,
+    "personnelMarginDelta": -0.145,
+    "personnelEvidence": [
+      {
+        "team": "TB vs LA",
+        "side": "both",
+        "kind": "qb-efficiency",
+        "player": "Historical QB matchup",
+        "status": "Pregame EPA / sack / starter-change features",
+        "pointsAgainstTeam": 0.145,
+        "evidence": "Earlier completed-season statistical QB calibration only",
+        "assumption": "Provisional research effect (not certified starter or prospectively validated)"
+      }
+    ],
+    "prePersonnelProbability": 0.4096,
+    "provisionalPlayerApplied": true,
+    "personnelSourceMode": "fresh",
+    "personnelSourceObservedAt": "2026-12-23T19:38:04.712204+00:00",
+    "playerEffectDeltas": {
+      "qb-statistical": -0.00385,
+      "qb-replacement": 0.0,
+      "other-injuries": 0.0
+    },
+    "personnelWarnings": [],
+    "mediaRetrievedAt": "2026-12-23T19:38:04.712204+00:00",
+    "qbNames": {
+      "home": "Baker Mayfield",
+      "away": "Matthew Stafford"
+    },
+    "provisionalPlayerRules": true,
+    "appliedLayerDeltas": {
+      "elo": -0.0757348,
+      "form": -0.0146652,
+      "qb-statistical": -0.00385
+    },
+    "layerExplanationStatus": "provisional",
+    "verificationLevel": "review",
+    "verificationAt": "2026-12-23T19:38:04.712204+00:00",
+    "verificationIssues": [
+      "TB: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
+      "LA: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
+    ],
+    "reportMirrorStatus": "unavailable",
+    "reportTimestampBasis": {
+      "home": "unavailable",
+      "away": "unavailable"
+    }
+  },
+  {
+    "gameId": "2026_17_MIN_NYJ",
+    "kickoff": "2027-01-03T18:00:00+00:00",
+    "recordedAt": "2026-12-23T19:38:04.712204+00:00",
+    "kind": "refresh",
+    "origin": "automated-verified-source-refresh",
+    "home": "NYJ",
+    "away": "MIN",
+    "homeProbability": 0.36522,
+    "baselineHomeProbability": 0.3627,
+    "predHome": 20.7,
+    "predAway": 22.0,
+    "predMargin": -1.2,
+    "predTotal": 42.8,
+    "model": "Elo + form (research overlays OFF) + provisional QB/replacement and injury context",
+    "overlayType": "none",
+    "personnelStatus": "statistical QB — PROVISIONAL",
+    "personnelHomeDelta": 0.00252,
+    "personnelMarginDelta": 0.099,
+    "personnelEvidence": [
+      {
+        "team": "NYJ vs MIN",
+        "side": "both",
+        "kind": "qb-efficiency",
+        "player": "Historical QB matchup",
+        "status": "Pregame EPA / sack / starter-change features",
+        "pointsAgainstTeam": -0.099,
+        "evidence": "Earlier completed-season statistical QB calibration only",
+        "assumption": "Provisional research effect (not certified starter or prospectively validated)"
+      }
+    ],
+    "prePersonnelProbability": 0.3627,
+    "provisionalPlayerApplied": true,
+    "personnelSourceMode": "fresh",
+    "personnelSourceObservedAt": "2026-12-23T19:38:04.712204+00:00",
+    "playerEffectDeltas": {
+      "qb-statistical": 0.00252,
+      "qb-replacement": 0.0,
+      "other-injuries": 0.0
+    },
+    "personnelWarnings": [],
+    "mediaRetrievedAt": "2026-12-23T19:38:04.712204+00:00",
+    "qbNames": {
+      "home": "Geno Smith",
+      "away": "Kirk Cousins"
+    },
+    "provisionalPlayerRules": true,
+    "appliedLayerDeltas": {
+      "elo": -0.122529,
+      "form": -0.014771,
+      "qb-statistical": 0.00252
+    },
+    "layerExplanationStatus": "provisional",
+    "verificationLevel": "review",
+    "verificationAt": "2026-12-23T19:38:04.712204+00:00",
+    "verificationIssues": [
+      "NYJ: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
+      "MIN: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
+    ],
+    "reportMirrorStatus": "unavailable",
+    "reportTimestampBasis": {
+      "home": "unavailable",
+      "away": "unavailable"
+    }
+  },
+  {
+    "gameId": "2026_17_NO_ATL",
+    "kickoff": "2027-01-03T18:00:00+00:00",
+    "recordedAt": "2026-12-23T19:38:04.712204+00:00",
+    "kind": "refresh",
+    "origin": "automated-verified-source-refresh",
+    "home": "ATL",
+    "away": "NO",
+    "homeProbability": 0.58405,
+    "baselineHomeProbability": 0.5916,
+    "predHome": 24.0,
+    "predAway": 22.0,
+    "predMargin": 1.82,
+    "predTotal": 46.0,
+    "model": "Elo + form (research overlays OFF) + provisional QB/replacement and injury context",
+    "overlayType": "none",
+    "personnelStatus": "statistical QB — PROVISIONAL",
+    "personnelHomeDelta": -0.00755,
+    "personnelMarginDelta": -0.283,
+    "personnelEvidence": [
+      {
+        "team": "ATL vs NO",
+        "side": "both",
+        "kind": "qb-efficiency",
+        "player": "Historical QB matchup",
+        "status": "Pregame EPA / sack / starter-change features",
+        "pointsAgainstTeam": 0.283,
+        "evidence": "Earlier completed-season statistical QB calibration only",
+        "assumption": "Provisional research effect (not certified starter or prospectively validated)"
+      }
+    ],
+    "prePersonnelProbability": 0.5916,
+    "provisionalPlayerApplied": true,
+    "personnelSourceMode": "fresh",
+    "personnelSourceObservedAt": "2026-12-23T19:38:04.712204+00:00",
+    "playerEffectDeltas": {
+      "qb-statistical": -0.00755,
+      "qb-replacement": 0.0,
+      "other-injuries": 0.0
+    },
+    "personnelWarnings": [],
+    "mediaRetrievedAt": "2026-12-23T19:38:04.712204+00:00",
+    "qbNames": {
+      "home": "Daniel Jones",
+      "away": "Tyler Shough"
+    },
+    "provisionalPlayerRules": true,
+    "appliedLayerDeltas": {
+      "elo": 0.0668733,
+      "form": 0.0247267,
+      "qb-statistical": -0.00755
+    },
+    "layerExplanationStatus": "provisional",
+    "verificationLevel": "review",
+    "verificationAt": "2026-12-23T19:38:04.712204+00:00",
+    "verificationIssues": [
+      "ATL: Sleeper depth chart lists Andy Dalton as QB1, other charts project Daniel Jones",
+      "ATL: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
+      "NO: Sleeper depth chart lists Spencer Rattler as QB1, other charts project Tyler Shough",
+      "NO: Sleeper lists projected QB Tyler Shough as OUT",
+      "NO: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
+    ],
+    "reportMirrorStatus": "unavailable",
+    "reportTimestampBasis": {
+      "home": "unavailable",
+      "away": "unavailable"
+    }
+  },
+  {
+    "gameId": "2026_17_NYG_DAL",
+    "kickoff": "2027-01-03T18:00:00+00:00",
+    "recordedAt": "2026-12-23T19:38:04.712204+00:00",
+    "kind": "refresh",
+    "origin": "automated-verified-source-refresh",
+    "home": "DAL",
+    "away": "NYG",
+    "homeProbability": 0.54342,
+    "baselineHomeProbability": 0.5399,
+    "predHome": 26.6,
+    "predAway": 24.8,
+    "predMargin": 1.73,
+    "predTotal": 51.4,
+    "model": "Elo + form (research overlays OFF) + provisional QB/replacement and injury context",
+    "overlayType": "none",
+    "personnelStatus": "statistical QB — PROVISIONAL",
+    "personnelHomeDelta": 0.00352,
+    "personnelMarginDelta": 0.129,
+    "personnelEvidence": [
+      {
+        "team": "DAL vs NYG",
+        "side": "both",
+        "kind": "qb-efficiency",
+        "player": "Historical QB matchup",
+        "status": "Pregame EPA / sack / starter-change features",
+        "pointsAgainstTeam": -0.129,
+        "evidence": "Earlier completed-season statistical QB calibration only",
+        "assumption": "Provisional research effect (not certified starter or prospectively validated)"
+      }
+    ],
+    "prePersonnelProbability": 0.5399,
+    "provisionalPlayerApplied": true,
+    "personnelSourceMode": "fresh",
+    "personnelSourceObservedAt": "2026-12-23T19:38:04.712204+00:00",
+    "playerEffectDeltas": {
+      "qb-statistical": 0.00352,
+      "qb-replacement": 0.0,
+      "other-injuries": 0.0
+    },
+    "personnelWarnings": [],
+    "mediaRetrievedAt": "2026-12-23T19:38:04.712204+00:00",
+    "qbNames": {
+      "home": "Dak Prescott",
+      "away": "J.J. McCarthy"
+    },
+    "provisionalPlayerRules": true,
+    "appliedLayerDeltas": {
+      "elo": 0.021583,
+      "form": 0.018317,
+      "qb-statistical": 0.00352
+    },
+    "layerExplanationStatus": "provisional",
+    "verificationLevel": "review",
+    "verificationAt": "2026-12-23T19:38:04.712204+00:00",
+    "verificationIssues": [
+      "DAL: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
+      "NYG: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
+    ],
+    "reportMirrorStatus": "unavailable",
+    "reportTimestampBasis": {
+      "home": "unavailable",
+      "away": "unavailable"
+    }
+  },
+  {
+    "gameId": "2026_17_PIT_TEN",
+    "kickoff": "2027-01-03T18:00:00+00:00",
+    "recordedAt": "2026-12-23T19:38:04.712204+00:00",
+    "kind": "refresh",
+    "origin": "automated-verified-source-refresh",
+    "home": "TEN",
+    "away": "PIT",
+    "homeProbability": 0.3408,
+    "baselineHomeProbability": 0.3408,
+    "predHome": 20.5,
+    "predAway": 23.0,
+    "predMargin": -2.5,
+    "predTotal": 43.6,
+    "model": "Elo + form (research overlays OFF)",
+    "overlayType": "none",
+    "personnelStatus": "future-week-monitor-only",
+    "personnelHomeDelta": 0.0,
+    "personnelMarginDelta": 0,
+    "personnelEvidence": [],
+    "prePersonnelProbability": null,
+    "provisionalPlayerApplied": false,
+    "personnelSourceMode": "fresh",
+    "personnelSourceObservedAt": "2026-12-23T19:38:04.712204+00:00",
+    "playerEffectDeltas": {
+      "qb-statistical": 0.0,
+      "qb-replacement": 0.0,
+      "other-injuries": 0.0
+    },
+    "personnelWarnings": [],
+    "mediaRetrievedAt": "2026-12-23T19:38:04.712204+00:00",
+    "qbNames": {
+      "home": "Cam Ward",
+      "away": "Mason Rudolph"
+    },
+    "provisionalPlayerRules": true,
+    "appliedLayerDeltas": {
+      "elo": -0.1302305,
+      "form": -0.0289695
+    },
+    "layerExplanationStatus": "model-derived",
+    "verificationLevel": "hold",
+    "verificationAt": "2026-12-23T19:38:04.712204+00:00",
+    "verificationIssues": [
+      "PIT: nflverse and ESPN projected starting QBs disagree",
+      "TEN: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
+      "PIT: Sleeper depth chart lists Will Howard as QB1, other charts project Mason Rudolph",
+      "PIT: Sleeper lists projected QB Mason Rudolph as OUT",
+      "PIT: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
+    ],
+    "reportMirrorStatus": "unavailable",
+    "reportTimestampBasis": {
+      "home": "unavailable",
+      "away": "unavailable"
+    }
+  },
+  {
+    "gameId": "2026_17_SEA_CAR",
+    "kickoff": "2027-01-03T18:00:00+00:00",
+    "recordedAt": "2026-12-23T19:38:04.712204+00:00",
+    "kind": "refresh",
+    "origin": "automated-verified-source-refresh",
+    "home": "CAR",
+    "away": "SEA",
+    "homeProbability": 0.4189,
+    "baselineHomeProbability": 0.4153,
+    "predHome": 23.9,
+    "predAway": 24.6,
+    "predMargin": -0.77,
+    "predTotal": 48.6,
+    "model": "Elo + form (research overlays OFF) + provisional QB/replacement and injury context",
+    "overlayType": "none",
+    "personnelStatus": "statistical QB — PROVISIONAL",
+    "personnelHomeDelta": 0.0036,
+    "personnelMarginDelta": 0.135,
+    "personnelEvidence": [
+      {
+        "team": "CAR vs SEA",
+        "side": "both",
+        "kind": "qb-efficiency",
+        "player": "Historical QB matchup",
+        "status": "Pregame EPA / sack / starter-change features",
+        "pointsAgainstTeam": -0.135,
+        "evidence": "Earlier completed-season statistical QB calibration only",
+        "assumption": "Provisional research effect (not certified starter or prospectively validated)"
+      }
+    ],
+    "prePersonnelProbability": 0.4153,
+    "provisionalPlayerApplied": true,
+    "personnelSourceMode": "fresh",
+    "personnelSourceObservedAt": "2026-12-23T19:38:04.712204+00:00",
+    "playerEffectDeltas": {
+      "qb-statistical": 0.0036,
+      "qb-replacement": 0.0,
+      "other-injuries": 0.0
+    },
+    "personnelWarnings": [],
+    "mediaRetrievedAt": "2026-12-23T19:38:04.712204+00:00",
+    "qbNames": {
+      "home": "Bryce Young",
+      "away": "Sam Darnold"
+    },
+    "provisionalPlayerRules": true,
+    "appliedLayerDeltas": {
+      "elo": -0.0745724,
+      "form": -0.0101276,
+      "qb-statistical": 0.0036
+    },
+    "layerExplanationStatus": "provisional",
+    "verificationLevel": "review",
+    "verificationAt": "2026-12-23T19:38:04.712204+00:00",
+    "verificationIssues": [
+      "CAR: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
+      "SEA: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
+    ],
+    "reportMirrorStatus": "unavailable",
+    "reportTimestampBasis": {
+      "home": "unavailable",
+      "away": "unavailable"
+    }
+  },
+  {
+    "gameId": "2026_17_WAS_JAX",
+    "kickoff": "2027-01-03T18:00:00+00:00",
+    "recordedAt": "2026-12-23T19:38:04.712204+00:00",
+    "kind": "refresh",
+    "origin": "automated-verified-source-refresh",
+    "home": "JAX",
+    "away": "WAS",
+    "homeProbability": 0.72117,
+    "baselineHomeProbability": 0.7192,
+    "predHome": 24.5,
+    "predAway": 18.4,
+    "predMargin": 6.19,
+    "predTotal": 42.8,
+    "model": "Elo + form (research overlays OFF) + provisional QB/replacement and injury context",
+    "overlayType": "none",
+    "personnelStatus": "statistical QB — PROVISIONAL",
+    "personnelHomeDelta": 0.00197,
+    "personnelMarginDelta": 0.089,
+    "personnelEvidence": [
+      {
+        "team": "JAX vs WAS",
+        "side": "both",
+        "kind": "qb-efficiency",
+        "player": "Historical QB matchup",
+        "status": "Pregame EPA / sack / starter-change features",
+        "pointsAgainstTeam": -0.089,
+        "evidence": "Earlier completed-season statistical QB calibration only",
+        "assumption": "Provisional research effect (not certified starter or prospectively validated)"
+      }
+    ],
+    "prePersonnelProbability": 0.7192,
+    "provisionalPlayerApplied": true,
+    "personnelSourceMode": "fresh",
+    "personnelSourceObservedAt": "2026-12-23T19:38:04.712204+00:00",
+    "playerEffectDeltas": {
+      "qb-statistical": 0.00197,
+      "qb-replacement": 0.0,
+      "other-injuries": 0.0
+    },
+    "personnelWarnings": [],
+    "mediaRetrievedAt": "2026-12-23T19:38:04.712204+00:00",
+    "qbNames": {
+      "home": "Trevor Lawrence",
+      "away": "Jayden Daniels"
+    },
+    "provisionalPlayerRules": true,
+    "appliedLayerDeltas": {
+      "elo": 0.1509857,
+      "form": 0.0682143,
+      "qb-statistical": 0.00197
+    },
+    "layerExplanationStatus": "provisional",
+    "verificationLevel": "review",
+    "verificationAt": "2026-12-23T19:38:04.712204+00:00",
+    "verificationIssues": [
+      "JAX: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
+      "WAS: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
+    ],
+    "reportMirrorStatus": "unavailable",
+    "reportTimestampBasis": {
+      "home": "unavailable",
+      "away": "unavailable"
+    }
+  },
+  {
+    "gameId": "2026_17_LV_ARI",
+    "kickoff": "2027-01-03T21:05:00+00:00",
+    "recordedAt": "2026-12-23T19:38:04.712204+00:00",
+    "kind": "refresh",
+    "origin": "automated-verified-source-refresh",
+    "home": "ARI",
+    "away": "LV",
+    "homeProbability": 0.5397,
+    "baselineHomeProbability": 0.5397,
+    "predHome": 25.6,
+    "predAway": 24.6,
+    "predMargin": 0.9,
+    "predTotal": 50.2,
+    "model": "Elo + form (research overlays OFF)",
+    "overlayType": "none",
+    "personnelStatus": "future-week-monitor-only",
+    "personnelHomeDelta": 0.0,
+    "personnelMarginDelta": 0,
+    "personnelEvidence": [],
+    "prePersonnelProbability": null,
+    "provisionalPlayerApplied": false,
+    "personnelSourceMode": "fresh",
+    "personnelSourceObservedAt": "2026-12-23T19:38:04.712204+00:00",
+    "playerEffectDeltas": {
+      "qb-statistical": 0.0,
+      "qb-replacement": 0.0,
+      "other-injuries": 0.0
+    },
+    "personnelWarnings": [],
+    "mediaRetrievedAt": "2026-12-23T19:38:04.712204+00:00",
+    "qbNames": {
+      "home": "Carson Beck",
+      "away": "Fernando Mendoza"
+    },
+    "provisionalPlayerRules": true,
+    "appliedLayerDeltas": {
+      "elo": 0.0288756,
+      "form": 0.0108244
+    },
+    "layerExplanationStatus": "model-derived",
+    "verificationLevel": "review",
+    "verificationAt": "2026-12-23T19:38:04.712204+00:00",
+    "verificationIssues": [
+      "ARI: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
+      "LV: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
+    ],
+    "reportMirrorStatus": "unavailable",
+    "reportTimestampBasis": {
+      "home": "unavailable",
+      "away": "unavailable"
+    }
+  },
+  {
+    "gameId": "2026_17_DET_CHI",
+    "kickoff": "2027-01-03T21:25:00+00:00",
+    "recordedAt": "2026-12-23T19:38:04.712204+00:00",
+    "kind": "refresh",
+    "origin": "automated-verified-source-refresh",
+    "home": "CHI",
+    "away": "DET",
+    "homeProbability": 0.55793,
+    "baselineHomeProbability": 0.5594,
+    "predHome": 25.2,
+    "predAway": 23.4,
+    "predMargin": 1.75,
+    "predTotal": 48.6,
+    "model": "Elo + form (research overlays OFF) + provisional QB/replacement and injury context",
+    "overlayType": "none",
+    "personnelStatus": "statistical QB — PROVISIONAL",
+    "personnelHomeDelta": -0.00147,
+    "personnelMarginDelta": -0.054,
+    "personnelEvidence": [
+      {
+        "team": "CHI vs DET",
+        "side": "both",
+        "kind": "qb-efficiency",
+        "player": "Historical QB matchup",
+        "status": "Pregame EPA / sack / starter-change features",
+        "pointsAgainstTeam": 0.054,
+        "evidence": "Earlier completed-season statistical QB calibration only",
+        "assumption": "Provisional research effect (not certified starter or prospectively validated)"
+      }
+    ],
+    "prePersonnelProbability": 0.5594,
+    "provisionalPlayerApplied": true,
+    "personnelSourceMode": "fresh",
+    "personnelSourceObservedAt": "2026-12-23T19:38:04.712204+00:00",
+    "playerEffectDeltas": {
+      "qb-statistical": -0.00147,
+      "qb-replacement": 0.0,
+      "other-injuries": 0.0
+    },
+    "personnelWarnings": [],
+    "mediaRetrievedAt": "2026-12-23T19:38:04.712204+00:00",
+    "qbNames": {
+      "home": "Caleb Williams",
+      "away": "Jared Goff"
+    },
+    "provisionalPlayerRules": true,
+    "appliedLayerDeltas": {
+      "elo": 0.0390769,
+      "form": 0.0203231,
+      "qb-statistical": -0.00147
+    },
+    "layerExplanationStatus": "provisional",
+    "verificationLevel": "review",
+    "verificationAt": "2026-12-23T19:38:04.712204+00:00",
+    "verificationIssues": [
+      "CHI: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
+      "DET: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
+    ],
+    "reportMirrorStatus": "unavailable",
+    "reportTimestampBasis": {
+      "home": "unavailable",
+      "away": "unavailable"
+    }
+  },
+  {
+    "gameId": "2026_17_PHI_SF",
+    "kickoff": "2027-01-04T01:20:00+00:00",
+    "recordedAt": "2026-12-23T19:38:04.712204+00:00",
+    "kind": "refresh",
+    "origin": "automated-verified-source-refresh",
+    "home": "SF",
+    "away": "PHI",
+    "homeProbability": 0.8136,
+    "baselineHomeProbability": 0.8136,
+    "predHome": 28.8,
+    "predAway": 18.7,
+    "predMargin": 10.1,
+    "predTotal": 47.4,
+    "model": "Elo + form (research overlays OFF)",
+    "overlayType": "none",
+    "personnelStatus": "future-week-monitor-only",
+    "personnelHomeDelta": 0.0,
+    "personnelMarginDelta": 0,
+    "personnelEvidence": [],
+    "prePersonnelProbability": null,
+    "provisionalPlayerApplied": false,
+    "personnelSourceMode": "fresh",
+    "personnelSourceObservedAt": "2026-12-23T19:38:04.712204+00:00",
+    "playerEffectDeltas": {
+      "qb-statistical": 0.0,
+      "qb-replacement": 0.0,
+      "other-injuries": 0.0
+    },
+    "personnelWarnings": [],
+    "mediaRetrievedAt": "2026-12-23T19:38:04.712204+00:00",
+    "qbNames": {
+      "home": "Brock Purdy",
+      "away": "Joe Milton III"
+    },
+    "provisionalPlayerRules": true,
+    "appliedLayerDeltas": {
+      "elo": 0.2064298,
+      "form": 0.1071702
+    },
+    "layerExplanationStatus": "model-derived",
+    "verificationLevel": "hold",
+    "verificationAt": "2026-12-23T19:38:04.712204+00:00",
+    "verificationIssues": [
+      "PHI: nflverse and ESPN projected starting QBs disagree",
+      "SF: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
+      "PHI: Sleeper depth chart lists Tanner McKee as QB1, other charts project Joe Milton III",
+      "PHI: Sleeper lists projected QB Joe Milton III as DOUBTFUL",
+      "PHI: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
+    ],
+    "reportMirrorStatus": "unavailable",
+    "reportTimestampBasis": {
+      "home": "unavailable",
+      "away": "unavailable"
+    }
+  },
+  {
+    "gameId": "2026_17_HOU_GB",
+    "kickoff": "2027-01-05T01:15:00+00:00",
+    "recordedAt": "2026-12-23T19:38:04.712204+00:00",
+    "kind": "refresh",
+    "origin": "automated-verified-source-refresh",
+    "home": "GB",
+    "away": "HOU",
+    "homeProbability": 0.62616,
+    "baselineHomeProbability": 0.6197,
+    "predHome": 23.9,
+    "predAway": 20.3,
+    "predMargin": 3.65,
+    "predTotal": 44.1,
+    "model": "Elo + form (research overlays OFF) + provisional QB/replacement and injury context",
+    "overlayType": "none",
+    "personnelStatus": "statistical QB — PROVISIONAL",
+    "personnelHomeDelta": 0.00646,
+    "personnelMarginDelta": 0.25,
+    "personnelEvidence": [
+      {
+        "team": "GB vs HOU",
+        "side": "both",
+        "kind": "qb-efficiency",
+        "player": "Historical QB matchup",
+        "status": "Pregame EPA / sack / starter-change features",
+        "pointsAgainstTeam": -0.25,
+        "evidence": "Earlier completed-season statistical QB calibration only",
+        "assumption": "Provisional research effect (not certified starter or prospectively validated)"
+      }
+    ],
+    "prePersonnelProbability": 0.6197,
+    "provisionalPlayerApplied": true,
+    "personnelSourceMode": "fresh",
+    "personnelSourceObservedAt": "2026-12-23T19:38:04.712204+00:00",
+    "playerEffectDeltas": {
+      "qb-statistical": 0.00646,
+      "qb-replacement": 0.0,
+      "other-injuries": 0.0
+    },
+    "personnelWarnings": [],
+    "mediaRetrievedAt": "2026-12-23T19:38:04.712204+00:00",
+    "qbNames": {
+      "home": "Jordan Love",
+      "away": "C.J. Stroud"
+    },
+    "provisionalPlayerRules": true,
+    "appliedLayerDeltas": {
+      "elo": 0.0808844,
+      "form": 0.0388156,
+      "qb-statistical": 0.00646
+    },
+    "layerExplanationStatus": "provisional",
+    "verificationLevel": "review",
+    "verificationAt": "2026-12-23T19:38:04.712204+00:00",
+    "verificationIssues": [
+      "GB: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
+      "HOU: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
+    ],
+    "reportMirrorStatus": "unavailable",
+    "reportTimestampBasis": {
+      "home": "unavailable",
+      "away": "unavailable"
+    }
+  },
+  {
+    "gameId": "2026_18_ATL_CAR",
+    "kickoff": "2027-01-10T18:00:00+00:00",
+    "recordedAt": "2026-12-23T19:38:04.712204+00:00",
+    "kind": "refresh",
+    "origin": "automated-verified-source-refresh",
+    "home": "CAR",
+    "away": "ATL",
+    "homeProbability": 0.70302,
+    "baselineHomeProbability": 0.6823,
+    "predHome": 28.1,
+    "predAway": 20.9,
+    "predMargin": 7.29,
+    "predTotal": 49.1,
+    "model": "Elo + form (research overlays OFF) + provisional QB/replacement and injury context",
+    "overlayType": "none",
+    "personnelStatus": "statistical QB — PROVISIONAL",
+    "personnelHomeDelta": 0.02072,
+    "personnelMarginDelta": 0.885,
+    "personnelEvidence": [
+      {
+        "team": "CAR vs ATL",
+        "side": "both",
+        "kind": "qb-efficiency",
+        "player": "Historical QB matchup",
+        "status": "Pregame EPA / sack / starter-change features",
+        "pointsAgainstTeam": -0.885,
+        "evidence": "Earlier completed-season statistical QB calibration only",
+        "assumption": "Provisional research effect (not certified starter or prospectively validated)"
+      }
+    ],
+    "prePersonnelProbability": 0.6823,
+    "provisionalPlayerApplied": true,
+    "personnelSourceMode": "fresh",
+    "personnelSourceObservedAt": "2026-12-23T19:38:04.712204+00:00",
+    "playerEffectDeltas": {
+      "qb-statistical": 0.02072,
+      "qb-replacement": 0.0,
+      "other-injuries": 0.0
+    },
+    "personnelWarnings": [],
+    "mediaRetrievedAt": "2026-12-23T19:38:04.712204+00:00",
+    "qbNames": {
+      "home": "Bryce Young",
+      "away": "Daniel Jones"
+    },
+    "provisionalPlayerRules": true,
+    "appliedLayerDeltas": {
+      "elo": 0.110579,
+      "form": 0.071721,
+      "qb-statistical": 0.02072
+    },
+    "layerExplanationStatus": "provisional",
+    "verificationLevel": "review",
+    "verificationAt": "2026-12-23T19:38:04.712204+00:00",
+    "verificationIssues": [
+      "CAR: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
+      "ATL: Sleeper depth chart lists Andy Dalton as QB1, other charts project Daniel Jones",
+      "ATL: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
+    ],
+    "reportMirrorStatus": "unavailable",
+    "reportTimestampBasis": {
+      "home": "unavailable",
+      "away": "unavailable"
+    }
+  },
+  {
+    "gameId": "2026_18_CHI_MIN",
+    "kickoff": "2027-01-10T18:00:00+00:00",
+    "recordedAt": "2026-12-23T19:38:04.712204+00:00",
+    "kind": "refresh",
+    "origin": "automated-verified-source-refresh",
+    "home": "MIN",
+    "away": "CHI",
+    "homeProbability": 0.53706,
+    "baselineHomeProbability": 0.5411,
+    "predHome": 22.7,
+    "predAway": 21.7,
+    "predMargin": 1.05,
+    "predTotal": 44.4,
+    "model": "Elo + form (research overlays OFF) + provisional QB/replacement and injury context",
+    "overlayType": "none",
+    "personnelStatus": "statistical QB — PROVISIONAL",
+    "personnelHomeDelta": -0.00404,
+    "personnelMarginDelta": -0.148,
+    "personnelEvidence": [
+      {
+        "team": "MIN vs CHI",
+        "side": "both",
+        "kind": "qb-efficiency",
+        "player": "Historical QB matchup",
+        "status": "Pregame EPA / sack / starter-change features",
+        "pointsAgainstTeam": 0.148,
+        "evidence": "Earlier completed-season statistical QB calibration only",
+        "assumption": "Provisional research effect (not certified starter or prospectively validated)"
+      }
+    ],
+    "prePersonnelProbability": 0.5411,
+    "provisionalPlayerApplied": true,
+    "personnelSourceMode": "fresh",
+    "personnelSourceObservedAt": "2026-12-23T19:38:04.712204+00:00",
+    "playerEffectDeltas": {
+      "qb-statistical": -0.00404,
+      "qb-replacement": 0.0,
+      "other-injuries": 0.0
+    },
+    "personnelWarnings": [],
+    "mediaRetrievedAt": "2026-12-23T19:38:04.712204+00:00",
+    "qbNames": {
+      "home": "Kirk Cousins",
+      "away": "Caleb Williams"
+    },
+    "provisionalPlayerRules": true,
+    "appliedLayerDeltas": {
+      "elo": 0.0277097,
+      "form": 0.0133903,
+      "qb-statistical": -0.00404
+    },
+    "layerExplanationStatus": "provisional",
+    "verificationLevel": "review",
+    "verificationAt": "2026-12-23T19:38:04.712204+00:00",
+    "verificationIssues": [
+      "MIN: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
+      "CHI: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
+    ],
+    "reportMirrorStatus": "unavailable",
+    "reportTimestampBasis": {
+      "home": "unavailable",
+      "away": "unavailable"
+    }
+  },
+  {
+    "gameId": "2026_18_CLE_CIN",
+    "kickoff": "2027-01-10T18:00:00+00:00",
+    "recordedAt": "2026-12-23T19:38:04.712204+00:00",
+    "kind": "refresh",
+    "origin": "automated-verified-source-refresh",
+    "home": "CIN",
+    "away": "CLE",
+    "homeProbability": 0.64074,
+    "baselineHomeProbability": 0.6389,
+    "predHome": 23.5,
+    "predAway": 20.5,
+    "predMargin": 3.07,
+    "predTotal": 44.0,
+    "model": "Elo + form (research overlays OFF) + provisional QB/replacement and injury context",
+    "overlayType": "none",
+    "personnelStatus": "statistical QB — PROVISIONAL",
+    "personnelHomeDelta": 0.00184,
+    "personnelMarginDelta": 0.073,
+    "personnelEvidence": [
+      {
+        "team": "CIN vs CLE",
+        "side": "both",
+        "kind": "qb-efficiency",
+        "player": "Historical QB matchup",
+        "status": "Pregame EPA / sack / starter-change features",
+        "pointsAgainstTeam": -0.073,
+        "evidence": "Earlier completed-season statistical QB calibration only",
+        "assumption": "Provisional research effect (not certified starter or prospectively validated)"
+      }
+    ],
+    "prePersonnelProbability": 0.6389,
+    "provisionalPlayerApplied": true,
+    "personnelSourceMode": "fresh",
+    "personnelSourceObservedAt": "2026-12-23T19:38:04.712204+00:00",
+    "playerEffectDeltas": {
+      "qb-statistical": 0.00184,
+      "qb-replacement": 0.0,
+      "other-injuries": 0.0
+    },
+    "personnelWarnings": [],
+    "mediaRetrievedAt": "2026-12-23T19:38:04.712204+00:00",
+    "qbNames": {
+      "home": "Joe Burrow",
+      "away": "Shedeur Sanders"
+    },
+    "provisionalPlayerRules": true,
+    "appliedLayerDeltas": {
+      "elo": 0.1045004,
+      "form": 0.0343996,
+      "qb-statistical": 0.00184
+    },
+    "layerExplanationStatus": "provisional",
+    "verificationLevel": "review",
+    "verificationAt": "2026-12-23T19:38:04.712204+00:00",
+    "verificationIssues": [
+      "CIN: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
+      "CLE: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
+    ],
+    "reportMirrorStatus": "unavailable",
+    "reportTimestampBasis": {
+      "home": "unavailable",
+      "away": "unavailable"
+    }
+  },
+  {
+    "gameId": "2026_18_DAL_WAS",
+    "kickoff": "2027-01-10T18:00:00+00:00",
+    "recordedAt": "2026-12-23T19:38:04.712204+00:00",
+    "kind": "refresh",
+    "origin": "automated-verified-source-refresh",
+    "home": "WAS",
+    "away": "DAL",
+    "homeProbability": 0.59834,
+    "baselineHomeProbability": 0.6066,
+    "predHome": 26.6,
+    "predAway": 23.6,
+    "predMargin": 3.19,
+    "predTotal": 50.2,
+    "model": "Elo + form (research overlays OFF) + provisional QB/replacement and injury context",
+    "overlayType": "none",
+    "personnelStatus": "statistical QB — PROVISIONAL",
+    "personnelHomeDelta": -0.00826,
+    "personnelMarginDelta": -0.314,
+    "personnelEvidence": [
+      {
+        "team": "WAS vs DAL",
+        "side": "both",
+        "kind": "qb-efficiency",
+        "player": "Historical QB matchup",
+        "status": "Pregame EPA / sack / starter-change features",
+        "pointsAgainstTeam": 0.314,
+        "evidence": "Earlier completed-season statistical QB calibration only",
+        "assumption": "Provisional research effect (not certified starter or prospectively validated)"
+      }
+    ],
+    "prePersonnelProbability": 0.6066,
+    "provisionalPlayerApplied": true,
+    "personnelSourceMode": "fresh",
+    "personnelSourceObservedAt": "2026-12-23T19:38:04.712204+00:00",
+    "playerEffectDeltas": {
+      "qb-statistical": -0.00826,
+      "qb-replacement": 0.0,
+      "other-injuries": 0.0
+    },
+    "personnelWarnings": [],
+    "mediaRetrievedAt": "2026-12-23T19:38:04.712204+00:00",
+    "qbNames": {
+      "home": "Jayden Daniels",
+      "away": "Dak Prescott"
+    },
+    "provisionalPlayerRules": true,
+    "appliedLayerDeltas": {
+      "elo": 0.0670343,
+      "form": 0.0395657,
+      "qb-statistical": -0.00826
+    },
+    "layerExplanationStatus": "provisional",
+    "verificationLevel": "review",
+    "verificationAt": "2026-12-23T19:38:04.712204+00:00",
+    "verificationIssues": [
+      "WAS: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
+      "DAL: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
+    ],
+    "reportMirrorStatus": "unavailable",
+    "reportTimestampBasis": {
+      "home": "unavailable",
+      "away": "unavailable"
+    }
+  },
+  {
+    "gameId": "2026_18_DET_GB",
+    "kickoff": "2027-01-10T18:00:00+00:00",
+    "recordedAt": "2026-12-23T19:38:04.712204+00:00",
+    "kind": "refresh",
+    "origin": "automated-verified-source-refresh",
+    "home": "GB",
+    "away": "DET",
+    "homeProbability": 0.47632,
+    "baselineHomeProbability": 0.4748,
+    "predHome": 24.0,
+    "predAway": 23.7,
+    "predMargin": 0.35,
+    "predTotal": 47.7,
+    "model": "Elo + form (research overlays OFF) + provisional QB/replacement and injury context",
+    "overlayType": "none",
+    "personnelStatus": "statistical QB — PROVISIONAL",
+    "personnelHomeDelta": 0.00152,
+    "personnelMarginDelta": 0.055,
+    "personnelEvidence": [
+      {
+        "team": "GB vs DET",
+        "side": "both",
+        "kind": "qb-efficiency",
+        "player": "Historical QB matchup",
+        "status": "Pregame EPA / sack / starter-change features",
+        "pointsAgainstTeam": -0.055,
+        "evidence": "Earlier completed-season statistical QB calibration only",
+        "assumption": "Provisional research effect (not certified starter or prospectively validated)"
+      }
+    ],
+    "prePersonnelProbability": 0.4748,
+    "provisionalPlayerApplied": true,
+    "personnelSourceMode": "fresh",
+    "personnelSourceObservedAt": "2026-12-23T19:38:04.712204+00:00",
+    "playerEffectDeltas": {
+      "qb-statistical": 0.00152,
+      "qb-replacement": 0.0,
+      "other-injuries": 0.0
+    },
+    "personnelWarnings": [],
+    "mediaRetrievedAt": "2026-12-23T19:38:04.712204+00:00",
+    "qbNames": {
+      "home": "Jordan Love",
+      "away": "Jared Goff"
+    },
+    "provisionalPlayerRules": true,
+    "appliedLayerDeltas": {
+      "elo": -0.0289441,
+      "form": 0.0037441,
+      "qb-statistical": 0.00152
+    },
+    "layerExplanationStatus": "provisional",
+    "verificationLevel": "review",
+    "verificationAt": "2026-12-23T19:38:04.712204+00:00",
+    "verificationIssues": [
+      "GB: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
+      "DET: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
+    ],
+    "reportMirrorStatus": "unavailable",
+    "reportTimestampBasis": {
+      "home": "unavailable",
+      "away": "unavailable"
+    }
+  },
+  {
+    "gameId": "2026_18_JAX_IND",
+    "kickoff": "2027-01-10T18:00:00+00:00",
+    "recordedAt": "2026-12-23T19:38:04.712204+00:00",
+    "kind": "refresh",
+    "origin": "automated-verified-source-refresh",
+    "home": "IND",
+    "away": "JAX",
+    "homeProbability": 0.34362,
+    "baselineHomeProbability": 0.3466,
+    "predHome": 19.2,
+    "predAway": 22.7,
+    "predMargin": -3.32,
+    "predTotal": 41.9,
+    "model": "Elo + form (research overlays OFF) + provisional QB/replacement and injury context",
+    "overlayType": "none",
+    "personnelStatus": "statistical QB — PROVISIONAL",
+    "personnelHomeDelta": -0.00298,
+    "personnelMarginDelta": -0.12,
+    "personnelEvidence": [
+      {
+        "team": "IND vs JAX",
+        "side": "both",
+        "kind": "qb-efficiency",
+        "player": "Historical QB matchup",
+        "status": "Pregame EPA / sack / starter-change features",
+        "pointsAgainstTeam": 0.12,
+        "evidence": "Earlier completed-season statistical QB calibration only",
+        "assumption": "Provisional research effect (not certified starter or prospectively validated)"
+      }
+    ],
+    "prePersonnelProbability": 0.3466,
+    "provisionalPlayerApplied": true,
+    "personnelSourceMode": "fresh",
+    "personnelSourceObservedAt": "2026-12-23T19:38:04.712204+00:00",
+    "playerEffectDeltas": {
+      "qb-statistical": -0.00298,
+      "qb-replacement": 0.0,
+      "other-injuries": 0.0
+    },
+    "personnelWarnings": [],
+    "mediaRetrievedAt": "2026-12-23T19:38:04.712204+00:00",
+    "qbNames": {
+      "home": "Anthony Richardson Sr.",
+      "away": "Trevor Lawrence"
+    },
+    "provisionalPlayerRules": true,
+    "appliedLayerDeltas": {
+      "elo": -0.1163332,
+      "form": -0.0370668,
+      "qb-statistical": -0.00298
+    },
+    "layerExplanationStatus": "provisional",
+    "verificationLevel": "review",
+    "verificationAt": "2026-12-23T19:38:04.712204+00:00",
+    "verificationIssues": [
+      "IND: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
+      "JAX: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
+    ],
+    "reportMirrorStatus": "unavailable",
+    "reportTimestampBasis": {
+      "home": "unavailable",
+      "away": "unavailable"
+    }
+  },
+  {
+    "gameId": "2026_18_LAC_DEN",
+    "kickoff": "2027-01-10T18:00:00+00:00",
+    "recordedAt": "2026-12-23T19:38:04.712204+00:00",
+    "kind": "refresh",
+    "origin": "automated-verified-source-refresh",
+    "home": "DEN",
+    "away": "LAC",
+    "homeProbability": 0.79465,
+    "baselineHomeProbability": 0.7907,
+    "predHome": 27.6,
+    "predAway": 19.3,
+    "predMargin": 8.32,
+    "predTotal": 47.0,
+    "model": "Elo + form (research overlays OFF) + provisional QB/replacement and injury context",
+    "overlayType": "none",
+    "personnelStatus": "statistical QB — PROVISIONAL",
+    "personnelHomeDelta": 0.00395,
+    "personnelMarginDelta": 0.219,
+    "personnelEvidence": [
+      {
+        "team": "DEN vs LAC",
+        "side": "both",
+        "kind": "qb-efficiency",
+        "player": "Historical QB matchup",
+        "status": "Pregame EPA / sack / starter-change features",
+        "pointsAgainstTeam": -0.219,
+        "evidence": "Earlier completed-season statistical QB calibration only",
+        "assumption": "Provisional research effect (not certified starter or prospectively validated)"
+      }
+    ],
+    "prePersonnelProbability": 0.7907,
+    "provisionalPlayerApplied": true,
+    "personnelSourceMode": "fresh",
+    "personnelSourceObservedAt": "2026-12-23T19:38:04.712204+00:00",
+    "playerEffectDeltas": {
+      "qb-statistical": 0.00395,
+      "qb-replacement": 0.0,
+      "other-injuries": 0.0
+    },
+    "personnelWarnings": [],
+    "mediaRetrievedAt": "2026-12-23T19:38:04.712204+00:00",
+    "qbNames": {
+      "home": "Bo Nix",
+      "away": "Justin Herbert"
+    },
+    "provisionalPlayerRules": true,
+    "appliedLayerDeltas": {
+      "elo": 0.2019186,
+      "form": 0.0887814,
+      "qb-statistical": 0.00395
+    },
+    "layerExplanationStatus": "provisional",
+    "verificationLevel": "review",
+    "verificationAt": "2026-12-23T19:38:04.712204+00:00",
+    "verificationIssues": [
+      "DEN: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
+      "LAC: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
+    ],
+    "reportMirrorStatus": "unavailable",
+    "reportTimestampBasis": {
+      "home": "unavailable",
+      "away": "unavailable"
+    }
+  },
+  {
+    "gameId": "2026_18_LV_KC",
+    "kickoff": "2027-01-10T18:00:00+00:00",
+    "recordedAt": "2026-12-23T19:38:04.712204+00:00",
+    "kind": "refresh",
+    "origin": "automated-verified-source-refresh",
+    "home": "KC",
+    "away": "LV",
+    "homeProbability": 0.76823,
+    "baselineHomeProbability": 0.7646,
+    "predHome": 27.1,
+    "predAway": 19.0,
+    "predMargin": 8.08,
+    "predTotal": 46.1,
+    "model": "Elo + form (research overlays OFF) + provisional QB/replacement and injury context",
+    "overlayType": "none",
+    "personnelStatus": "statistical QB — PROVISIONAL",
+    "personnelHomeDelta": 0.00363,
+    "personnelMarginDelta": 0.184,
+    "personnelEvidence": [
+      {
+        "team": "KC vs LV",
+        "side": "both",
+        "kind": "qb-efficiency",
+        "player": "Historical QB matchup",
+        "status": "Pregame EPA / sack / starter-change features",
+        "pointsAgainstTeam": -0.184,
+        "evidence": "Earlier completed-season statistical QB calibration only",
+        "assumption": "Provisional research effect (not certified starter or prospectively validated)"
+      }
+    ],
+    "prePersonnelProbability": 0.7646,
+    "provisionalPlayerApplied": true,
+    "personnelSourceMode": "fresh",
+    "personnelSourceObservedAt": "2026-12-23T19:38:04.712204+00:00",
+    "playerEffectDeltas": {
+      "qb-statistical": 0.00363,
+      "qb-replacement": 0.0,
+      "other-injuries": 0.0
+    },
+    "personnelWarnings": [],
+    "mediaRetrievedAt": "2026-12-23T19:38:04.712204+00:00",
+    "qbNames": {
+      "home": "Patrick Mahomes",
+      "away": "Fernando Mendoza"
+    },
+    "provisionalPlayerRules": true,
+    "appliedLayerDeltas": {
+      "elo": 0.1784192,
+      "form": 0.0861808,
+      "qb-statistical": 0.00363
+    },
+    "layerExplanationStatus": "provisional",
+    "verificationLevel": "review",
+    "verificationAt": "2026-12-23T19:38:04.712204+00:00",
+    "verificationIssues": [
+      "KC: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)",
+      "LV: no prospective same-week NFL injury report with current timestamps (missing, stale or not published)"
+    ],
+    "reportMirrorStatus": "unavailable",
+    "reportTimestampBasis": {
+      "home": "unavailable",
+      "away": "unavailable"
+    }
   }
 ]
