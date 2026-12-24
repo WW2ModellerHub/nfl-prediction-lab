@@ -10643,6 +10643,62 @@
       },
       "trainingEligible": false,
       "source": "Live pre-kickoff pipeline capture, never a postgame reconstruction"
+    },
+    {
+      "captureVersion": 2,
+      "gameId": "2026_17_BAL_CIN",
+      "season": 2026,
+      "week": 17,
+      "kickoff": "2027-01-01T01:15:00+00:00",
+      "recordedAt": "2026-12-24T03:28:29.164253+00:00",
+      "window": "early",
+      "home": "CIN",
+      "away": "BAL",
+      "baselineHomeProbability": 0.6623,
+      "publishedHomeProbability": 0.66853,
+      "jointVersion": "joint-xgb-v2-2026-11-09",
+      "jointHomeProbability": 0.712218,
+      "jointMissingEvidence": [
+        "Timestamped historical injury archive",
+        "Archived pregame weather (no trained coefficient)"
+      ],
+      "weather": {
+        "status": "forecast",
+        "roof": "outdoors",
+        "stadiumId": "CIN00",
+        "source": "Open-Meteo",
+        "sourceRetrievedAt": "2026-12-24T03:28:29.164253+00:00",
+        "forecastFor": "2027-01-01T01:00:00+00:00",
+        "values": {
+          "temperatureC": 0.5,
+          "precipitationChancePct": 4.0,
+          "windMph": 4.1,
+          "gustMph": 5.1,
+          "snowfallCm": 0.0
+        }
+      },
+      "quarterbacks": {
+        "home": {
+          "id": "00-0036442",
+          "status": "Depth-chart QB (not a confirmed starter)",
+          "priorDropbacks": 312.0,
+          "priorEPA": 0.103
+        },
+        "away": {
+          "id": "00-0033119",
+          "status": "Depth-chart QB (not a confirmed starter)",
+          "priorDropbacks": 298.0,
+          "priorEPA": -0.082
+        }
+      },
+      "injuries": {
+        "status": "unavailable",
+        "asOf": null,
+        "observedFlagCounts": null,
+        "verifiedActiveRoster": false
+      },
+      "trainingEligible": false,
+      "source": "Live pre-kickoff pipeline capture, never a postgame reconstruction"
     }
   ]
 }
