@@ -10757,6 +10757,65 @@
       },
       "trainingEligible": false,
       "source": "Live pre-kickoff pipeline capture, never a postgame reconstruction"
+    },
+    {
+      "captureVersion": 2,
+      "gameId": "2026_16_GB_CHI",
+      "season": 2026,
+      "week": 16,
+      "kickoff": "2026-12-25T18:00:00+00:00",
+      "recordedAt": "2026-12-25T14:54:18.092740+00:00",
+      "window": "late",
+      "home": "CHI",
+      "away": "GB",
+      "baselineHomeProbability": 0.6527,
+      "publishedHomeProbability": 0.64997,
+      "jointVersion": "joint-xgb-v2-2026-11-09",
+      "jointHomeProbability": 0.596517,
+      "jointMissingEvidence": [
+        "Timestamped historical injury archive",
+        "Archived pregame weather (no trained coefficient)"
+      ],
+      "weather": {
+        "status": "forecast",
+        "roof": "outdoors",
+        "stadiumId": "CHI98",
+        "source": "Open-Meteo",
+        "sourceRetrievedAt": "2026-12-25T14:54:18.092740+00:00",
+        "forecastFor": "2026-12-25T18:00:00+00:00",
+        "values": {
+          "temperatureC": -0.8,
+          "precipitationChancePct": 0.0,
+          "windMph": 15.3,
+          "gustMph": 31.8,
+          "snowfallCm": 0.0
+        }
+      },
+      "quarterbacks": {
+        "home": {
+          "id": "00-0039918",
+          "status": "Depth-chart QB (not a confirmed starter)",
+          "priorDropbacks": 284.0,
+          "priorEPA": 0.093
+        },
+        "away": {
+          "id": "00-0036264",
+          "status": "Depth-chart QB (not a confirmed starter)",
+          "priorDropbacks": 285.0,
+          "priorEPA": 0.171
+        }
+      },
+      "injuries": {
+        "status": "snapshot-only",
+        "asOf": "2026-12-25T14:53:59.561774+00:00",
+        "observedFlagCounts": {
+          "home": 7,
+          "away": 4
+        },
+        "verifiedActiveRoster": false
+      },
+      "trainingEligible": false,
+      "source": "Live pre-kickoff pipeline capture, never a postgame reconstruction"
     }
   ]
 }
