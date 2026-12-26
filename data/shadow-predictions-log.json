@@ -1681,5 +1681,14 @@
     "baselineHomeProbability": 0.460829,
     "model": "joint-xgb-v2-2026-11-09",
     "researchOnly": true
+  },
+  {
+    "gameId": "2026_18_SEA_LA",
+    "kickoff": "2027-01-10T18:00:00+00:00",
+    "recordedAt": "2026-12-26T22:50:41.921727+00:00",
+    "homeProbability": 0.400035,
+    "baselineHomeProbability": 0.476057,
+    "model": "joint-xgb-v2-2026-11-09",
+    "researchOnly": true
   }
 ]

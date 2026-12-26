@@ -2398,5 +2398,20 @@
     "eligibleForBetting": false,
     "evidenceLevel": "review",
     "note": "First genuinely published provisional pick, not reconstructed"
+  },
+  {
+    "gameId": "2026_18_SEA_LA",
+    "home": "LA",
+    "away": "SEA",
+    "kickoff": "2027-01-10T18:00:00+00:00",
+    "recordedAt": "2026-12-26T22:50:41.921727+00:00",
+    "modelVersion": "primary-provisional-v2+joint-xgb-v2-2026-11-09",
+    "kind": "first-versioned-primary",
+    "homeProbability": 0.400035,
+    "originalHomeProbability": 0.4761,
+    "researchOnly": true,
+    "eligibleForBetting": false,
+    "evidenceLevel": "review",
+    "note": "First genuinely published provisional pick, not reconstructed"
   }
 ]
