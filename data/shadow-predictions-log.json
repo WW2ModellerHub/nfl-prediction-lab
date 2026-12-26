@@ -1663,5 +1663,23 @@
     "baselineHomeProbability": 0.823288,
     "model": "joint-xgb-v2-2026-11-09",
     "researchOnly": true
+  },
+  {
+    "gameId": "2026_18_PHI_NYG",
+    "kickoff": "2027-01-10T18:00:00+00:00",
+    "recordedAt": "2026-12-26T03:08:43.297717+00:00",
+    "homeProbability": 0.692117,
+    "baselineHomeProbability": 0.627098,
+    "model": "joint-xgb-v2-2026-11-09",
+    "researchOnly": true
+  },
+  {
+    "gameId": "2026_18_PIT_BAL",
+    "kickoff": "2027-01-10T18:00:00+00:00",
+    "recordedAt": "2026-12-26T03:08:43.297717+00:00",
+    "homeProbability": 0.447717,
+    "baselineHomeProbability": 0.460829,
+    "model": "joint-xgb-v2-2026-11-09",
+    "researchOnly": true
   }
 ]

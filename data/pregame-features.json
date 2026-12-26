@@ -10932,6 +10932,112 @@
       },
       "trainingEligible": false,
       "source": "Live pre-kickoff pipeline capture, never a postgame reconstruction"
+    },
+    {
+      "captureVersion": 2,
+      "gameId": "2026_17_WAS_JAX",
+      "season": 2026,
+      "week": 17,
+      "kickoff": "2027-01-02T21:30:00+00:00",
+      "recordedAt": "2026-12-26T03:08:43.297717+00:00",
+      "window": "early",
+      "home": "JAX",
+      "away": "WAS",
+      "baselineHomeProbability": 0.7192,
+      "publishedHomeProbability": 0.72117,
+      "jointVersion": "joint-xgb-v2-2026-11-09",
+      "jointHomeProbability": 0.749469,
+      "jointMissingEvidence": [
+        "Timestamped historical injury archive",
+        "Archived pregame weather (no trained coefficient)"
+      ],
+      "weather": {
+        "status": "forecast",
+        "roof": "outdoors",
+        "stadiumId": "JAX00",
+        "source": "Open-Meteo",
+        "sourceRetrievedAt": "2026-12-26T03:08:43.297717+00:00",
+        "forecastFor": "2027-01-02T21:00:00+00:00",
+        "values": {
+          "temperatureC": 20.8,
+          "precipitationChancePct": 2.0,
+          "windMph": 4.3,
+          "gustMph": 4.3,
+          "snowfallCm": 0.0
+        }
+      },
+      "quarterbacks": {
+        "home": {
+          "id": "00-0036971",
+          "status": "Depth-chart QB (not a confirmed starter)",
+          "priorDropbacks": 270.0,
+          "priorEPA": 0.004
+        },
+        "away": {
+          "id": "00-0039910",
+          "status": "Depth-chart QB (not a confirmed starter)",
+          "priorDropbacks": 219.0,
+          "priorEPA": -0.055
+        }
+      },
+      "injuries": {
+        "status": "unavailable",
+        "asOf": null,
+        "observedFlagCounts": null,
+        "verifiedActiveRoster": false
+      },
+      "trainingEligible": false,
+      "source": "Live pre-kickoff pipeline capture, never a postgame reconstruction"
+    },
+    {
+      "captureVersion": 2,
+      "gameId": "2026_17_KC_LAC",
+      "season": 2026,
+      "week": 17,
+      "kickoff": "2027-01-03T01:00:00+00:00",
+      "recordedAt": "2026-12-26T03:08:43.297717+00:00",
+      "window": "early",
+      "home": "LAC",
+      "away": "KC",
+      "baselineHomeProbability": 0.3926,
+      "publishedHomeProbability": 0.38768,
+      "jointVersion": "joint-xgb-v2-2026-11-09",
+      "jointHomeProbability": 0.325177,
+      "jointMissingEvidence": [
+        "Timestamped historical injury archive",
+        "Archived pregame weather (no trained coefficient)"
+      ],
+      "weather": {
+        "status": "indoor",
+        "roof": "dome",
+        "stadiumId": "LAX01",
+        "source": null,
+        "sourceRetrievedAt": null,
+        "forecastFor": null,
+        "values": {}
+      },
+      "quarterbacks": {
+        "home": {
+          "id": "00-0036355",
+          "status": "Depth-chart QB (not a confirmed starter)",
+          "priorDropbacks": 263.0,
+          "priorEPA": -0.054
+        },
+        "away": {
+          "id": "00-0033873",
+          "status": "Depth-chart QB (not a confirmed starter)",
+          "priorDropbacks": 289.0,
+          "priorEPA": 0.074
+        }
+      },
+      "injuries": {
+        "status": "unavailable",
+        "asOf": null,
+        "observedFlagCounts": null,
+        "verifiedActiveRoster": false
+      },
+      "trainingEligible": false,
+      "source": "Live pre-kickoff pipeline capture, never a postgame reconstruction"
     }
   ]
 }
