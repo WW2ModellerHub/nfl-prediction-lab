@@ -1690,5 +1690,14 @@
     "baselineHomeProbability": 0.476057,
     "model": "joint-xgb-v2-2026-11-09",
     "researchOnly": true
+  },
+  {
+    "gameId": "2026_18_SF_ARI",
+    "kickoff": "2027-01-10T18:00:00+00:00",
+    "recordedAt": "2026-12-27T02:41:08.660535+00:00",
+    "homeProbability": 0.174103,
+    "baselineHomeProbability": 0.219328,
+    "model": "joint-xgb-v2-2026-11-09",
+    "researchOnly": true
   }
 ]
