@@ -12354,6 +12354,62 @@
       },
       "trainingEligible": false,
       "source": "Live pre-kickoff pipeline capture, never a postgame reconstruction"
+    },
+    {
+      "captureVersion": 2,
+      "gameId": "2026_17_HOU_GB",
+      "season": 2026,
+      "week": 17,
+      "kickoff": "2027-01-05T01:15:00+00:00",
+      "recordedAt": "2026-12-28T02:57:27.271922+00:00",
+      "window": "early",
+      "home": "GB",
+      "away": "HOU",
+      "baselineHomeProbability": 0.596,
+      "publishedHomeProbability": 0.60272,
+      "jointVersion": "joint-xgb-v2-2026-11-09",
+      "jointHomeProbability": 0.622863,
+      "jointMissingEvidence": [
+        "Timestamped historical injury archive",
+        "Archived pregame weather (no trained coefficient)"
+      ],
+      "weather": {
+        "status": "forecast",
+        "roof": "outdoors",
+        "stadiumId": "GNB00",
+        "source": "Open-Meteo",
+        "sourceRetrievedAt": "2026-12-28T02:57:27.271922+00:00",
+        "forecastFor": "2027-01-05T01:00:00+00:00",
+        "values": {
+          "temperatureC": 1.5,
+          "precipitationChancePct": 25.0,
+          "windMph": 13.7,
+          "gustMph": 28.6,
+          "snowfallCm": 0.0
+        }
+      },
+      "quarterbacks": {
+        "home": {
+          "id": "00-0036264",
+          "status": "Depth-chart QB (not a confirmed starter)",
+          "priorDropbacks": 278.0,
+          "priorEPA": 0.167
+        },
+        "away": {
+          "id": "00-0039163",
+          "status": "Depth-chart QB (not a confirmed starter)",
+          "priorDropbacks": 317.0,
+          "priorEPA": -0.019
+        }
+      },
+      "injuries": {
+        "status": "unavailable",
+        "asOf": null,
+        "observedFlagCounts": null,
+        "verifiedActiveRoster": false
+      },
+      "trainingEligible": false,
+      "source": "Live pre-kickoff pipeline capture, never a postgame reconstruction"
     }
   ]
 }

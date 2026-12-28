@@ -2458,5 +2458,20 @@
     "eligibleForBetting": false,
     "evidenceLevel": "review",
     "note": "First genuinely published provisional pick, not reconstructed"
+  },
+  {
+    "gameId": "2026_18_MIA_NE",
+    "home": "NE",
+    "away": "MIA",
+    "kickoff": "2027-01-10T18:00:00+00:00",
+    "recordedAt": "2026-12-28T02:57:27.271922+00:00",
+    "modelVersion": "primary-provisional-v2+joint-xgb-v2-2026-11-09",
+    "kind": "first-versioned-primary",
+    "homeProbability": 0.80581,
+    "originalHomeProbability": 0.78085,
+    "researchOnly": true,
+    "eligibleForBetting": false,
+    "evidenceLevel": "review",
+    "note": "First genuinely published provisional pick, not reconstructed"
   }
 ]
