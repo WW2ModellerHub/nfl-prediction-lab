@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-29T04:43:15.862848+00:00",
+  "generatedAt": "2026-12-29T15:52:31.753044+00:00",
   "status": "production-pipeline-snapshot",
   "source": {
     "url": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
     "latestFinalAt": "2026-12-29T01:15:00+00:00",
-    "sha256": "1c4d6cab581137611fd524f48a0c797d98f7199b2bdde5642754a41e2995d320",
-    "downloadedAt": "2026-12-29T04:42:56.252871+00:00",
+    "sha256": "68a1a128bbd2006267d4debe6cc8af1cb87d174296e2fa04e83cb6004d0bef3f",
+    "downloadedAt": "2026-12-29T15:52:11.091707+00:00",
     "parsedGames": 7548,
     "status": "verified",
     "previousSourceFailures": []
@@ -14,7 +14,7 @@
   "latestResultAt": "2026-12-29T01:15:00+00:00",
   "baseline": {
     "status": "historical-score-audit",
-    "asOf": "2026-12-29T04:43:06.028985+00:00",
+    "asOf": "2026-12-29T15:52:21.086299+00:00",
     "sample": "Completed 2024+ games, excluding tied games from two-way winner metrics",
     "model": "Reconstructed Elo + scoring-form baseline only; advanced overlays not included",
     "marketDefinition": "Retrospective closing two-way American moneyline, converted to no-vig probability",
@@ -770,7 +770,7 @@
       "A qualified candidate is research-only; live forecasts, markets and player availability weights are unchanged.",
       "Coverage requires nflverse play-by-play from completed earlier games; schedules-only refreshes cannot recompute this audit."
     ],
-    "generatedAt": "2026-12-29T04:43:06.028985+00:00",
+    "generatedAt": "2026-12-29T15:52:21.086299+00:00",
     "sourceStatus": "loaded",
     "requestedSeasons": [
       2019,
@@ -919,10 +919,10 @@
   "qbReplacementSource": {
     "status": "full-source-review",
     "counts": {
-      "statisticalQB": 26,
+      "statisticalQB": 28,
       "replacementQB": 0,
       "otherInjuries": 0,
-      "conditionalQBScenarios": 4,
+      "conditionalQBScenarios": 3,
       "suppressedOverlappingQB": 0
     },
     "notes": "Projected QB change alone never confirms an absence or triggers the full replacement-point adjustment. Conditional scenarios are unvalidated; dated media reporting required for activation."
@@ -930,7 +930,7 @@
   "qbEvidenceSource": {
     "status": "loaded",
     "source": "ESPN team-specific depthcharts and QB rosters (unofficial)",
-    "observationTime": "2026-12-29T04:43:12.275946+00:00",
+    "observationTime": "2026-12-29T15:52:29.483370+00:00",
     "selectedTeams": [
       "ARI",
       "ATL",
@@ -971,40 +971,6 @@
     "rosterQBCandidates": 112,
     "errors": {},
     "responseKeys": {
-      "ATL": {
-        "depth": [
-          "depthchart",
-          "season",
-          "status",
-          "team",
-          "timestamp"
-        ],
-        "roster": [
-          "athletes",
-          "coach",
-          "season",
-          "status",
-          "team",
-          "timestamp"
-        ]
-      },
-      "BAL": {
-        "depth": [
-          "depthchart",
-          "season",
-          "status",
-          "team",
-          "timestamp"
-        ],
-        "roster": [
-          "athletes",
-          "coach",
-          "season",
-          "status",
-          "team",
-          "timestamp"
-        ]
-      },
       "BUF": {
         "depth": [
           "depthchart",
@@ -1022,7 +988,41 @@
           "timestamp"
         ]
       },
+      "ATL": {
+        "depth": [
+          "depthchart",
+          "season",
+          "status",
+          "team",
+          "timestamp"
+        ],
+        "roster": [
+          "athletes",
+          "coach",
+          "season",
+          "status",
+          "team",
+          "timestamp"
+        ]
+      },
       "ARI": {
+        "depth": [
+          "depthchart",
+          "season",
+          "status",
+          "team",
+          "timestamp"
+        ],
+        "roster": [
+          "athletes",
+          "coach",
+          "season",
+          "status",
+          "team",
+          "timestamp"
+        ]
+      },
+      "BAL": {
         "depth": [
           "depthchart",
           "season",
@@ -1090,7 +1090,7 @@
           "timestamp"
         ]
       },
-      "DAL": {
+      "CLE": {
         "depth": [
           "depthchart",
           "season",
@@ -1107,7 +1107,7 @@
           "timestamp"
         ]
       },
-      "CLE": {
+      "DAL": {
         "depth": [
           "depthchart",
           "season",
@@ -1158,40 +1158,6 @@
           "timestamp"
         ]
       },
-      "HOU": {
-        "depth": [
-          "depthchart",
-          "season",
-          "status",
-          "team",
-          "timestamp"
-        ],
-        "roster": [
-          "athletes",
-          "coach",
-          "season",
-          "status",
-          "team",
-          "timestamp"
-        ]
-      },
-      "JAX": {
-        "depth": [
-          "depthchart",
-          "season",
-          "status",
-          "team",
-          "timestamp"
-        ],
-        "roster": [
-          "athletes",
-          "coach",
-          "season",
-          "status",
-          "team",
-          "timestamp"
-        ]
-      },
       "GB": {
         "depth": [
           "depthchart",
@@ -1209,7 +1175,41 @@
           "timestamp"
         ]
       },
+      "HOU": {
+        "depth": [
+          "depthchart",
+          "season",
+          "status",
+          "team",
+          "timestamp"
+        ],
+        "roster": [
+          "athletes",
+          "coach",
+          "season",
+          "status",
+          "team",
+          "timestamp"
+        ]
+      },
       "IND": {
+        "depth": [
+          "depthchart",
+          "season",
+          "status",
+          "team",
+          "timestamp"
+        ],
+        "roster": [
+          "athletes",
+          "coach",
+          "season",
+          "status",
+          "team",
+          "timestamp"
+        ]
+      },
+      "JAX": {
         "depth": [
           "depthchart",
           "season",
@@ -1294,23 +1294,6 @@
           "timestamp"
         ]
       },
-      "MIA": {
-        "depth": [
-          "depthchart",
-          "season",
-          "status",
-          "team",
-          "timestamp"
-        ],
-        "roster": [
-          "athletes",
-          "coach",
-          "season",
-          "status",
-          "team",
-          "timestamp"
-        ]
-      },
       "MIN": {
         "depth": [
           "depthchart",
@@ -1328,24 +1311,7 @@
           "timestamp"
         ]
       },
-      "NE": {
-        "depth": [
-          "depthchart",
-          "season",
-          "status",
-          "team",
-          "timestamp"
-        ],
-        "roster": [
-          "athletes",
-          "coach",
-          "season",
-          "status",
-          "team",
-          "timestamp"
-        ]
-      },
-      "NYJ": {
+      "MIA": {
         "depth": [
           "depthchart",
           "season",
@@ -1396,7 +1362,41 @@
           "timestamp"
         ]
       },
+      "NE": {
+        "depth": [
+          "depthchart",
+          "season",
+          "status",
+          "team",
+          "timestamp"
+        ],
+        "roster": [
+          "athletes",
+          "coach",
+          "season",
+          "status",
+          "team",
+          "timestamp"
+        ]
+      },
       "PIT": {
+        "depth": [
+          "depthchart",
+          "season",
+          "status",
+          "team",
+          "timestamp"
+        ],
+        "roster": [
+          "athletes",
+          "coach",
+          "season",
+          "status",
+          "team",
+          "timestamp"
+        ]
+      },
+      "NYJ": {
         "depth": [
           "depthchart",
           "season",
@@ -1430,7 +1430,41 @@
           "timestamp"
         ]
       },
+      "SEA": {
+        "depth": [
+          "depthchart",
+          "season",
+          "status",
+          "team",
+          "timestamp"
+        ],
+        "roster": [
+          "athletes",
+          "coach",
+          "season",
+          "status",
+          "team",
+          "timestamp"
+        ]
+      },
       "SF": {
+        "depth": [
+          "depthchart",
+          "season",
+          "status",
+          "team",
+          "timestamp"
+        ],
+        "roster": [
+          "athletes",
+          "coach",
+          "season",
+          "status",
+          "team",
+          "timestamp"
+        ]
+      },
+      "TEN": {
         "depth": [
           "depthchart",
           "season",
@@ -1464,41 +1498,7 @@
           "timestamp"
         ]
       },
-      "SEA": {
-        "depth": [
-          "depthchart",
-          "season",
-          "status",
-          "team",
-          "timestamp"
-        ],
-        "roster": [
-          "athletes",
-          "coach",
-          "season",
-          "status",
-          "team",
-          "timestamp"
-        ]
-      },
       "WAS": {
-        "depth": [
-          "depthchart",
-          "season",
-          "status",
-          "team",
-          "timestamp"
-        ],
-        "roster": [
-          "athletes",
-          "coach",
-          "season",
-          "status",
-          "team",
-          "timestamp"
-        ]
-      },
-      "TEN": {
         "depth": [
           "depthchart",
           "season",
@@ -2003,7 +2003,7 @@
       "source": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
       "sourceType": "official-report-derived-mirror",
       "officialReference": "https://www.nfl.com/injuries/",
-      "observedAt": "2026-12-29T04:43:15.841873+00:00",
+      "observedAt": "2026-12-29T15:52:31.662922+00:00",
       "records": 5208,
       "dated": 0,
       "snapshotObserved": 5208,
@@ -2014,8 +2014,8 @@
     },
     "qualityCounts": {
       "checked": 0,
-      "review": 30,
-      "hold": 2,
+      "review": 32,
+      "hold": 0,
       "closed": 0
     },
     "note": "Weekly official game-status fields are accessed from nflverse mirror; no direct NFL.com starting lineup or inactive-list feed is connected. Forecasts on hold cannot trigger value alerts."
@@ -2032,7 +2032,7 @@
       "venue-unmapped": 2
     },
     "errors": [],
-    "asOf": "2026-12-29T04:43:15.862848+00:00"
+    "asOf": "2026-12-29T15:52:31.753044+00:00"
   },
   "prospectiveFeatureArchive": {
     "status": "recorded",
@@ -2046,7 +2046,7 @@
   "primaryForecastSummary": {
     "status": "provisional-active",
     "modelVersion": "primary-provisional-v2+joint-xgb-v2-2026-11-09",
-    "upcomingProvisional": 25,
+    "upcomingProvisional": 24,
     "firstRecordedPicks": 125,
     "legacyVersionPicks": 40,
     "newRecords": 0,
@@ -2091,7 +2091,7 @@
   },
   "qbSource": {
     "status": "loaded",
-    "games": 2199,
+    "games": 2200,
     "source": "Same nflverse PBP downloaded for tactical engine"
   },
   "injurySource": {
@@ -2104,7 +2104,7 @@
       "2025: ValueError: No timestamped report rows; undated historical records are not backdated"
     ],
     "source": "nflverse dated injuries_{season}.csv",
-    "asOf": "2026-12-29T04:43:00.861411+00:00",
+    "asOf": "2026-12-29T15:52:15.771194+00:00",
     "timestampBasis": "download-observation",
     "records": 5208
   },
@@ -2116,20 +2116,20 @@
     ],
     "errors": [],
     "source": "nflverse 2025+ timestamped depth_charts_{season}.parquet",
-    "records": 1525117
+    "records": 1527578
   },
   "additionalInjurySource": {
     "status": "loaded",
     "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-    "retrievedAt": "2026-12-29T04:43:05.969106+00:00",
-    "reportCount": 217,
+    "retrievedAt": "2026-12-29T15:52:20.998778+00:00",
+    "reportCount": 211,
     "teamsCovered": 32,
     "note": "Additional ESPN media injury watch; not an official NFL weekly practice report or gameday inactive list.",
     "inspection": {
       "groups": 32,
       "items": 800,
       "dated": 800,
-      "latestDate": "2026-12-29T04:32:00+00:00",
+      "latestDate": "2026-12-29T15:29:00+00:00",
       "statusSamples": [
         "Active",
         "Doubtful",
@@ -2151,6 +2151,7 @@
       "firstItemKeys": [
         "athlete",
         "date",
+        "details",
         "id",
         "longComment",
         "shortComment",
@@ -2167,8 +2168,8 @@
       2025,
       2026
     ],
-    "records": 48932,
-    "watchItemsEnriched": 406
+    "records": 49026,
+    "watchItemsEnriched": 398
   },
   "challengerValidation": {
     "status": "historical-research-candidate",
@@ -2280,9 +2281,9 @@
     "source": "Only immutable same-version, same-game pre-kickoff v2 research predictions. Legacy v1 results not mixed.",
     "researchOnly": true
   },
-  "recentKickoffsCount": 2,
+  "recentKickoffsCount": 1,
   "forecastRevisionSummary": {
-    "savedRevisions": 8672,
+    "savedRevisions": 8704,
     "gamesTracked": 151,
     "completedCompared": 118,
     "originalBrier": 0.206872,
@@ -4629,7 +4630,7 @@
   ],
   "predictionRecord": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-29T04:43:15.862848+00:00",
+    "generatedAt": "2026-12-29T15:52:31.753044+00:00",
     "status": "timestamped-forward-grading",
     "trackedGames": 151,
     "completed": {
@@ -8179,8 +8180,8 @@
         "originalRecordedAt": "2026-12-11T06:38:59.640002+00:00",
         "latestPick": "CIN",
         "latestProbability": 0.67602,
-        "latestRecordedAt": "2026-12-29T04:43:15.862848+00:00",
-        "revisions": 50
+        "latestRecordedAt": "2026-12-29T15:52:31.753044+00:00",
+        "revisions": 51
       },
       {
         "gameId": "2026_17_BUF_MIA",
@@ -8191,9 +8192,9 @@
         "originalProbability": 0.7702,
         "originalRecordedAt": "2026-12-14T04:26:18.027498+00:00",
         "latestPick": "BUF",
-        "latestProbability": 0.7984,
-        "latestRecordedAt": "2026-12-29T04:43:15.862848+00:00",
-        "revisions": 50
+        "latestProbability": 0.80711,
+        "latestRecordedAt": "2026-12-29T15:52:31.753044+00:00",
+        "revisions": 51
       },
       {
         "gameId": "2026_17_DEN_NE",
@@ -8205,8 +8206,8 @@
         "originalRecordedAt": "2026-12-14T04:26:18.027498+00:00",
         "latestPick": "DEN",
         "latestProbability": 0.52243,
-        "latestRecordedAt": "2026-12-29T04:43:15.862848+00:00",
-        "revisions": 50
+        "latestRecordedAt": "2026-12-29T15:52:31.753044+00:00",
+        "revisions": 51
       },
       {
         "gameId": "2026_17_IND_CLE",
@@ -8218,8 +8219,8 @@
         "originalRecordedAt": "2026-12-14T04:26:18.027498+00:00",
         "latestPick": "CLE",
         "latestProbability": 0.65132,
-        "latestRecordedAt": "2026-12-29T04:43:15.862848+00:00",
-        "revisions": 50
+        "latestRecordedAt": "2026-12-29T15:52:31.753044+00:00",
+        "revisions": 51
       },
       {
         "gameId": "2026_17_KC_LAC",
@@ -8231,8 +8232,8 @@
         "originalRecordedAt": "2026-12-14T04:26:18.027498+00:00",
         "latestPick": "KC",
         "latestProbability": 0.61514,
-        "latestRecordedAt": "2026-12-29T04:43:15.862848+00:00",
-        "revisions": 50
+        "latestRecordedAt": "2026-12-29T15:52:31.753044+00:00",
+        "revisions": 51
       },
       {
         "gameId": "2026_17_LA_TB",
@@ -8244,8 +8245,8 @@
         "originalRecordedAt": "2026-12-14T04:26:18.027498+00:00",
         "latestPick": "LA",
         "latestProbability": 0.547,
-        "latestRecordedAt": "2026-12-29T04:43:15.862848+00:00",
-        "revisions": 50
+        "latestRecordedAt": "2026-12-29T15:52:31.753044+00:00",
+        "revisions": 51
       },
       {
         "gameId": "2026_17_MIN_NYJ",
@@ -8257,8 +8258,8 @@
         "originalRecordedAt": "2026-12-14T04:26:18.027498+00:00",
         "latestPick": "MIN",
         "latestProbability": 0.56881,
-        "latestRecordedAt": "2026-12-29T04:43:15.862848+00:00",
-        "revisions": 50
+        "latestRecordedAt": "2026-12-29T15:52:31.753044+00:00",
+        "revisions": 51
       },
       {
         "gameId": "2026_17_NO_ATL",
@@ -8270,8 +8271,8 @@
         "originalRecordedAt": "2026-12-14T04:26:18.027498+00:00",
         "latestPick": "ATL",
         "latestProbability": 0.53737,
-        "latestRecordedAt": "2026-12-29T04:43:15.862848+00:00",
-        "revisions": 48
+        "latestRecordedAt": "2026-12-29T15:52:31.753044+00:00",
+        "revisions": 49
       },
       {
         "gameId": "2026_17_NYG_DAL",
@@ -8282,9 +8283,9 @@
         "originalProbability": 0.57195,
         "originalRecordedAt": "2026-12-14T04:26:18.027498+00:00",
         "latestPick": "DAL",
-        "latestProbability": 0.53889,
-        "latestRecordedAt": "2026-12-29T04:43:15.862848+00:00",
-        "revisions": 39
+        "latestProbability": 0.5411,
+        "latestRecordedAt": "2026-12-29T15:52:31.753044+00:00",
+        "revisions": 40
       },
       {
         "gameId": "2026_17_PIT_TEN",
@@ -8296,8 +8297,8 @@
         "originalRecordedAt": "2026-12-14T04:26:18.027498+00:00",
         "latestPick": "PIT",
         "latestProbability": 0.6456,
-        "latestRecordedAt": "2026-12-29T04:43:15.862848+00:00",
-        "revisions": 32
+        "latestRecordedAt": "2026-12-29T15:52:31.753044+00:00",
+        "revisions": 33
       },
       {
         "gameId": "2026_17_SEA_CAR",
@@ -8309,8 +8310,8 @@
         "originalRecordedAt": "2026-12-14T04:26:18.027498+00:00",
         "latestPick": "SEA",
         "latestProbability": 0.57071,
-        "latestRecordedAt": "2026-12-29T04:43:15.862848+00:00",
-        "revisions": 31
+        "latestRecordedAt": "2026-12-29T15:52:31.753044+00:00",
+        "revisions": 32
       },
       {
         "gameId": "2026_17_WAS_JAX",
@@ -8322,8 +8323,8 @@
         "originalRecordedAt": "2026-12-14T04:26:18.027498+00:00",
         "latestPick": "JAX",
         "latestProbability": 0.70389,
-        "latestRecordedAt": "2026-12-29T04:43:15.862848+00:00",
-        "revisions": 28
+        "latestRecordedAt": "2026-12-29T15:52:31.753044+00:00",
+        "revisions": 29
       },
       {
         "gameId": "2026_17_LV_ARI",
@@ -8335,8 +8336,8 @@
         "originalRecordedAt": "2026-12-14T04:26:18.027498+00:00",
         "latestPick": "ARI",
         "latestProbability": 0.5037,
-        "latestRecordedAt": "2026-12-29T04:43:15.862848+00:00",
-        "revisions": 28
+        "latestRecordedAt": "2026-12-29T15:52:31.753044+00:00",
+        "revisions": 29
       },
       {
         "gameId": "2026_17_DET_CHI",
@@ -8347,9 +8348,9 @@
         "originalProbability": 0.58967,
         "originalRecordedAt": "2026-12-14T04:26:18.027498+00:00",
         "latestPick": "CHI",
-        "latestProbability": 0.55479,
-        "latestRecordedAt": "2026-12-29T04:43:15.862848+00:00",
-        "revisions": 28
+        "latestProbability": 0.55503,
+        "latestRecordedAt": "2026-12-29T15:52:31.753044+00:00",
+        "revisions": 29
       },
       {
         "gameId": "2026_17_PHI_SF",
@@ -8361,8 +8362,8 @@
         "originalRecordedAt": "2026-12-14T04:26:18.027498+00:00",
         "latestPick": "SF",
         "latestProbability": 0.81328,
-        "latestRecordedAt": "2026-12-29T04:43:15.862848+00:00",
-        "revisions": 28
+        "latestRecordedAt": "2026-12-29T15:52:31.753044+00:00",
+        "revisions": 29
       },
       {
         "gameId": "2026_17_HOU_GB",
@@ -8374,8 +8375,8 @@
         "originalRecordedAt": "2026-12-15T10:51:45.194114+00:00",
         "latestPick": "GB",
         "latestProbability": 0.60272,
-        "latestRecordedAt": "2026-12-29T04:43:15.862848+00:00",
-        "revisions": 28
+        "latestRecordedAt": "2026-12-29T15:52:31.753044+00:00",
+        "revisions": 29
       },
       {
         "gameId": "2026_18_ATL_CAR",
@@ -8387,8 +8388,8 @@
         "originalRecordedAt": "2026-12-20T22:30:03.116890+00:00",
         "latestPick": "CAR",
         "latestProbability": 0.737,
-        "latestRecordedAt": "2026-12-29T04:43:15.862848+00:00",
-        "revisions": 28
+        "latestRecordedAt": "2026-12-29T15:52:31.753044+00:00",
+        "revisions": 29
       },
       {
         "gameId": "2026_18_CHI_MIN",
@@ -8400,8 +8401,8 @@
         "originalRecordedAt": "2026-12-20T22:30:03.116890+00:00",
         "latestPick": "MIN",
         "latestProbability": 0.50377,
-        "latestRecordedAt": "2026-12-29T04:43:15.862848+00:00",
-        "revisions": 28
+        "latestRecordedAt": "2026-12-29T15:52:31.753044+00:00",
+        "revisions": 29
       },
       {
         "gameId": "2026_18_CLE_CIN",
@@ -8413,8 +8414,8 @@
         "originalRecordedAt": "2026-12-20T22:30:03.116890+00:00",
         "latestPick": "CIN",
         "latestProbability": 0.67565,
-        "latestRecordedAt": "2026-12-29T04:43:15.862848+00:00",
-        "revisions": 28
+        "latestRecordedAt": "2026-12-29T15:52:31.753044+00:00",
+        "revisions": 29
       },
       {
         "gameId": "2026_18_DAL_WAS",
@@ -8426,8 +8427,8 @@
         "originalRecordedAt": "2026-12-20T22:30:03.116890+00:00",
         "latestPick": "WAS",
         "latestProbability": 0.63825,
-        "latestRecordedAt": "2026-12-29T04:43:15.862848+00:00",
-        "revisions": 28
+        "latestRecordedAt": "2026-12-29T15:52:31.753044+00:00",
+        "revisions": 29
       },
       {
         "gameId": "2026_18_DET_GB",
@@ -8438,9 +8439,9 @@
         "originalProbability": 0.5104,
         "originalRecordedAt": "2026-12-20T22:30:03.116890+00:00",
         "latestPick": "DET",
-        "latestProbability": 0.54044,
-        "latestRecordedAt": "2026-12-29T04:43:15.862848+00:00",
-        "revisions": 28
+        "latestProbability": 0.54019,
+        "latestRecordedAt": "2026-12-29T15:52:31.753044+00:00",
+        "revisions": 29
       },
       {
         "gameId": "2026_18_JAX_IND",
@@ -8452,8 +8453,8 @@
         "originalRecordedAt": "2026-12-20T22:30:03.116890+00:00",
         "latestPick": "JAX",
         "latestProbability": 0.68332,
-        "latestRecordedAt": "2026-12-29T04:43:15.862848+00:00",
-        "revisions": 28
+        "latestRecordedAt": "2026-12-29T15:52:31.753044+00:00",
+        "revisions": 29
       },
       {
         "gameId": "2026_18_LAC_DEN",
@@ -8465,8 +8466,8 @@
         "originalRecordedAt": "2026-12-20T22:30:03.116890+00:00",
         "latestPick": "DEN",
         "latestProbability": 0.77017,
-        "latestRecordedAt": "2026-12-29T04:43:15.862848+00:00",
-        "revisions": 27
+        "latestRecordedAt": "2026-12-29T15:52:31.753044+00:00",
+        "revisions": 28
       },
       {
         "gameId": "2026_18_LV_KC",
@@ -8478,8 +8479,8 @@
         "originalRecordedAt": "2026-12-20T22:30:03.116890+00:00",
         "latestPick": "KC",
         "latestProbability": 0.76989,
-        "latestRecordedAt": "2026-12-29T04:43:15.862848+00:00",
-        "revisions": 24
+        "latestRecordedAt": "2026-12-29T15:52:31.753044+00:00",
+        "revisions": 25
       },
       {
         "gameId": "2026_18_MIA_NE",
@@ -8490,9 +8491,9 @@
         "originalProbability": 0.78961,
         "originalRecordedAt": "2026-12-20T22:30:03.116890+00:00",
         "latestPick": "NE",
-        "latestProbability": 0.7762,
-        "latestRecordedAt": "2026-12-29T04:43:15.862848+00:00",
-        "revisions": 15
+        "latestProbability": 0.78107,
+        "latestRecordedAt": "2026-12-29T15:52:31.753044+00:00",
+        "revisions": 16
       },
       {
         "gameId": "2026_18_NYJ_BUF",
@@ -8504,8 +8505,8 @@
         "originalRecordedAt": "2026-12-20T22:30:03.116890+00:00",
         "latestPick": "BUF",
         "latestProbability": 0.80605,
-        "latestRecordedAt": "2026-12-29T04:43:15.862848+00:00",
-        "revisions": 13
+        "latestRecordedAt": "2026-12-29T15:52:31.753044+00:00",
+        "revisions": 14
       },
       {
         "gameId": "2026_18_PHI_NYG",
@@ -8516,9 +8517,9 @@
         "originalProbability": 0.61635,
         "originalRecordedAt": "2026-12-20T22:30:03.116890+00:00",
         "latestPick": "NYG",
-        "latestProbability": 0.63298,
-        "latestRecordedAt": "2026-12-29T04:43:15.862848+00:00",
-        "revisions": 12
+        "latestProbability": 0.63091,
+        "latestRecordedAt": "2026-12-29T15:52:31.753044+00:00",
+        "revisions": 13
       },
       {
         "gameId": "2026_18_PIT_BAL",
@@ -8530,8 +8531,8 @@
         "originalRecordedAt": "2026-12-20T22:30:03.116890+00:00",
         "latestPick": "BAL",
         "latestProbability": 0.5022,
-        "latestRecordedAt": "2026-12-29T04:43:15.862848+00:00",
-        "revisions": 12
+        "latestRecordedAt": "2026-12-29T15:52:31.753044+00:00",
+        "revisions": 13
       },
       {
         "gameId": "2026_18_SEA_LA",
@@ -8543,8 +8544,8 @@
         "originalRecordedAt": "2026-12-20T22:30:03.116890+00:00",
         "latestPick": "SEA",
         "latestProbability": 0.53117,
-        "latestRecordedAt": "2026-12-29T04:43:15.862848+00:00",
-        "revisions": 9
+        "latestRecordedAt": "2026-12-29T15:52:31.753044+00:00",
+        "revisions": 10
       },
       {
         "gameId": "2026_18_SF_ARI",
@@ -8556,8 +8557,8 @@
         "originalRecordedAt": "2026-12-20T22:30:03.116890+00:00",
         "latestPick": "SF",
         "latestProbability": 0.7739,
-        "latestRecordedAt": "2026-12-29T04:43:15.862848+00:00",
-        "revisions": 8
+        "latestRecordedAt": "2026-12-29T15:52:31.753044+00:00",
+        "revisions": 9
       },
       {
         "gameId": "2026_18_TB_NO",
@@ -8569,8 +8570,8 @@
         "originalRecordedAt": "2026-12-20T22:30:03.116890+00:00",
         "latestPick": "NO",
         "latestProbability": 0.50725,
-        "latestRecordedAt": "2026-12-29T04:43:15.862848+00:00",
-        "revisions": 6
+        "latestRecordedAt": "2026-12-29T15:52:31.753044+00:00",
+        "revisions": 7
       },
       {
         "gameId": "2026_18_TEN_HOU",
@@ -8582,8 +8583,8 @@
         "originalRecordedAt": "2026-12-20T22:30:03.116890+00:00",
         "latestPick": "HOU",
         "latestProbability": 0.76267,
-        "latestRecordedAt": "2026-12-29T04:43:15.862848+00:00",
-        "revisions": 6
+        "latestRecordedAt": "2026-12-29T15:52:31.753044+00:00",
+        "revisions": 7
       }
     ],
     "upcomingCount": 32,
